@@ -20,9 +20,10 @@
 - [x] 内容系统：Markdown 集合 + 文章详情页 + videos/plugins 数据文件 + 更新文档
 - [x] 首页底部计数改为自动读取真实数量（01 篇 / 03 条 / 03 个）
 - [x] 修掉照片固有比例把整行撑高 57px 的 bug（img 改 absolute 填充）
-- [ ] 等老哥确认这一版
-- [ ] 推 GitHub Pages（建议仓库 `flycat43.github.io`，网址最短）
-- [ ] 填真实内容：邮箱 / 微信 / 平台链接 / 文章 / 视频 / 插件包 / 两块填写区的文案
+- [x] **已上线**：https://flycat43.github.io
+- [x] 仓库：https://github.com/Flycat43/flycat43.github.io（public，GitHub Actions 自动构建部署）
+- [ ] 填真实内容：文章正文 / 视频链接 / 插件安装包 / 封面图
+- [ ] 可选：绑自有域名；加统计（如 GoatCounter）
 
 ## 已拍板的决定
 - 视觉：黑 #0b0b0c + 酸绿 #c9f24d 单点强调 + 黑白人像
@@ -53,8 +54,14 @@
 - 插件：文件丢 `public/downloads/`，`src/data/plugins.ts` 填 file
 - 完整步骤：`如何更新网站.md`
 
+## 部署方式
+- 仓库 `Flycat43/flycat43.github.io`，main 分支
+- push 到 main 触发 `.github/workflows/deploy.yml`（withastro/action + deploy-pages）
+- 约 40 秒构建完，线上自动更新
+- 本地改完：`git add -A && git commit -m "..." && git push`
+
 ## 下一步
-老哥确认 → `gh repo create flycat43.github.io` + 推 main + 开 Pages → 给可访问网址 → 补内容
+补真实内容 → 每加一篇 push 一次 → 需要的话绑域名
 
 ## 文件位置
 - 项目根：`~/Desktop/personal-site`
@@ -63,5 +70,6 @@
 - 字体：`src/assets/yz-name.woff2`（1.7KB，含「颜小二」三字）
 - 照片：`public/portrait.jpg`
 - 旧样张：`mockups/a-paper.html`、`mockups/b-dark.html`
-- 预览：`cd ~/Desktop/personal-site/dist && python3 -m http.server 4322`（当前已跑）
-- 最新截图：`mockups/home-v5.png`、`home-v5-mobile.png`、`home-v4-motion.png`
+- 预览：`cd ~/Desktop/personal-site && npm run dev`（本地 4321）
+- 线上截图：`mockups/live-home.png`、`live-articles.png`、`live-plugins.png`
+- mockups/ 已加入 .gitignore，不进仓库
