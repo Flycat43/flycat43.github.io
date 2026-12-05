@@ -1,0 +1,100 @@
+---
+import Base from './Base.astro';
+const { title, en = '', count = '', desc = '', hideHead = false, hideFoot = false } = Astro.props;
+---
+<Base title={`${title} — 颜小二`} desc={desc}>
+  <div class="wrap">
+    <header class="top">
+      <a class="back" href="/">← 颜小二</a>
+      <span class="crumb">{en}</span>
+    </header>
+
+    {!hideHead && (
+      <>
+        <div class="head">
+          <h1>{title}</h1>
+          {count && <span class="count">{count}</span>}
+        </div>
+        {desc && <p class="desc">{desc}</p>}
+      </>
+    )}
+
+    <slot />
+
+    {!hideFoot && (
+      <footer class="foot">
+        <a href="/">← 回首页</a>
+        <span>© 2026 颜小二</span>
+      </footer>
+    )}
+  </div>
+</Base>
+
+<style>
+  .wrap{
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 32px 60px;
+  }
+  .top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 74px;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+  }
+  .back{ color: var(--muted); transition: color .2s }
+  .back:hover{ color: var(--acid) }
+  .crumb{
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .18em;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+
+  .head{
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    padding: 56px 0 0;
+  }
+  h1{
+    margin: 0;
+    font-size: clamp(38px, 5vw, 56px);
+    font-weight: 500;
+    letter-spacing: -.02em;
+    line-height: 1.1;
+  }
+  .count{
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--faint);
+    padding-bottom: 9px;
+  }
+  .desc{
+    margin: 16px 0 0;
+    max-width: 34em;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .foot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 64px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 11.5px;
+    color: var(--faint);
+  }
+  .foot a{ transition: color .2s }
+  .foot a:hover{ color: var(--acid) }
+
+  @media (max-width: 720px){
+    .wrap{ padding: 0 20px 44px }
+    .head{ padding-top: 40px }
+  }
+</style>

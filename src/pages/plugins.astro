@@ -1,0 +1,97 @@
+---
+import Page from '../layouts/Page.astro';
+import { plugins } from '../data/plugins';
+
+const count = String(plugins.length).padStart(2, '0');
+---
+<Page title="插件 / 工具" en="Download" count={count} desc="自己写着用的东西，顺手放出来。全部免费，有问题发邮件。">
+  <div class="list">
+    {plugins.map((p) => (
+      <article class="item">
+        <div class="body">
+          <div class="title-row">
+            <h2>{p.name}</h2>
+            <span class="ver">{p.ver}</span>
+          </div>
+          <p>{p.desc}</p>
+          <div class="spec">
+            <span>{p.kind}</span>
+            <i>/</i>
+            <span>{p.size}</span>
+            <i>/</i>
+            <span>更新 {p.date}</span>
+          </div>
+        </div>
+        <div class="act">
+          {p.file
+            ? <a class="btn" href={p.file} download>下载</a>
+            : <span class="btn off">待上传</span>}
+          {p.repo && <a class="btn ghost" href={p.repo} target="_blank" rel="noopener">源码</a>}
+        </div>
+      </article>
+    ))}
+  </div>
+</Page>
+
+<style>
+  .list{
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .item{
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: 24px;
+    align-items: center;
+    border: 1px solid var(--line);
+    padding: 20px 22px;
+    background: #111113;
+    transition: border-color .2s, background .2s;
+  }
+  .item:hover{ border-color: var(--line-2); background: #151518 }
+  .title-row{ display: flex; align-items: center; gap: 11px }
+  h2{ margin: 0; font-size: 16px; font-weight: 500 }
+  .ver{ font-family: var(--mono); font-size: 10px; color: var(--faint) }
+  .body p{ margin: 6px 0 0; font-size: 12.5px; color: var(--muted) }
+  .spec{
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--faint);
+  }
+  .spec i{ font-style: normal; color: #3a3a40 }
+  .act{ display: flex; align-items: center; gap: 8px }
+  .btn{
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 9px 18px;
+    border: 1px solid var(--acid);
+    background: var(--acid);
+    color: #0b0b0c;
+    font-weight: 500;
+    transition: .18s;
+    white-space: nowrap;
+  }
+  .btn:hover{ background: #dcff6b; border-color: #dcff6b }
+  .btn.off{
+    background: transparent;
+    border-color: var(--line-2);
+    color: var(--faint);
+    font-weight: 400;
+    cursor: default;
+  }
+  .btn.ghost{
+    background: transparent;
+    border-color: var(--line-2);
+    color: var(--muted);
+  }
+  .btn.ghost:hover{ border-color: var(--acid); color: var(--acid); background: transparent }
+  @media (max-width: 720px){
+    .item{ grid-template-columns: 1fr; gap: 14px; padding: 16px }
+  }
+</style>

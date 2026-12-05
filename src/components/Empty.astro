@@ -1,0 +1,36 @@
+---
+const { title = '还在整理', lines = [] } = Astro.props;
+---
+<div class="empty">
+  <span class="tag">NOT YET</span>
+  <h2>{title}</h2>
+  {lines.map((l) => <p>{l}</p>)}
+</div>
+
+<style>
+  .empty{
+    margin-top: 40px;
+    border: 1px dashed rgba(255,255,255,.18);
+    padding: clamp(40px, 7vw, 76px) 32px;
+    text-align: center;
+    background: rgba(255,255,255,.012);
+  }
+  .tag{
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: .24em;
+    color: var(--faint);
+  }
+  h2{
+    margin: 16px 0 0;
+    font-size: clamp(20px, 2.4vw, 26px);
+    font-weight: 400;
+    letter-spacing: .02em;
+  }
+  p{
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.9;
+  }
+</style>

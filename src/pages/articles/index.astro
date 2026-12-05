@@ -1,0 +1,101 @@
+---
+import Page from '../../layouts/Page.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const fmt = (d: Date) =>
+  `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+
+const minutes = (body: string) => Math.max(1, Math.round((body ?? '').replace(/\s/g, '').length / 400));
+
+const count = String(posts.length).padStart(2, '0');
+---
+<Page title="文章" en="Writing" count={count} desc="写评测、标注和做片子的方法。都是跑通过一遍才写下来的步骤。">
+  <div class="list">
+    {posts.map((p) => (
+      <a class="row" href={`/articles/${p.id}`}>
+        <span class="date">{fmt(p.data.date)}</span>
+        <span class="tag">{p.data.tag}</span>
+        <span class="t">
+          {p.data.title}
+          {p.data.summary && <em>{p.data.summary}</em>}
+        </span>
+        <span class="read">{minutes(p.body ?? '')} min</span>
+      </a>
+    ))}
+  </div>
+
+  {posts.length === 0 && (
+    <p class="empty">还没有文章。在 <code>src/content/posts/</code> 里放一个 .md 文件就有了。</p>
+  )}
+</Page>
+
+<style>
+  .list{
+    margin-top: 36px;
+    border-top: 1px solid var(--line);
+  }
+  .row{
+    display: grid;
+    grid-template-columns: 88px 60px minmax(0,1fr) 52px;
+    gap: 16px;
+    align-items: baseline;
+    padding: 18px 8px;
+    margin: 0 -8px;
+    border-bottom: 1px solid var(--line);
+    transition: background .18s;
+  }
+  .row:hover{ background: rgba(255,255,255,.035) }
+  .row:hover .t{ color: var(--acid) }
+  .date{
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--faint);
+    font-variant-numeric: tabular-nums;
+  }
+  .tag{
+    font-size: 10px;
+    letter-spacing: .12em;
+    color: var(--faint);
+    border: 1px solid var(--line);
+    padding: 1px 6px;
+    width: 100%;
+    text-align: center;
+  }
+  .t{
+    font-size: 15px;
+    transition: color .18s;
+  }
+  .t em{
+    display: block;
+    font-style: normal;
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.6;
+  }
+  .read{
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--faint);
+    text-align: right;
+  }
+  .empty{
+    margin-top: 32px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .empty code{
+    font-family: var(--mono);
+    font-size: 12px;
+    background: #131315;
+    padding: 2px 6px;
+  }
+  @media (max-width: 720px){
+    .row{ grid-template-columns: minmax(0,1fr) 48px; gap: 10px }
+    .row .date, .row .tag{ display: none }
+    .t em{ font-size: 12px }
+  }
+</style>
