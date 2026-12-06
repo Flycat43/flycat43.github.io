@@ -23,8 +23,9 @@
 - [x] **已上线**：https://flycat43.github.io
 - [x] 仓库：https://github.com/Flycat43/flycat43.github.io（public，GitHub Actions 自动构建部署）
 - [x] 搜索：/search 页 + 首页左上角入口 + 内页顶栏入口，构建时生成 search-index.json，支持标题/正文/标签
-- [x] 后台：Pages CMS（.pages.yml），GitHub 登录即用，无需服务器
-- [ ] 等老哥登录 Pages CMS 验证（可能有字段格式要调）
+- [x] 后台 v1：Pages CMS（.pages.yml）——编辑器太小、无工具栏，弃用
+- [x] 后台 v2：Sveltia CMS（public/admin/），全屏 markdown 编辑器 + 工具栏 + 图片上传，用 GitHub 访问令牌登录，无需 OAuth 服务器
+- [ ] 等老哥用令牌登录 /admin 验证
 - [ ] 填真实内容：文章正文 / 视频链接 / 插件安装包 / 封面图
 - [ ] 可选：绑自有域名；加统计（如 GoatCounter）
 
@@ -66,11 +67,13 @@
 ## 下一步
 老哥登录 app.pagescms.org 验证后台 → 有不顺手的地方调 .pages.yml → 补内容
 
-## 后台（Pages CMS）
-- 配置：仓库根 `.pages.yml`（文章 collection + 视频/插件 file）
-- 登录：https://app.pagescms.org ，GitHub 授权，仓库 `Flycat43/flycat43.github.io`
-- 免费开源，改的是仓库文件，保存后 Actions 自动重建
-- 备选方案：Sveltia CMS + Cloudflare Worker（需要自建 OAuth proxy，暂时不用）
+## 后台（Sveltia CMS，主用）
+- 地址：https://flycat43.github.io/admin/
+- 配置：`public/admin/config.yml`，`auth_methods: [token]`
+- 登录：点「使用访问令牌登录」，用 GitHub fine-grained PAT（Contents: Read and write）
+- 编辑器：全屏 split view + 完整工具栏（标题/粗体/列表/引用/链接/图片）
+- 图片上传：`media_folder: public/uploads` → `/uploads/xxx`
+- 被弃用：Pages CMS（`.pages.yml` 保留但不再维护，编辑器高度没有配置项）
 
 ## 文件位置
 - 项目根：`~/Desktop/personal-site`
