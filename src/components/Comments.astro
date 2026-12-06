@@ -28,7 +28,7 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
   )
 }
 
-<style>
+<style is:global>
   .cm {
     margin-top: 64px;
     padding-top: 30px;
@@ -113,8 +113,9 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
   .cm-form .actions {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
     margin-top: 2px;
+    flex-wrap: wrap;
   }
   .cm-btn {
     font-family: var(--mono);
@@ -158,19 +159,19 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
     color: var(--faint);
   }
   .cm-avatar {
-    width: 22px;
-    height: 22px;
+    width: 23px;
+    height: 23px;
     border-radius: 50%;
-    background: #1d1d21;
-    border: 1px solid var(--line);
+    background: #26262b;
+    border: 1px solid rgba(255,255,255,.16);
     display: grid;
     place-items: center;
-    font-size: 10px;
-    color: var(--muted);
+    font-size: 10.5px;
+    color: #c9c9cf;
     flex-shrink: 0;
   }
   .cm-name { color: var(--ink); font-size: 13px }
-  .cm-time { font-family: var(--mono); font-size: 10px }
+  .cm-time { font-family: var(--mono); font-size: 10.5px; color: #8d8d95 }
   .cm-body {
     margin: 8px 0 0 31px;
     font-size: 14px;
@@ -197,11 +198,16 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
   .cm-actions button:hover { color: var(--acid) }
 
   .cm-replies {
-    margin: 4px 0 0 31px;
-    padding-left: 16px;
-    border-left: 1px solid var(--line);
+    margin: 6px 0 0 31px;
+    padding-left: 26px;
+    border-left: 1px solid rgba(255,255,255,.16);
   }
   .cm-replies .cm-item { padding: 12px 0 }
+  .cm-replies-deep {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+  }
   .cm-replies .cm-body { margin-left: 27px }
   .cm-replies .cm-actions { margin-left: 27px }
 
@@ -288,15 +294,36 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
         authBox.append(row);
         renderEditor();
       } else {
-        authBox.innerHTML = '';
-        const tip = document.createElement('div');
-        tip.className = 'tip';
-        tip.textContent = '登录后可以评论。没有账号就注册一个，只留昵称和邮箱。';
-        authBox.append(tip);
-        renderAuthForm(authBox, mode);
-        editorBox.hidden = true;
-        editorBox.innerHTML = '';
+        renderAuthPrompt();
       }
+    }
+
+    function renderAuthPrompt() {
+      authBox.innerHTML = '';
+      const row = document.createElement('div');
+      row.className = 'row';
+
+      const tip = document.createElement('span');
+      tip.className = 'tip';
+      tip.textContent = '登录后可以评论';
+
+      const login = document.createElement('button');
+      login.className = 'cm-btn';
+      login.type = 'button';
+      login.textContent = '登录';
+      login.onclick = () => renderAuthForm(authBox, 'login');
+
+      const signup = document.createElement('button');
+      signup.className = 'cm-btn ghost';
+      signup.type = 'button';
+      signup.textContent = '注册';
+      signup.onclick = () => renderAuthForm(authBox, 'signup');
+
+      row.append(tip, login, signup);
+      authBox.append(row);
+
+      editorBox.hidden = true;
+      editorBox.innerHTML = '';
     }
 
     function renderAuthForm(parent: HTMLElement, m: 'login' | 'signup') {
@@ -341,10 +368,16 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
       toggle.textContent = m === 'signup' ? '已有账号，去登录' : '没账号，去注册';
       toggle.onclick = () => {
         mode = m === 'signup' ? 'login' : 'signup';
-        renderAuth();
+        renderAuthForm(authBox, mode);
       };
 
-      actions.append(submit, toggle);
+      const cancel = document.createElement('button');
+      cancel.className = 'cm-btn ghost';
+      cancel.type = 'button';
+      cancel.textContent = '取消';
+      cancel.onclick = () => renderAuthPrompt();
+
+      actions.append(submit, toggle, cancel);
       form.append(actions);
 
       const msg = document.createElement('div');
@@ -570,20 +603,29 @@ const enabled = Boolean(supabaseUrl && supabaseKey);
         return;
       }
 
-      const tops = comments.filter((c) => !c.parent_id);
-      const kids = (id: string) => comments.filter((c) => c.parent_id === id);
+      // 按 parent_id 分组，递归渲染，避免三级回复丢失
+      const byParent = new Map<string, Comment[]>();
+      comments.forEach((c) => {
+        const k = c.parent_id || 'root';
+        if (!byParent.has(k)) byParent.set(k, []);
+        byParent.get(k)!.push(c);
+      });
 
-      tops.forEach((c) => {
+      const renderTree = (c: Comment, depth: number): HTMLElement => {
         const node = itemNode(c);
-        const replies = kids(c.id);
-        if (replies.length) {
+        const kids = byParent.get(c.id) || [];
+        if (kids.length) {
           const box = document.createElement('div');
           box.className = 'cm-replies';
-          replies.forEach((r) => box.append(itemNode(r, true)));
+          // 超过两层就不再继续缩进，免得手机上被挤成一条
+          if (depth >= 1) box.classList.add('cm-replies-deep');
+          kids.forEach((k) => box.append(renderTree(k, depth + 1)));
           node.append(box);
         }
-        listBox.append(node);
-      });
+        return node;
+      };
+
+      (byParent.get('root') || []).forEach((c) => listBox.append(renderTree(c, 0)));
     }
 
     async function loadComments() {
