@@ -26,6 +26,8 @@
 - [x] 后台 v1：Pages CMS（.pages.yml）——编辑器太小、无工具栏，弃用
 - [x] 后台 v2：Sveltia CMS（public/admin/），全屏 markdown 编辑器 + 工具栏 + 图片上传，用 GitHub 访问令牌登录，无需 OAuth 服务器
 - [ ] 等老哥用令牌登录 /admin 验证
+- [x] 访问统计：GoatCounter（无 cookie，3.5KB），site code `yanxiaoer`，全站已注入、后台不统计
+- [ ] 等老哥注册 goatcounter（site code 必须填 yanxiaoer），之后才有数据
 - [ ] 填真实内容：文章正文 / 视频链接 / 插件安装包 / 封面图
 - [ ] 可选：绑自有域名；加统计（如 GoatCounter）
 
@@ -63,6 +65,13 @@
 - push 到 main 触发 `.github/workflows/deploy.yml`（withastro/action + deploy-pages）
 - 约 40 秒构建完，线上自动更新
 - 本地改完：`git add -A && git commit -m "..." && git push`
+
+## 访问统计
+- 服务：GoatCounter（开源、无 cookie、免费个人用）
+- 脚本：`Base.astro` 里 `data-goatcounter="https://yanxiaoer.goatcounter.com/count"`
+- 后台地址：https://yanxiaoer.goatcounter.com（注册后）
+- 注册：https://www.goatcounter.com/signup，site code 必须填 `yanxiaoer`
+- 百度统计在本机不可达（hm.baidu.com 连接失败），不选
 
 ## 下一步
 老哥登录 app.pagescms.org 验证后台 → 有不顺手的地方调 .pages.yml → 补内容
