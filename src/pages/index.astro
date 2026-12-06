@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import videosData from '../data/videos.json';
 import pluginsData from '../data/plugins.json';
+import aesthetics from '../data/aesthetics.json';
 
 const videos = videosData.list;
 const plugins = pluginsData.list;
@@ -67,10 +68,10 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <span class="sub">{pad(plugins.length)} 个</span>
       <span class="arw">→</span>
     </a>
-    <a class="mod is-soon" href="/aesthetics">
+    <a class="mod" href="/aesthetics">
       <span class="num">04</span>
       <span class="label">美学</span>
-      <span class="sub">筹备中</span>
+      <span class="sub">{pad(aesthetics.total)} 个</span>
       <span class="arw">→</span>
     </a>
     <a class="mod is-soon" href="/embodied">
