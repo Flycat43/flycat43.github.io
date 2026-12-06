@@ -22,6 +22,9 @@
 - [x] 修掉照片固有比例把整行撑高 57px 的 bug（img 改 absolute 填充）
 - [x] **已上线**：https://flycat43.github.io
 - [x] 仓库：https://github.com/Flycat43/flycat43.github.io（public，GitHub Actions 自动构建部署）
+- [x] 搜索：/search 页 + 首页左上角入口 + 内页顶栏入口，构建时生成 search-index.json，支持标题/正文/标签
+- [x] 后台：Pages CMS（.pages.yml），GitHub 登录即用，无需服务器
+- [ ] 等老哥登录 Pages CMS 验证（可能有字段格式要调）
 - [ ] 填真实内容：文章正文 / 视频链接 / 插件安装包 / 封面图
 - [ ] 可选：绑自有域名；加统计（如 GoatCounter）
 
@@ -61,7 +64,13 @@
 - 本地改完：`git add -A && git commit -m "..." && git push`
 
 ## 下一步
-补真实内容 → 每加一篇 push 一次 → 需要的话绑域名
+老哥登录 app.pagescms.org 验证后台 → 有不顺手的地方调 .pages.yml → 补内容
+
+## 后台（Pages CMS）
+- 配置：仓库根 `.pages.yml`（文章 collection + 视频/插件 file）
+- 登录：https://app.pagescms.org ，GitHub 授权，仓库 `Flycat43/flycat43.github.io`
+- 免费开源，改的是仓库文件，保存后 Actions 自动重建
+- 备选方案：Sveltia CMS + Cloudflare Worker（需要自建 OAuth proxy，暂时不用）
 
 ## 文件位置
 - 项目根：`~/Desktop/personal-site`
