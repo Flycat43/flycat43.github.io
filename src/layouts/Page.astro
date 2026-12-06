@@ -6,7 +6,10 @@ const { title, en = '', count = '', desc = '', hideHead = false, hideFoot = fals
   <div class="wrap">
     <header class="top">
       <a class="back" href="/">← 颜小二</a>
-      <span class="crumb">{en}</span>
+      <span class="right">
+        <a class="srch" href="/search">搜索</a>
+        <span class="crumb">{en}</span>
+      </span>
     </header>
 
     {!hideHead && (
@@ -46,6 +49,9 @@ const { title, en = '', count = '', desc = '', hideHead = false, hideFoot = fals
   }
   .back{ color: var(--muted); transition: color .2s }
   .back:hover{ color: var(--acid) }
+  .right{ display: flex; align-items: center; gap: 22px }
+  .srch{ font-size: 12px; color: var(--faint); transition: color .2s }
+  .srch:hover{ color: var(--acid) }
   .crumb{
     font-family: var(--mono);
     font-size: 10px;

@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { videos } from '../data/videos';
-import { plugins } from '../data/plugins';
+import videosData from '../data/videos.json';
+import pluginsData from '../data/plugins.json';
+
+const videos = videosData.list;
+const plugins = pluginsData.list;
 
 const postCount = (await getCollection('posts', ({ data }) => !data.draft)).length;
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -11,6 +14,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
   <main class="stage">
 
     <section class="panel">
+      <a class="srch" href="/search">搜索</a>
+
       <div class="identity">
         <h1 class="name" aria-label="颜小二">
           <span class="ch" data-ch="颜"><span>颜</span></span>
@@ -118,6 +123,18 @@ const pad = (n: number) => String(n).padStart(2, '0');
     align-items: center;
     padding: 0 clamp(26px, 4.4vw, 80px) 0 clamp(26px, 4.8vw, 88px);
   }
+
+  .srch{
+    position: absolute;
+    top: clamp(22px, 3.4vh, 38px);
+    left: clamp(26px, 4.8vw, 88px);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: .16em;
+    color: var(--faint);
+    transition: color .2s;
+  }
+  .srch:hover{ color: var(--acid) }
 
   /* ---------- 姓名：三个字错开斜放 ---------- */
   .identity{

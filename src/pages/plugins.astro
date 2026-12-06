@@ -1,6 +1,8 @@
 ---
 import Page from '../layouts/Page.astro';
-import { plugins } from '../data/plugins';
+import pluginsData from '../data/plugins.json';
+
+const plugins = pluginsData.list;
 
 const count = String(plugins.length).padStart(2, '0');
 ---

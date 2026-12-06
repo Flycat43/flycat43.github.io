@@ -1,0 +1,223 @@
+---
+import Page from '../layouts/Page.astro';
+import { getCollection } from 'astro:content';
+
+const count = (await getCollection('posts', ({ data }) => !data.draft)).length;
+---
+<Page title="搜索" en="Search" desc="">
+  <div class="box">
+    <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle>
+      <path d="M20 20l-4-4"></path>
+    </svg>
+    <input
+      id="q"
+      type="search"
+      placeholder="搜标题、正文、标签…"
+      autocomplete="off"
+      spellcheck="false"
+      aria-label="搜索文章"
+    />
+    <span class="hint" id="hint">{count} 篇可搜</span>
+  </div>
+
+  <div id="out" class="out"></div>
+</Page>
+
+<style>
+  .box{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+    border: 1px solid rgba(255,255,255,.14);
+    background: #131316;
+    padding: 15px 18px;
+    transition: border-color .2s, background .2s;
+  }
+  .box:focus-within{
+    border-color: rgba(201,242,77,.5);
+    background: #111114;
+  }
+  .icon{
+    color: var(--faint);
+    flex-shrink: 0;
+    transition: color .2s;
+  }
+  .box:focus-within .icon{ color: var(--acid) }
+  #q{
+    flex: 1;
+    background: none;
+    border: 0;
+    outline: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 400;
+    padding: 1px 0;
+    letter-spacing: .01em;
+  }
+  #q::placeholder{ color: var(--faint) }
+  #q::-webkit-search-cancel-button{ display: none }
+  .hint{
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--faint);
+    white-space: nowrap;
+    letter-spacing: .04em;
+  }
+
+  .out{ margin-top: 24px }
+  .row{
+    display: block;
+    padding: 18px 20px;
+    margin-bottom: 10px;
+    border: 1px solid var(--line);
+    background: #0e0e10;
+    transition: background .18s, border-color .18s;
+  }
+  .row:hover{
+    background: #141417;
+    border-color: var(--line-2);
+  }
+  .row:hover h2{ color: var(--acid) }
+  .meta{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--faint);
+  }
+  .meta i{ font-style: normal; color: #3d3d44 }
+  h2{
+    margin: 7px 0 0;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    transition: color .18s;
+  }
+  .snip{
+    margin: 6px 0 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+  mark{
+    background: rgba(201,242,77,.15);
+    color: #e6f9a8;
+    padding: 0 1px;
+  }
+  .empty{
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--faint);
+  }
+</style>
+
+<script>
+  type Item = { t: string; d: string; g: string; s: string; b: string; u: string };
+
+  const input = document.getElementById('q') as HTMLInputElement;
+  const out = document.getElementById('out') as HTMLElement;
+  const hint = document.getElementById('hint') as HTMLElement;
+  let items: Item[] = [];
+
+  const esc = (s: string) =>
+    s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  const escRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  function mark(text: string, terms: string[]) {
+    let html = esc(text);
+    for (const t of terms) {
+      if (!t) continue;
+      html = html.replace(new RegExp(escRe(esc(t)), 'gi'), (m) => `<mark>${m}</mark>`);
+    }
+    return html;
+  }
+
+  function snippet(it: Item, terms: string[]) {
+    const hay = it.b || it.s;
+    if (!hay) return '';
+    const low = hay.toLowerCase();
+    let at = -1;
+    for (const t of terms) {
+      const i = low.indexOf(t.toLowerCase());
+      if (i >= 0 && (at < 0 || i < at)) at = i;
+    }
+    if (at < 0) return esc(hay.slice(0, 90)) + (hay.length > 90 ? '…' : '');
+    const start = Math.max(0, at - 40);
+    const chunk = (start > 0 ? '…' : '') + hay.slice(start, start + 130) + (hay.length > start + 130 ? '…' : '');
+    return mark(chunk, terms);
+  }
+
+  function run(raw: string) {
+    const q = raw.trim();
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+
+    if (!terms.length) {
+      out.innerHTML = '';
+      hint.textContent = `${items.length} 篇可搜`;
+      return;
+    }
+
+    const hits = items
+      .map((it) => {
+        const title = it.t.toLowerCase();
+        const sum = it.s.toLowerCase();
+        const body = it.b.toLowerCase();
+        if (!terms.every((t) => title.includes(t) || sum.includes(t) || body.includes(t))) return null;
+        let score = 0;
+        for (const t of terms) {
+          if (title.includes(t)) score += 12;
+          if (sum.includes(t)) score += 4;
+          if (body.includes(t)) score += 1;
+        }
+        return { it, score };
+      })
+      .filter((x): x is { it: Item; score: number } => x !== null)
+      .sort((a, b) => b.score - a.score || b.it.d.localeCompare(a.it.d));
+
+    hint.textContent = hits.length ? `${hits.length} 条结果` : '没有结果';
+
+    if (!hits.length) {
+      out.innerHTML = `<p class="empty">没找到「${esc(q)}」。换个词试试，或者只搜两个字。</p>`;
+      return;
+    }
+
+    out.innerHTML = hits
+      .map(
+        ({ it }) => `
+        <a class="row" href="${it.u}">
+          <div class="meta"><span>${it.d.replace(/-/g, '.')}</span><i>·</i><span>${esc(it.g)}</span></div>
+          <h2>${mark(it.t, terms)}</h2>
+          <p class="snip">${snippet(it, terms)}</p>
+        </a>`
+      )
+      .join('');
+  }
+
+  let timer: number | undefined;
+  input.addEventListener('input', () => {
+    window.clearTimeout(timer);
+    timer = window.setTimeout(() => run(input.value), 120);
+  });
+
+  // 支持 ?q= 直接带词进入
+  const initial = new URLSearchParams(location.search).get('q');
+  fetch('/search-index.json')
+    .then((r) => r.json())
+    .then((data: Item[]) => {
+      items = data;
+      hint.textContent = `${items.length} 篇可搜`;
+      if (initial) {
+        input.value = initial;
+        run(initial);
+      }
+      input.focus();
+    })
+    .catch(() => {
+      hint.textContent = '索引加载失败';
+    });
+</script>

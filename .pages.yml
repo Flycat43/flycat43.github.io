@@ -1,0 +1,131 @@
+# Pages CMS 配置：登录 app.pagescms.org 后，这里定义的字段就是后台表单
+# 文档：https://pagescms.org/docs/
+
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  # ---------- 文章 ----------
+  - name: posts
+    label: 文章
+    type: collection
+    path: src/content/posts
+    filename: "{year}-{month}-{day}-{fields.slug}.md"
+    format: yaml-frontmatter
+    view:
+      primary: title
+      fields: [title, date, tag, draft]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: slug
+        label: 网址短名
+        type: string
+        required: true
+        description: 英文小写，用短横线，例如 caption-check。这个会出现在文章网址里。
+      - name: date
+        label: 日期
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: tag
+        label: 标签
+        type: string
+        default: 随笔
+        description: 评测 / 标注 / 制作 / 工具，随便起
+      - name: summary
+        label: 摘要
+        type: text
+        description: 一句话，会显示在文章列表里
+      - name: draft
+        label: 存为草稿
+        type: boolean
+        description: 打开后不出现在网站上
+      - name: body
+        label: 正文
+        type: rich-text
+
+  # ---------- 视频 ----------
+  - name: videos
+    label: 视频
+    type: file
+    path: src/data/videos.json
+    fields:
+      - name: list
+        label: 视频列表
+        type: object
+        list: true
+        fields:
+          - name: platform
+            label: 平台
+            type: string
+            description: Bilibili / 抖音 / 本地
+          - name: title
+            label: 标题
+            type: string
+          - name: dur
+            label: 时长
+            type: string
+            description: 例如 3:42
+          - name: date
+            label: 日期
+            type: string
+            description: 例如 2026.12.10
+          - name: href
+            label: 链接
+            type: string
+            description: 视频页地址，本地视频填 /videos/文件名.mp4
+          - name: cover
+            label: 封面图
+            type: image
+            description: 可选，不上传就显示灰底
+
+  # ---------- 插件 ----------
+  - name: plugins
+    label: 插件
+    type: file
+    path: src/data/plugins.json
+    fields:
+      - name: list
+        label: 插件列表
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: 名称
+            type: string
+          - name: kind
+            label: 类型
+            type: string
+            description: Chrome 扩展 / 命令行脚本 / 剪映模板 …
+          - name: ver
+            label: 版本
+            type: string
+            description: 例如 v1.0.0
+          - name: desc
+            label: 说明
+            type: text
+          - name: date
+            label: 更新日期
+            type: string
+            description: 例如 2026.12
+          - name: size
+            label: 文件大小
+            type: string
+            description: 例如 182 KB
+          - name: file
+            label: 下载地址
+            type: string
+            description: 把安装包放进 public/downloads/，这里填 /downloads/文件名.zip；留空显示「待上传」
+          - name: repo
+            label: 源码地址
+            type: string
+            description: 可选

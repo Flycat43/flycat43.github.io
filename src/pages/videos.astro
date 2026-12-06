@@ -1,6 +1,8 @@
 ---
 import Page from '../layouts/Page.astro';
-import { videos } from '../data/videos';
+import videosData from '../data/videos.json';
+
+const videos = videosData.list;
 
 const count = String(videos.length).padStart(2, '0');
 ---
