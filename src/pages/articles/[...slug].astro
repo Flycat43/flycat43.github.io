@@ -43,7 +43,7 @@ const fmt = (d: Date) =>
 <style>
   /* 正文整体放宽并居中，右側不再空一大块 */
   article{
-    max-width: 820px;
+    max-width: 860px;
     margin: 0 auto;
   }
 
@@ -83,9 +83,19 @@ const fmt = (d: Date) =>
   .prose{
     padding: 38px 0 10px;
     max-width: 100%;
-    font-size: 16px;
+    font-size: 16.5px;
     line-height: 1.95;
     color: #dcdce1;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    word-break: break-word;
+  }
+  /* 标题和小标题保持左对齐，两端对齐只用于正文段落 */
+  .prose :global(h2),
+  .prose :global(h3),
+  .prose :global(li),
+  .prose :global(blockquote){
+    text-align: left;
   }
   .prose :global(h2){
     margin: 42px 0 14px;
