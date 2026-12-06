@@ -26,6 +26,10 @@
 - [x] 后台 v1：Pages CMS（.pages.yml）——编辑器太小、无工具栏，弃用
 - [x] 后台 v2：Sveltia CMS（public/admin/），全屏 markdown 编辑器 + 工具栏 + 图片上传，用 GitHub 访问令牌登录，无需 OAuth 服务器
 - [ ] 等老哥用令牌登录 /admin 验证
+- [x] 评论系统：Supabase 邮箱注册/登录 + 评论 + 多级回复 + 删除，全链路 API 与前端实测通过
+- [x] Supabase 项目 `ayhqbrasrksoqmprkgez`（东京），表 `comments` + RLS + GRANT，Confirm email 已关
+- [x] GitHub Secrets 已配 PUBLIC_SUPABASE_URL / PUBLIC_SUPABASE_ANON_KEY
+- [x] 测试数据已清（评论清空、测试文章删除）；Supabase 里 3 个测试用户可手动删
 - [x] 访问统计：GoatCounter（无 cookie，3.5KB），site code `yanxiaoer`，全站已注入、后台不统计
 - [ ] 等老哥注册 goatcounter（site code 必须填 yanxiaoer），之后才有数据
 - [ ] 填真实内容：文章正文 / 视频链接 / 插件安装包 / 封面图
@@ -72,6 +76,14 @@
 - 后台地址：https://yanxiaoer.goatcounter.com（注册后）
 - 注册：https://www.goatcounter.com/signup，site code 必须填 `yanxiaoer`
 - 百度统计在本机不可达（hm.baidu.com 连接失败），不选
+
+## 评论（Supabase）
+- 前端：`src/components/Comments.astro`，挂在 `articles/[...slug].astro` 底部
+- 表：`supabase/schema.sql`（建表 + RLS），另需 GRANT 语句（见文档）
+- 登录：邮箱+密码，注册即用（Confirm email 已关）
+- 多级回复：parent_id 递归渲染，超过两层不再缩进
+- 管理：Supabase 控制台 → Table Editor → comments 删评论；Authentication → Users 封人
+- 坑：Astro scoped style 不作用于 JS 动态创建的元素 → 评论样式必须 `is:global`
 
 ## 下一步
 老哥登录 app.pagescms.org 验证后台 → 有不顺手的地方调 .pages.yml → 补内容
