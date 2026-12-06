@@ -1,0 +1,632 @@
+---
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL ?? '';
+const supabaseKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? '';
+const enabled = Boolean(supabaseUrl && supabaseKey);
+---
+{
+  enabled && (
+    <section
+      class="cm"
+      id="comments"
+      data-slug={slug}
+      data-url={supabaseUrl}
+      data-key={supabaseKey}
+    >
+      <div class="cm-head">
+        <h2>评论</h2>
+        <span class="cm-count" id="cm-count"></span>
+      </div>
+
+      <div id="cm-auth" class="cm-auth"></div>
+      <div id="cm-editor" class="cm-editor" hidden></div>
+      <div id="cm-list" class="cm-list"></div>
+    </section>
+  )
+}
+
+<style>
+  .cm {
+    margin-top: 64px;
+    padding-top: 30px;
+    border-top: 1px solid var(--line);
+  }
+  .cm-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .cm h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: .01em;
+  }
+  .cm-count {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--faint);
+  }
+
+  /* 登录条 */
+  .cm-auth {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .cm-auth .row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .cm-auth .who {
+    color: var(--ink);
+  }
+  .cm-auth button.link {
+    background: none;
+    border: 0;
+    color: var(--faint);
+    font-size: 12px;
+    font-family: inherit;
+    cursor: pointer;
+    padding: 0;
+    transition: color .2s;
+  }
+  .cm-auth button.link:hover { color: var(--acid) }
+  .cm-auth .tip { font-size: 12.5px; color: var(--faint) }
+
+  /* 表单 */
+  .cm-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+    max-width: 420px;
+  }
+  .cm-form label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .1em;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+  .cm-form input,
+  .cm-form textarea {
+    width: 100%;
+    background: #131316;
+    border: 1px solid rgba(255,255,255,.13);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 12px;
+    outline: none;
+    transition: border-color .2s;
+    resize: vertical;
+  }
+  .cm-form input:focus,
+  .cm-form textarea:focus { border-color: rgba(201,242,77,.5) }
+  .cm-form textarea { min-height: 96px; line-height: 1.7 }
+  .cm-form .actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 2px;
+  }
+  .cm-btn {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    padding: 9px 20px;
+    border: 1px solid var(--acid);
+    background: var(--acid);
+    color: #0b0b0c;
+    cursor: pointer;
+    transition: .18s;
+  }
+  .cm-btn:hover { background: #dcff6b; border-color: #dcff6b }
+  .cm-btn[disabled] { opacity: .5; cursor: default }
+  .cm-btn.ghost {
+    background: transparent;
+    border-color: var(--line-2);
+    color: var(--muted);
+  }
+  .cm-btn.ghost:hover { border-color: var(--acid); color: var(--acid); background: transparent }
+
+  .cm-msg {
+    font-size: 12.5px;
+    line-height: 1.6;
+    margin-top: 2px;
+  }
+  .cm-msg.err { color: #ff8b8b }
+  .cm-msg.ok { color: var(--acid) }
+
+  /* 评论列表 */
+  .cm-list { margin-top: 26px }
+  .cm-item {
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+  }
+  .cm-item:first-child { border-top: 0 }
+  .cm-meta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    color: var(--faint);
+  }
+  .cm-avatar {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #1d1d21;
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    font-size: 10px;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .cm-name { color: var(--ink); font-size: 13px }
+  .cm-time { font-family: var(--mono); font-size: 10px }
+  .cm-body {
+    margin: 8px 0 0 31px;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #d6d6db;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .cm-actions {
+    margin: 6px 0 0 31px;
+    display: flex;
+    gap: 14px;
+  }
+  .cm-actions button {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--faint);
+    font-size: 11.5px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: color .2s;
+  }
+  .cm-actions button:hover { color: var(--acid) }
+
+  .cm-replies {
+    margin: 4px 0 0 31px;
+    padding-left: 16px;
+    border-left: 1px solid var(--line);
+  }
+  .cm-replies .cm-item { padding: 12px 0 }
+  .cm-replies .cm-body { margin-left: 27px }
+  .cm-replies .cm-actions { margin-left: 27px }
+
+  .cm-empty {
+    margin-top: 22px;
+    font-size: 13px;
+    color: var(--faint);
+  }
+  .cm-loading { font-size: 12.5px; color: var(--faint); margin-top: 18px }
+
+  @media (max-width: 720px) {
+    .cm-body, .cm-actions { margin-left: 0 }
+    .cm-replies { margin-left: 0 }
+  }
+</style>
+
+<script>
+  import { createClient } from '@supabase/supabase-js';
+
+  const root = document.getElementById('comments') as HTMLElement | null;
+  if (root) {
+    const slug = root.dataset.slug || '';
+    const url = root.dataset.url || '';
+    const key = root.dataset.key || '';
+
+    const supabase = createClient(url, key);
+
+    const authBox = document.getElementById('cm-auth') as HTMLElement;
+    const editorBox = document.getElementById('cm-editor') as HTMLElement;
+    const listBox = document.getElementById('cm-list') as HTMLElement;
+    const countEl = document.getElementById('cm-count') as HTMLElement;
+
+    type Comment = {
+      id: string;
+      parent_id: string | null;
+      user_id: string;
+      author_name: string;
+      content: string;
+      created_at: string;
+    };
+
+    let session: any = null;
+    let comments: Comment[] = [];
+    let replyTo: Comment | null = null;
+    let mode: 'login' | 'signup' = 'login';
+    let busy = false;
+
+    const esc = (s: string) => s; // 用 textContent，避免注入
+    const fmt = (iso: string) => {
+      const d = new Date(iso);
+      const p = (n: number) => String(n).padStart(2, '0');
+      return `${d.getFullYear()}.${p(d.getMonth() + 1)}.${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+    };
+    const initial = (name: string) => (name.trim()[0] || '?').toUpperCase();
+
+    function setName(name: string) {
+      localStorage.setItem('cm_name', name);
+    }
+    function getName(): string {
+      return localStorage.getItem('cm_name') || '';
+    }
+    function displayName(): string {
+      const meta = session?.user?.user_metadata || {};
+      return meta.display_name || getName() || (session?.user?.email || '').split('@')[0] || '访客';
+    }
+
+    /* ---------------- 登录态 UI ---------------- */
+    function renderAuth() {
+      if (session) {
+        const name = displayName();
+        authBox.innerHTML = '';
+        const row = document.createElement('div');
+        row.className = 'row';
+        const who = document.createElement('span');
+        who.className = 'who';
+        who.textContent = name;
+        const out = document.createElement('button');
+        out.className = 'link';
+        out.textContent = '退出';
+        out.onclick = async () => {
+          await supabase.auth.signOut();
+        };
+        row.append(who, out);
+        authBox.append(row);
+        renderEditor();
+      } else {
+        authBox.innerHTML = '';
+        const tip = document.createElement('div');
+        tip.className = 'tip';
+        tip.textContent = '登录后可以评论。没有账号就注册一个，只留昵称和邮箱。';
+        authBox.append(tip);
+        renderAuthForm(authBox, mode);
+        editorBox.hidden = true;
+        editorBox.innerHTML = '';
+      }
+    }
+
+    function renderAuthForm(parent: HTMLElement, m: 'login' | 'signup') {
+      const form = document.createElement('form');
+      form.className = 'cm-form';
+      form.autocomplete = 'on';
+
+      const field = (label: string, type: string, name: string, ph = '') => {
+        const wrap = document.createElement('div');
+        const lb = document.createElement('label');
+        lb.textContent = label;
+        lb.htmlFor = 'cm-' + name;
+        const inp = document.createElement('input');
+        inp.type = type;
+        inp.id = 'cm-' + name;
+        inp.name = name;
+        inp.placeholder = ph;
+        inp.required = true;
+        if (type === 'password') inp.minLength = 6;
+        wrap.append(lb, inp);
+        return { wrap, inp };
+      };
+
+      const nameField = m === 'signup' ? field('昵称', 'text', 'name', '别人看到的名字') : null;
+      const email = field('邮箱', 'email', 'email', 'you@example.com');
+      const pass = field('密码', 'password', 'password', m === 'signup' ? '至少 6 位' : '');
+
+      if (nameField) form.append(nameField.wrap);
+      form.append(email.wrap, pass.wrap);
+
+      const actions = document.createElement('div');
+      actions.className = 'actions';
+
+      const submit = document.createElement('button');
+      submit.className = 'cm-btn';
+      submit.type = 'submit';
+      submit.textContent = m === 'signup' ? '注册' : '登录';
+
+      const toggle = document.createElement('button');
+      toggle.className = 'cm-btn ghost';
+      toggle.type = 'button';
+      toggle.textContent = m === 'signup' ? '已有账号，去登录' : '没账号，去注册';
+      toggle.onclick = () => {
+        mode = m === 'signup' ? 'login' : 'signup';
+        renderAuth();
+      };
+
+      actions.append(submit, toggle);
+      form.append(actions);
+
+      const msg = document.createElement('div');
+      msg.className = 'cm-msg';
+      form.append(msg);
+
+      form.onsubmit = async (e) => {
+        e.preventDefault();
+        if (busy) return;
+        busy = true;
+        submit.disabled = true;
+        msg.className = 'cm-msg';
+        msg.textContent = '';
+
+        const emailVal = (email.inp.value || '').trim();
+        const passVal = pass.inp.value || '';
+        const nameVal = nameField ? (nameField.inp.value || '').trim() : '';
+
+        try {
+          if (m === 'signup') {
+            if (!nameVal) throw new Error('昵称不能空');
+            const { data, error } = await supabase.auth.signUp({
+              email: emailVal,
+              password: passVal,
+              options: { data: { display_name: nameVal } },
+            });
+            if (error) throw error;
+            if (data.session) {
+              setName(nameVal);
+              msg.className = 'cm-msg ok';
+              msg.textContent = '注册成功，已登录。';
+              renderAuth();
+            } else {
+              msg.className = 'cm-msg ok';
+              msg.textContent = '注册成功，去邮箱点一下确认链接，然后回来登录。';
+              mode = 'login';
+              renderAuth();
+            }
+          } else {
+            const { error } = await supabase.auth.signInWithPassword({
+              email: emailVal,
+              password: passVal,
+            });
+            if (error) throw error;
+          }
+        } catch (err: any) {
+          msg.className = 'cm-msg err';
+          msg.textContent = translateError(err?.message || '出错了，再试一次');
+        } finally {
+          busy = false;
+          submit.disabled = false;
+        }
+      };
+
+      parent.append(form);
+    }
+
+    function translateError(m: string) {
+      const s = m.toLowerCase();
+      if (s.includes('invalid login')) return '邮箱或密码不对';
+      if (s.includes('already registered') || s.includes('already been registered')) return '这个邮箱已经注册过了，直接登录';
+      if (s.includes('password should be at least')) return '密码太短，至少 6 位';
+      if (s.includes('unable to validate email')) return '邮箱格式不对';
+      if (s.includes('email not confirmed')) return '邮箱还没验证，去邮箱点确认链接';
+      if (s.includes('rate limit')) return '操作太频繁，等一会儿再试';
+      return m;
+    }
+
+    /* ---------------- 评论输入 ---------------- */
+    function renderEditor() {
+      if (!session) return;
+      editorBox.hidden = false;
+      editorBox.innerHTML = '';
+
+      const form = document.createElement('form');
+      form.className = 'cm-form';
+
+      if (replyTo) {
+        const note = document.createElement('div');
+        note.className = 'cm-msg';
+        note.style.color = 'var(--faint)';
+        note.textContent = `回复 @${replyTo.author_name}`;
+        const cancel = document.createElement('button');
+        cancel.type = 'button';
+        cancel.className = 'cm-btn ghost';
+        cancel.style.marginLeft = '10px';
+        cancel.style.padding = '2px 10px';
+        cancel.textContent = '取消';
+        cancel.onclick = () => {
+          replyTo = null;
+          renderEditor();
+        };
+        note.append(cancel);
+        form.append(note);
+      }
+
+      const ta = document.createElement('textarea');
+      ta.placeholder = replyTo ? `回复 @${replyTo.author_name}…` : '说点什么…';
+      ta.maxLength = 2000;
+      ta.required = true;
+      form.append(ta);
+
+      const actions = document.createElement('div');
+      actions.className = 'actions';
+      const submit = document.createElement('button');
+      submit.className = 'cm-btn';
+      submit.type = 'submit';
+      submit.textContent = '发表';
+      actions.append(submit);
+      form.append(actions);
+
+      const msg = document.createElement('div');
+      msg.className = 'cm-msg';
+      form.append(msg);
+
+      form.onsubmit = async (e) => {
+        e.preventDefault();
+        if (busy) return;
+        const content = ta.value.trim();
+        if (!content) return;
+        busy = true;
+        submit.disabled = true;
+        msg.className = 'cm-msg';
+        msg.textContent = '';
+
+        const { error } = await supabase.from('comments').insert({
+          post_slug: slug,
+          parent_id: replyTo ? replyTo.id : null,
+          user_id: session.user.id,
+          author_name: displayName(),
+          content,
+        });
+
+        busy = false;
+        submit.disabled = false;
+
+        if (error) {
+          msg.className = 'cm-msg err';
+          msg.textContent = '发不出去：' + translateError(error.message);
+          return;
+        }
+
+        ta.value = '';
+        replyTo = null;
+        await loadComments();
+        renderEditor();
+      };
+
+      editorBox.append(form);
+    }
+
+    /* ---------------- 列表 ---------------- */
+    function itemNode(c: Comment, isReply = false): HTMLElement {
+      const wrap = document.createElement('div');
+      wrap.className = 'cm-item';
+
+      const meta = document.createElement('div');
+      meta.className = 'cm-meta';
+
+      const av = document.createElement('span');
+      av.className = 'cm-avatar';
+      av.textContent = initial(c.author_name);
+
+      const nm = document.createElement('span');
+      nm.className = 'cm-name';
+      nm.textContent = c.author_name;
+
+      const tm = document.createElement('span');
+      tm.className = 'cm-time';
+      tm.textContent = fmt(c.created_at);
+
+      meta.append(av, nm, tm);
+
+      const body = document.createElement('div');
+      body.className = 'cm-body';
+      body.textContent = c.content;
+
+      const acts = document.createElement('div');
+      acts.className = 'cm-actions';
+      const reply = document.createElement('button');
+      reply.type = 'button';
+      reply.textContent = '回复';
+      reply.onclick = () => {
+        if (!session) {
+          editorBox.hidden = true;
+          renderAuth();
+          window.scrollTo({ top: authBox.getBoundingClientRect().top + window.scrollY - 120, behavior: 'smooth' });
+          return;
+        }
+        replyTo = c;
+        renderEditor();
+        editorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const ta = editorBox.querySelector('textarea') as HTMLTextAreaElement | null;
+        ta?.focus();
+      };
+      acts.append(reply);
+
+      if (session && session.user.id === c.user_id) {
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.textContent = '删除';
+        del.onclick = async () => {
+          if (!confirm('删掉这条评论？')) return;
+          const { error } = await supabase.from('comments').delete().eq('id', c.id);
+          if (!error) await loadComments();
+        };
+        acts.append(del);
+      }
+
+      wrap.append(meta, body, acts);
+      return wrap;
+    }
+
+    function renderList() {
+      listBox.innerHTML = '';
+      countEl.textContent = comments.length ? `${comments.length} 条` : '';
+
+      if (!comments.length) {
+        const empty = document.createElement('p');
+        empty.className = 'cm-empty';
+        empty.textContent = '还没有评论。第一条留给你。';
+        listBox.append(empty);
+        return;
+      }
+
+      const tops = comments.filter((c) => !c.parent_id);
+      const kids = (id: string) => comments.filter((c) => c.parent_id === id);
+
+      tops.forEach((c) => {
+        const node = itemNode(c);
+        const replies = kids(c.id);
+        if (replies.length) {
+          const box = document.createElement('div');
+          box.className = 'cm-replies';
+          replies.forEach((r) => box.append(itemNode(r, true)));
+          node.append(box);
+        }
+        listBox.append(node);
+      });
+    }
+
+    async function loadComments() {
+      const { data, error } = await supabase
+        .from('comments')
+        .select('id,parent_id,user_id,author_name,content,created_at')
+        .eq('post_slug', slug)
+        .order('created_at', { ascending: true });
+
+      if (error) {
+        listBox.innerHTML = '';
+        const p = document.createElement('p');
+        p.className = 'cm-empty';
+        p.textContent = '评论加载失败：' + error.message;
+        listBox.append(p);
+        return;
+      }
+      comments = (data || []) as Comment[];
+      renderList();
+    }
+
+    /* ---------------- 启动 ---------------- */
+    (async () => {
+      const { data } = await supabase.auth.getSession();
+      session = data.session;
+      renderAuth();
+      if (session) await loadComments();
+      else {
+        // 未登录也能看评论
+        const { data: rows } = await supabase
+          .from('comments')
+          .select('id,parent_id,user_id,author_name,content,created_at')
+          .eq('post_slug', slug)
+          .order('created_at', { ascending: true });
+        comments = (rows || []) as Comment[];
+        renderList();
+      }
+
+      supabase.auth.onAuthStateChange((_event, s) => {
+        session = s;
+        renderAuth();
+        loadComments();
+      });
+    })();
+  }
+</script>

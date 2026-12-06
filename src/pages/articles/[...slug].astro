@@ -1,5 +1,6 @@
 ---
 import Page from '../../layouts/Page.astro';
+import Comments from '../../components/Comments.astro';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -28,6 +29,8 @@ const fmt = (d: Date) =>
     <div class="prose">
       <Content />
     </div>
+
+    <Comments slug={post.id} />
 
     <nav class="pager">
       <a href="/articles">← 回文章列表</a>
