@@ -34,6 +34,9 @@
 - [ ] 等老哥注册 goatcounter（site code 必须填 yanxiaoer），之后才有数据
 - [x] 老哥已在后台发布第一篇《VLM数据标注的工作内容》（slug: yanxiaoer-01），评论组件正常挂载
 - [x] 文章排版放宽：正文 660→860、页面 940→1040、中文两端对齐、字号 16.5
+- [x] **美学栏目上线**：镜头与美学图鉴 473 词 / 19 分类，466 张图本地化（15MB），分类吸顶 + 灯箱放大
+- [x] 首页 04 美学从「筹备中」改为「473 个 →」
+
 - [ ] 填真实内容：视频链接 / 插件安装包 / 封面图
 - [ ] 可选：绑自有域名；加统计（如 GoatCounter）
 
@@ -86,6 +89,12 @@
 - 多级回复：parent_id 递归渲染，超过两层不再缩进
 - 管理：Supabase 控制台 → Table Editor → comments 删评论；Authentication → Users 封人
 - 坑：Astro scoped style 不作用于 JS 动态创建的元素 → 评论样式必须 `is:global`
+
+## 美学（图鉴）
+- 数据：`src/data/aesthetics.json`（19 分类 / 473 词，来源 ChatGPT Sites 的 cinema 页）
+- 图片：`public/aesthetics/`（466 张，SVG 示意 + JPG 示例，共 15MB）
+- 页面：`src/pages/aesthetics.astro`，分类锚点吸顶、4→3→2 列响应式、灯箱（ESC/点击关闭）
+- 加词条：往 JSON 里加一项，图片丢 `public/aesthetics/`，路径写 `/aesthetics/文件名`
 
 ## 下一步
 老哥登录 app.pagescms.org 验证后台 → 有不顺手的地方调 .pages.yml → 补内容
