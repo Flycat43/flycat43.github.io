@@ -53,6 +53,7 @@
 - 技术栈：Astro 5 静态输出，GitHub Pages 托管
 
 ## 踩过的坑
+- 正文里又写 `# 标题` → 页面出现两个大标题（老哥的《钱呢？》踩过）；已删源文件里的重复行，并在 `.prose > h1:first-child` 加 `display:none` 兜底
 - Google Fonts 在本机/国内拿不到 Noto Serif SC → 用 CSS API 的 `text=` 参数取两字子集 woff2，
   Vite 自动 base64 内联（1.4KB），比全量中文字体（数 MB）靠谱得多
 - Astro `<style is:inline>` 里的 `{变量}` 不插值，原样输出 → 必须 `set:html` + 模板字符串
