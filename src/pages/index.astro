@@ -3,7 +3,11 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import videosData from '../data/videos.json';
 import pluginsData from '../data/plugins.json';
-import aesthetics from '../data/aesthetics.json';
+const aesFiles = import.meta.glob('../data/aesthetics/*.json', { eager: true }) as Record<string, any>;
+const aestheticsCount = Object.values(aesFiles).reduce(
+  (s: number, m: any) => s + ((m.default ?? m).items?.length ?? 0),
+  0
+);
 
 const videos = videosData.list;
 const plugins = pluginsData.list;
@@ -71,7 +75,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <a class="mod" href="/aesthetics">
       <span class="num">04</span>
       <span class="label">美学</span>
-      <span class="sub">{pad(aesthetics.total)} 个</span>
+      <span class="sub">{pad(aestheticsCount)} 个</span>
       <span class="arw">→</span>
     </a>
     <a class="mod is-soon" href="/embodied">

@@ -1,8 +1,17 @@
 ---
 import Page from '../layouts/Page.astro';
-import data from '../data/aesthetics.json';
 
-const total = String(data.total);
+// 每个分类一个 JSON，Vite 静态收集，构建时合并
+const files = import.meta.glob('../data/aesthetics/*.json', { eager: true }) as Record<string, any>;
+
+const categories = Object.entries(files)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([, mod]) => {
+    const d = mod.default ?? mod;
+    return { ...d, id: 'c' + d.num };
+  });
+
+const total = String(categories.reduce((s: number, c: any) => s + c.items.length, 0));
 ---
 <Page
   title="美学"
@@ -11,7 +20,7 @@ const total = String(data.total);
   desc="473 个词，一词一图。景别、运镜、构图、光线、色彩、剪辑——能叫出名字的，都在这里。"
 >
   <nav class="cats" aria-label="分类">
-    {data.categories.map((c) => (
+    {categories.map((c) => (
       <a href={`#${c.id}`}>
         <b>{c.num}</b>
         <span>{c.title}</span>
@@ -20,7 +29,7 @@ const total = String(data.total);
     ))}
   </nav>
 
-  {data.categories.map((c) => (
+  {categories.map((c) => (
     <section class="cat" id={c.id}>
       <div class="cat-head">
         <h2><span>{c.num}</span>{c.title}</h2>

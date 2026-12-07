@@ -102,6 +102,41 @@ collections:
                 required: false
                 hint: 可选，不上传就显示灰底播放键
 
+  # ---------------- 美学图鉴 ----------------
+  - name: aesthetics
+    label: 美学图鉴
+    folder: src/data/aesthetics
+    create: true
+    delete: false
+    extension: json
+    format: json
+    identifier_field: title
+    summary: "{{fields.num}} {{fields.title}}"
+    sortable_fields: [num]
+    fields:
+      - name: num
+        label: 编号
+        widget: string
+        hint: 两位数，如 01、02，决定排序
+      - name: title
+        label: 分类名
+        widget: string
+      - name: items
+        label: 词条
+        widget: list
+        summary: "{{fields.name}}"
+        fields:
+          - name: name
+            label: 名称
+            widget: string
+          - name: tag
+            label: 标签
+            widget: string
+            hint: AI 示例图 / 示意图
+          - name: img
+            label: 图片
+            widget: image
+
   # ---------------- 插件 ----------------
   - name: plugins
     label: 插件
