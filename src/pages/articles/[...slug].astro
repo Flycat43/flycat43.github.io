@@ -99,18 +99,28 @@ const fmt = (d: Date) =>
     text-align: left;
   }
   .prose :global(h2){
-    margin: 42px 0 14px;
-    font-size: 20px;
+    margin: 46px 0 16px;
+    font-size: 25px;
     font-weight: 500;
     letter-spacing: .01em;
-    color: var(--ink);
+    color: #f2f2f4;
   }
   .prose :global(h3){
-    margin: 38px 0 12px;
-    font-size: 19px;
-    font-weight: 500;
+    margin: 48px 0 15px;
+    font-size: 22px;
+    font-weight: 600;
     letter-spacing: .01em;
-    color: var(--ink);
+    color: #f7f7f9;
+  }
+  /* 章节前一条酸绿短线，扫读时能一眼看出分段 */
+  .prose :global(h3)::before{
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: .78em;
+    background: var(--acid);
+    margin-right: 11px;
+    vertical-align: -.04em;
   }
   .prose :global(p){ margin: 0 0 18px }
   /* 正文开头若又写了一遍标题，隐藏它（页头已经有了） */
