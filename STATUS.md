@@ -102,6 +102,7 @@
 - secret：`DEEPSEEK_API_KEY` 已存仓库 secrets
 - 首页 06 模块「简讯」→ `/news/raw/`（翻页播放器）
 - **首页红框区**：名字右侧显示当天简讯摘要（导语 3 行 + 前 3 条），点进去 `/news/` 看完整简讯；移动端排在简介下方
+- **首页内容整体右移**：左栏 padding-left `clamp(26px,13.5vw,230px)`（名字左缘 4.8% → 13.5%），照片列收窄 `52vw → 48vw` 让位；≤1300px 断点回落到 8vw 防挤压；简讯离照片保持 36–43px
 
 ## 美学（图鉴）
 - 数据：`src/data/aesthetics.json`（19 分类 / 473 词，来源 ChatGPT Sites 的 cinema 页）
