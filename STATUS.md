@@ -53,6 +53,8 @@
 - 技术栈：Astro 5 静态输出，GitHub Pages 托管
 
 ## 踩过的坑
+- GitHub Actions 用 GITHUB_TOKEN push 的提交**不会触发其他 workflow**（防递归）→ news.yml 里必须显式 `gh workflow run deploy.yml`，并给 `actions: write` 权限
+- InfoQ 的 RSS description 是「点击查看原文>」，会被当成摘要 → 抓取时过滤短摘要并去原文页取 meta description
 - 正文里又写 `# 标题` → 页面出现两个大标题（老哥的《钱呢？》踩过）；已删源文件里的重复行，并在 `.prose > h1:first-child` 加 `display:none` 兜底
 - Google Fonts 在本机/国内拿不到 Noto Serif SC → 用 CSS API 的 `text=` 参数取两字子集 woff2，
   Vite 自动 base64 内联（1.4KB），比全量中文字体（数 MB）靠谱得多
@@ -90,6 +92,14 @@
 - 多级回复：parent_id 递归渲染，超过两层不再缩进
 - 管理：Supabase 控制台 → Table Editor → comments 删评论；Authentication → Users 封人
 - 坑：Astro scoped style 不作用于 JS 动态创建的元素 → 评论样式必须 `is:global`
+
+## AI 资讯（/news）
+- 形态：整屏播放器，一屏一条，滚轮/↑↓ 切换；顶部往期条按天分组，点击跳到当天第一条
+- 数据：`src/data/news.json`（9 个源，10 天窗口，最多 240 条）
+- 抓取：`scripts/fetch_news.py`（标准库，RSS + Atom 兼容；无摘要的抓原文 meta 兜底）
+- 源：量子位 / 36氪 / IT之家 / 雷峰网 / 极客公园 / InfoQ（关键词过滤）+ TechCrunch AI / The Verge AI / Hacker News（全收）
+- 自动：`.github/workflows/news.yml` 每天 01:00 UTC（北京 9:00）抓取 → 提交 → **显式 gh workflow run deploy.yml**（GITHUB_TOKEN 的 push 不会触发别的 workflow）
+- 首页 06 模块，计数自动
 
 ## 美学（图鉴）
 - 数据：`src/data/aesthetics.json`（19 分类 / 473 词，来源 ChatGPT Sites 的 cinema 页）
