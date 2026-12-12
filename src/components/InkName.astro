@@ -1,0 +1,100 @@
+---
+// 以 100 × 100 字面、86 的基线沿马善政三字的笔锋走。路径只揭开原字，不代替字形。
+const letters = [
+  { char: '颜', strokes: [
+    ['M36 9 Q39 13 40 20', 11, 0, 90],
+    ['M26 25 Q35 20 49 21', 8, 64, 100],
+    ['M27 32 L31 39', 8, 152, 71],
+    ['M48 28 L38 42', 9, 205, 85],
+    ['M24 47 Q34 41 51 43', 8, 269, 112],
+    ['M25 46 Q26 76 9 94', 8, 347, 177],
+    ['M40 49 L30 62', 8, 480, 80],
+    ['M45 58 Q42 64 30 74', 8, 544, 90],
+    ['M47 70 Q38 85 28 94', 10, 612, 122],
+    ['M55 26 Q70 22 87 23', 9, 704, 114],
+    ['M70 24 L64 38', 9, 784, 95],
+    ['M59 40 L57 73', 7, 845, 122],
+    ['M60 39 Q69 36 80 39 L80 74', 11, 929, 145],
+    ['M69 48 Q68 79 51 87', 9, 1043, 145],
+    ['M72 76 Q83 81 87 86', 12, 1150, 112],
+  ] },
+  { char: '小', strokes: [
+    ['M51 20 Q55 24 54 36 L53 76 Q52 91 44 83 L34 75', 14, 1190, 305],
+    ['M28 49 Q21 57 20 68', 14, 1425, 145],
+    ['M68 52 Q83 56 90 69', 15, 1538, 170],
+  ] },
+  { char: '二', strokes: [
+    ['M30 35 Q47 30 61 30', 13, 1650, 192],
+    ['M9 71 Q33 63 76 60 Q85 60 91 64', 15, 1820, 300],
+  ] },
+] as const;
+---
+<h1 class="name" aria-label="颜小二">
+  {letters.map(({char, strokes}, i) => (
+    <svg class="ch" aria-hidden="true" viewBox="0 0 100 100" style={`--finish:${[1200,1640,2050][i]}ms`}>
+      <defs>
+        <mask id={`ink-${i}`} maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+          <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round">
+            {strokes.map(([d,width,delay,duration]) => (
+              <path d={d} stroke-width={width} pathLength="1" style={`--at:${delay}ms;--time:${duration}ms`} />
+            ))}
+          </g>
+          <rect width="100" height="100" fill="white" />
+        </mask>
+      </defs>
+      <text x="0" y="86" fill="currentColor" mask={`url(#ink-${i})`}>{char}</text>
+    </svg>
+  ))}
+</h1>
+
+<script>
+  const name = document.querySelector<HTMLElement>('.name');
+  name?.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ink = name.getAnimations({subtree: true});
+    if (ink.some(a => a.playState === 'running')) return;
+    for (const animation of ink) {
+      animation.playbackRate = 1.45;
+      animation.currentTime = 0;
+      animation.play();
+    }
+  });
+</script>
+
+<style>
+  .name {
+    grid-area: signature;
+    width: 1em;
+    display: grid;
+    align-self: center;
+    justify-items: start;
+    margin: 0;
+    color: #f1f0ec;
+    font-size: var(--signature);
+    line-height: 1;
+    user-select: none;
+  }
+  .ch { display: block; width: 100%; overflow: visible; transform: rotate(-5deg) }
+  .ch:nth-child(2) { width: 84%; transform: translate(16%, -1%) rotate(4deg) }
+  .ch:nth-child(3) { width: 95%; transform: translate(7%, 0) rotate(-3deg) }
+  text { font: 400 100px 'YZ Name','Ma Shan Zheng','STKaiti','KaiTi',serif }
+  @media (prefers-reduced-motion: no-preference) {
+    path { stroke-dasharray: 1; animation: write var(--time) ease-in-out var(--at) both }
+    rect { animation: finish .14s ease var(--finish) both }
+    text { animation: register .56s ease-out calc(var(--finish) - 100ms) both }
+  }
+  /* 圆笔端即使在长度为零时也会留白点，起笔之前要遮住。 */
+  @keyframes write {
+    0% { opacity: 0; stroke-dashoffset: 1 }
+    5% { opacity: 1 }
+    100% { opacity: 1; stroke-dashoffset: 0 }
+  }
+  @keyframes finish { from { opacity: 0 } to { opacity: 1 } }
+  @keyframes register {
+    0%, 100% { text-shadow: none }
+    28% { text-shadow: 0 -1.2px 1px #ff5a3c55, 0 1.2px 1px #3fd0ff66 }
+  }
+  @media (max-width: 900px) {
+    .name { position: absolute; left: var(--edge); bottom: calc(100% + 8px); z-index: 1 }
+  }
+</style>
