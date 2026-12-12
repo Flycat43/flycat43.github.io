@@ -100,7 +100,8 @@
 - 抓取：`scripts/fetch_news.py`，13 个源（量子位/36氪/IT之家/雷峰网/极客公园/InfoQ/钛媒体 + TechCrunch AI/The Verge AI/Hacker News/OpenAI/Hugging Face/Google AI），10 天窗口
 - 自动：`.github/workflows/news.yml` 每天 01:00 UTC（北京 9:00）抓取 → 生成简讯 → 提交 → **显式 gh workflow run deploy.yml**
 - secret：`DEEPSEEK_API_KEY` 已存仓库 secrets
-- 首页 06 模块「简讯」
+- 首页 06 模块「简讯」→ `/news/raw/`（翻页播放器）
+- **首页红框区**：名字右侧显示当天简讯摘要（导语 3 行 + 前 3 条），点进去 `/news/` 看完整简讯；移动端排在简介下方
 
 ## 美学（图鉴）
 - 数据：`src/data/aesthetics.json`（19 分类 / 473 词，来源 ChatGPT Sites 的 cinema 页）
