@@ -194,11 +194,11 @@ const columns = [
   .masthead {
     grid-area: mast;
     display: grid;
-    grid-template-areas: 'qr' 'signature';
-    grid-template-rows: auto 1fr;
+    grid-template-areas: 'signature' 'qr';
+    grid-template-rows: 1fr auto;
     justify-items: center;
     gap: 20px;
-    padding-block: clamp(18px, 3svh, 32px) clamp(24px, 7svh, 104px);
+    padding-block: clamp(18px, 3svh, 32px) clamp(24px, 5.7svh, 104px);
   }
   .identity {
     grid-area: copy;
