@@ -65,16 +65,18 @@ const columns = [
           <circle cx="8.5" cy="8.5" r="6.1"/><path d="m13 13 4.6 4.6"/>
         </svg>搜索
       </a>
-      <button class="wechat" type="button" popovertarget="wechat-large" aria-label="微信公众号，放大流浪的吃货二维码">
-        <img src="/wechat-official.png" width="882" height="882" alt="" />
-        <span>微信公众号</span>
-      </button>
-      <div id="wechat-large" popover="auto" role="dialog" aria-label="微信公众号：流浪的吃货">
-        <img src="/wechat-official.png" width="882" height="882" alt="流浪的吃货 微信公众号二维码" />
-        <button type="button" popovertarget="wechat-large" popovertargetaction="hide" aria-label="关闭">×</button>
+      <div class="masthead">
+        <button class="wechat" type="button" popovertarget="wechat-large" aria-label="微信公众号，放大流浪的吃货二维码">
+          <img src="/wechat-official.png" width="882" height="882" alt="" />
+          <span>微信公众号</span>
+        </button>
+        <div id="wechat-large" popover="auto" role="dialog" aria-label="微信公众号：流浪的吃货">
+          <img src="/wechat-official.png" width="882" height="882" alt="流浪的吃货 微信公众号二维码" />
+          <button type="button" popovertarget="wechat-large" popovertargetaction="hide" aria-label="关闭">×</button>
+        </div>
+        <InkName />
       </div>
       <div class="identity">
-        <InkName />
         {brief && (
           <a class="brief" href="/news" aria-label={`查看完整简讯 · ${briefDate} AI 简讯`}>
             <div class="b-kick">
@@ -167,9 +169,9 @@ const columns = [
 
 <style>
   .cover {
+    --copy-limit: 680px;
     --ease: cubic-bezier(.2,.75,.22,1);
     --bar: clamp(84px, 11.5svh, 112px);
-    --edge: clamp(7vw, 32vw - 267px, 13.5vw);
     --gutter: clamp(36px, 3.15vw, 68px);
     --signature: clamp(90px, min(11.3vw, 17.8svh), 182px);
     --soft: #a9aaaf;
@@ -182,15 +184,36 @@ const columns = [
   }
   .panel {
     position: relative;
+    display: grid;
+    grid-template-columns: clamp(120px, 14vw, 216px) minmax(0, 1fr);
+    grid-template-areas: 'mast copy';
+    column-gap: clamp(24px, 2.65vw, 64px);
+    padding-right: var(--gutter);
+  }
+  /* 书法和二维码共用一条中轴，不再占用简讯的列宽。 */
+  .masthead {
+    grid-area: mast;
+    display: grid;
+    grid-template-areas: 'qr' 'signature';
+    grid-template-rows: auto 1fr;
+    justify-items: center;
+    gap: 20px;
+    padding-block: clamp(18px, 3svh, 32px) clamp(24px, 7svh, 104px);
+  }
+  .identity {
+    grid-area: copy;
+    place-self: center;
+    width: min(100%, var(--copy-limit));
     display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    padding: 62px var(--gutter) 28px var(--edge);
+    flex-direction: column;
+    gap: clamp(28px, 4.5svh, 58px);
+    padding-block: 62px 28px;
   }
   .srch {
     position: absolute;
     top: clamp(6px, 1.6svh, 24px);
-    left: max(var(--edge), 100% - var(--gutter) - 670px);
+    grid-area: copy;
+    left: max(0px, (100% - var(--copy-limit)) / 2);
     display: inline-flex;
     gap: 9px;
     align-items: center;
@@ -208,7 +231,7 @@ const columns = [
     border: 0; padding: 0; background: none; cursor: pointer; font-family: inherit;
   }
   .wechat {
-    position: absolute; z-index: 2; top: 24px; left: clamp(24px, 2.1vw, 40px);
+    grid-area: qr; z-index: 2;
     display: grid; justify-items: center; gap: 7px;
     width: 98px; color: #bcbcc1; font-size: 12px; line-height: 1.5;
     letter-spacing: .09em; white-space: nowrap; cursor: zoom-in;
@@ -225,24 +248,11 @@ const columns = [
     color: white; font-size: 28px; line-height: 1; outline-offset: -3px;
   }
   @media (min-width: 901px) and (max-width: 1259px) {
-    .wechat { top: 14px; left: 12px; width: 68px; font-size: 11px; gap: 4px }
-    .srch { left: max(100px, var(--edge)) }
-    .panel { padding-left: max(88px, var(--edge)) }
-  }
-  @media (min-width: 901px) and (max-width: 1100px) {
-    .cover .identity { column-gap: 20px; --signature: min(10.5vw, 17.8svh) }
-  }
-  .identity {
-    display: grid;
-    width: min(100%, 670px);
-    grid-template-columns: var(--signature) minmax(0, 1fr);
-    grid-template-areas: 'signature news' 'bio bio';
-    gap: clamp(25px, 4.5svh, 58px) clamp(24px, 3.1vw, 56px);
-    align-items: center;
+    .wechat { width: 68px; font-size: 11px; gap: 4px }
   }
 
   /* 简讯｜只让一条导语和三个标题主导阅读节奏 */
-  .brief { grid-area: news; display: block; min-width: 0; overflow-wrap: anywhere }
+  .brief { display: block; min-width: 0; overflow-wrap: anywhere }
   .brief:focus-visible { outline-offset: 8px }
   .b-kick, .edition, .b-more, .latin { display: flex; align-items: center }
   .b-kick { gap: 14px; justify-content: space-between; line-height: 1.5 }
@@ -306,7 +316,7 @@ const columns = [
   }
 
   /* 落款与联系方式 */
-  .side { grid-area: bio; min-width: 0 }
+  .side { min-width: 0 }
   .latin { margin: 0; gap: 16px; letter-spacing: .32em; font-size: 11px; color: #bebfc2 }
   .latin::before, .latin::after { content: ''; height: 1px; transform-origin: left }
   .latin::before { width: 38px; background: var(--acid) }
@@ -403,15 +413,14 @@ const columns = [
   @keyframes line { from { transform: scaleX(0) } }
   @keyframes settle { from { opacity: 0; transform: translateY(10px) } }
 
-  @media (min-width:901px) and (max-width:1150px) {
-    .contact { flex-direction: column; gap: 5px }
+  @media (min-width:901px) and (max-width:1200px) {
+    .contact { flex-direction: column; gap: 3px }
     .contact > * { grid-template-columns: 54px 1fr; min-height: 0; align-items: baseline }
     .b-list li { grid-template-columns: 24px minmax(0,1fr) }
   }
   @media (min-width:901px) and (max-height:895px) {
-    .panel { padding-block: 56px 20px }
+    .identity { padding-block: 56px 20px; row-gap: 24px }
     .srch { top: 6px }
-    .identity { row-gap: 24px }
     .intro { margin-block: 10px 14px; font-size: 15.5px; line-height: 1.75 }
     .b-list { margin-top: 12px }
     .b-list li { padding-block: 9px }
@@ -421,7 +430,19 @@ const columns = [
     .b-list b { font-size: 14px }
     .b-more { margin-top: 5px }
   }
-  @media (min-width:901px) and (max-height:759px), (min-width:901px) and (max-width:1150px) and (max-height:803px) {
+  @media (min-width:901px) and (max-width:1200px) {
+    .intro { margin-block: 8px 12px; font-size: 15px; line-height: 1.65 }
+  }
+  @media (min-width:1201px) {
+    .b-lead { font-size: clamp(14px, 1.08vw, 16.5px); text-wrap: balance }
+    .b-list b { font-size: clamp(15px, 1.12vw, 17.5px) }
+    .desc { max-width: 87%; font-size: clamp(13.5px, 1.01vw, 15.5px); text-wrap: pretty }
+  }
+  @media (min-width:1201px) and (max-height:759px) {
+    .b-lead { -webkit-line-clamp: 2; font-size: 14px }
+    .story { --leading: 21px }
+  }
+  @media (min-width:901px) and (max-width:1200px) and (max-height:803px) {
     .story { height: calc(var(--leading) * 2 + 4px) }
   }
   @media (min-width:901px) and (max-height:719px) {
@@ -430,6 +451,9 @@ const columns = [
     .story { height: auto }
     .note { display: none }
     .identity { row-gap: 16px }
+  }
+  @media (min-width:901px) and (max-height:679px) {
+    .b-list li { padding-block: 6px }
   }
   @media (max-width:900px) {
     .cover {
@@ -444,14 +468,15 @@ const columns = [
                   linear-gradient(0deg, var(--bg) 0%, transparent 30%);
     }
     .portrait img { object-position: 58% 40% }
-    .panel { padding: 16px var(--edge) 34px; justify-content: center }
+    .panel { display: flex; padding: 16px var(--edge) 34px; justify-content: center }
+    .masthead { display: contents }
     .srch { top: calc(12px - var(--image)); left: auto; right: var(--edge); color: var(--bg) }
     .srch:is(:hover, :focus-visible) { color: var(--bg); outline-color: var(--bg) }
     .wechat {
-      top: calc(16px - var(--image)); left: var(--edge); width: 68px;
+      position: absolute; top: calc(16px - var(--image)); left: var(--edge); width: 68px;
       color: var(--ink); font-size: 11px; gap: 5px; text-shadow: 0 1px 3px #000;
     }
-    .identity { display: flex; flex-direction: column; width: 100%; align-items: stretch; gap: 24px }
+    .identity { width: 100%; padding: 0; gap: 24px }
     .intro { font-size: 16px; margin: 14px 0 18px; text-wrap: balance }
     .contact { font-size: 14px }
     .brief { order: 3; padding-top: 24px; border-top: 1px solid var(--line-2) }
