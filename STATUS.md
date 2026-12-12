@@ -93,13 +93,14 @@
 - 管理：Supabase 控制台 → Table Editor → comments 删评论；Authentication → Users 封人
 - 坑：Astro scoped style 不作用于 JS 动态创建的元素 → 评论样式必须 `is:global`
 
-## AI 资讯（/news）
-- 形态：整屏播放器，一屏一条，滚轮/↑↓ 切换；顶部往期条按天分组，点击跳到当天第一条
-- 数据：`src/data/news.json`（9 个源，10 天窗口，最多 240 条）
-- 抓取：`scripts/fetch_news.py`（标准库，RSS + Atom 兼容；无摘要的抓原文 meta 兜底）
-- 源：量子位 / 36氪 / IT之家 / 雷峰网 / 极客公园 / InfoQ（关键词过滤）+ TechCrunch AI / The Verge AI / Hacker News（全收）
-- 自动：`.github/workflows/news.yml` 每天 01:00 UTC（北京 9:00）抓取 → 提交 → **显式 gh workflow run deploy.yml**（GITHUB_TOKEN 的 push 不会触发别的 workflow）
-- 首页 06 模块，计数自动
+## AI 简讯（/news）
+- **简讯**：`/news/`，每天一份，往期按日期切换（`/news/2026-12-12/`）；源文件 `src/content/news/YYYY-MM-DD.md`
+- **原始流**：`/news/raw/`，一屏一条滚轮切换，往期条按天分组
+- 生成：`scripts/make_brief.py` 调 DeepSeek（deepseek-chat），把当天 93 条重编成导语 + 3–5 板块 + 每条一句话带链接；最多喂 55 条
+- 抓取：`scripts/fetch_news.py`，13 个源（量子位/36氪/IT之家/雷峰网/极客公园/InfoQ/钛媒体 + TechCrunch AI/The Verge AI/Hacker News/OpenAI/Hugging Face/Google AI），10 天窗口
+- 自动：`.github/workflows/news.yml` 每天 01:00 UTC（北京 9:00）抓取 → 生成简讯 → 提交 → **显式 gh workflow run deploy.yml**
+- secret：`DEEPSEEK_API_KEY` 已存仓库 secrets
+- 首页 06 模块「简讯」
 
 ## 美学（图鉴）
 - 数据：`src/data/aesthetics.json`（19 分类 / 473 词，来源 ChatGPT Sites 的 cinema 页）
