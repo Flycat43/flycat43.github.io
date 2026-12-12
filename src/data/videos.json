@@ -1,6 +1,14 @@
 {
   "list": [
     {
+      "platform": "本地",
+      "title": "归圆 · 中国",
+      "dur": "0:27",
+      "date": "2026.12.13",
+      "href": "/videos/guiyuan-china.mp4",
+      "cover": "/covers/guiyuan-china.webp"
+    },
+    {
       "platform": "Bilibili",
       "title": "用一个例子讲清楚：模型为什么会「胡说」",
       "dur": "3:42",
