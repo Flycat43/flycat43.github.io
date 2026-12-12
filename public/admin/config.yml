@@ -180,3 +180,25 @@ collections:
                 label: 源码地址
                 widget: string
                 required: false
+
+  - name: games
+    label: 游戏
+    files:
+      - name: list
+        label: 游戏清单
+        file: src/data/games.json
+        fields:
+          - name: list
+            label: 游戏
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: 游戏名, widget: string }
+              - name: slug
+                label: 游戏目录名
+                widget: string
+                pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', '请用小写字母、数字和连字符']
+                hint: 先将游戏文件放入 public/games/目录名/index.html，这里只填目录名，例如 wugang-radio
+              - { name: kind, label: 类型, widget: string }
+              - { name: desc, label: 简介, widget: text }
+              - { name: cover, label: 封面图, widget: image }

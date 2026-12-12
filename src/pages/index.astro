@@ -4,6 +4,7 @@ import InkName from '../components/InkName.astro';
 import { getCollection } from 'astro:content';
 import videosData from '../data/videos.json';
 import pluginsData from '../data/plugins.json';
+import gamesData from '../data/games.json';
 import newsData from '../data/news.json';
 const aesFiles = import.meta.glob('../data/aesthetics/*.json', { eager: true }) as Record<string, any>;
 const aestheticsCount = Object.values(aesFiles).reduce(
@@ -54,6 +55,7 @@ const columns = [
   ['/aesthetics', '美学', `${pad(aestheticsCount)} 个`],
   ['/embodied', '具身智能', '筹备中'],
   ['/news/raw', '简讯', `${pad(newsData.items.length)} 条`],
+  ['/games/', '游戏', `${pad(gamesData.list.length)} 款`],
 ];
 ---
 <Base title="颜小二">
@@ -130,7 +132,7 @@ const columns = [
 
   </main>
 
-  <nav class="modules" aria-label="内容板块">
+  <nav class="modules" aria-label="内容板块" style={`--columns:${columns.length}`}>
     {columns.map(([href,label,count],i) => (
       <a class:list={['mod', {'is-soon': href === '/embodied'}]} href={href} style={`--i:${i}`}>
         <span class="num">{pad(i + 1)}</span>
@@ -355,7 +357,7 @@ const columns = [
   .modules {
     position: relative;
     height: var(--bar); border-top: 1px solid var(--line-2);
-    display: grid; grid-template-columns: repeat(6, minmax(0,1fr));
+    display: grid; grid-template-columns: repeat(var(--columns), minmax(0,1fr));
   }
   .mod {
     display: grid; position: relative; align-items: center; align-content: center;
@@ -414,6 +416,7 @@ const columns = [
   @keyframes settle { from { opacity: 0; transform: translateY(10px) } }
 
   @media (min-width:901px) and (max-width:1200px) {
+    .mod { padding-inline: 1.4vw; column-gap: .8vw }
     .contact { flex-direction: column; gap: 3px }
     .contact > * { grid-template-columns: 54px 1fr; min-height: 0; align-items: baseline }
     .b-list li { grid-template-columns: 24px minmax(0,1fr) }
@@ -488,6 +491,7 @@ const columns = [
     .modules { height: auto; grid-template-columns: repeat(2,minmax(0,1fr)) }
     .mod { height: 84px; padding: 0 var(--edge); border-bottom: 1px solid var(--line) }
     .mod:nth-child(2n)::after { display: none }
+    .mod:last-child:nth-child(odd) { grid-column: 1 / -1 }
   }
   @media (max-width:560px) {
     .contact { flex-direction: column; gap: 0 }

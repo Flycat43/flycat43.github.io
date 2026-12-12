@@ -1,0 +1,64 @@
+---
+import Page from '../layouts/Page.astro';
+import games from '../data/games.json';
+
+const count = String(games.list.length).padStart(2, '0');
+for (const game of games.list) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(game.slug)) {
+    throw new Error('游戏目录名只能使用小写字母、数字和连字符');
+  }
+}
+---
+<Page title="游戏" en="Games" count={`${count} 款`}>
+  <main>
+    {games.list.map((game) => (
+      <article>
+        <div class="scene">
+          <img src={game.cover} alt="" width="1000" height="563" />
+        </div>
+        <div class="copy">
+          <span class="kind">{game.kind}</span>
+          <h2>
+            <a href={`/games/${game.slug}/`} target="_blank" rel="noopener noreferrer">
+              {game.title}
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.25" fill="none">
+                <path d="M2 14 13 3M3 3h10v10" />
+              </svg>
+            </a>
+          </h2>
+          <p>{game.desc}</p>
+        </div>
+      </article>
+    ))}
+  </main>
+</Page>
+
+<style>
+  main { margin-top: 36px }
+  article {
+    position: relative; display: grid; align-items: center;
+    grid-template-columns: 57% minmax(0,1fr); gap: clamp(24px,4vw,58px);
+  }
+  article + article { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--line) }
+  .scene { overflow: hidden }
+  img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .5s ease }
+  .kind { color: var(--muted); font-size: 13px; letter-spacing: .08em }
+  h2 { margin: 12px 0 14px; font-size: clamp(25px,3vw,36px); font-weight: 500; line-height: 1.45 }
+  a {
+    display: inline-flex; align-items: center; gap: 12px; min-height: 44px;
+    text-decoration: underline; text-underline-offset: .23em; text-decoration-thickness: 1px;
+    text-decoration-color: var(--line-2); transition: color .2s;
+  }
+  a::after { content: ''; position: absolute; inset: 0 }
+  svg { color: var(--acid); flex: none; transition: transform .25s }
+  p { margin: 0; font-size: 16px; color: #c9c9ce; text-wrap: pretty }
+  article:is(:hover,:focus-within) a { color: var(--acid); text-decoration-color: currentColor }
+  article:is(:hover,:focus-within) svg { transform: translate(2px,-2px) }
+  article:is(:hover,:focus-within) img { transform: scale(1.025) }
+  @media (max-width: 740px) {
+    main { margin-top: 26px }
+    article { grid-template-columns: 1fr; gap: 20px }
+    h2 { margin: 4px 0 8px }
+    p { font-size: 15px }
+  }
+</style>
