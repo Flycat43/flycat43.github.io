@@ -15,6 +15,35 @@ const plugins = pluginsData.list;
 
 const postCount = (await getCollection('posts', ({ data }) => !data.draft)).length;
 const pad = (n: number) => String(n).padStart(2, '0');
+
+// 最新一期简讯：抽导语 + 前三条
+const briefs = (await getCollection('newsBriefs')).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime()
+);
+const brief = briefs[0];
+let briefLead = '';
+let briefItems: { title: string; desc: string }[] = [];
+if (brief) {
+  for (const raw of (brief.body ?? '').split('\n')) {
+    const l = raw.trim();
+    if (!l) continue;
+    if (!briefLead && !l.startsWith('#') && !l.startsWith('-') && !l.startsWith('---')) {
+      briefLead = l;
+      continue;
+    }
+    const m = l.match(/^-\s*\*\*(.+?)\*\*\s*[—–-]+\s*(.+)$/);
+    if (m) {
+      const desc = m[2]
+        .replace(/\s*\[原文\]\([^)]*\)\s*$/, '')
+        .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+        .trim();
+      briefItems.push({ title: m[1], desc });
+    }
+  }
+  briefItems = briefItems.slice(0, 3);
+}
+const bd = brief?.data.date;
+const briefDate = bd ? `${bd.getMonth() + 1} 月 ${bd.getDate()} 日` : '';
 ---
 <Base title="颜小二">
   <main class="stage">
@@ -28,6 +57,21 @@ const pad = (n: number) => String(n).padStart(2, '0');
           <span class="ch" data-ch="小"><span>小</span></span>
           <span class="ch" data-ch="二"><span>二</span></span>
         </h1>
+
+        {brief && (
+          <a class="brief" href="/news">
+            <span class="b-kick">简讯 · {briefDate}</span>
+            {briefLead && <p class="b-lead">{briefLead}</p>}
+            {briefItems.length > 0 && (
+              <ul class="b-list">
+                {briefItems.map((it) => (
+                  <li><b>{it.title}</b><span>{it.desc}</span></li>
+                ))}
+              </ul>
+            )}
+            <span class="b-more">看全部 <i>→</i></span>
+          </a>
+        )}
 
         <div class="side">
           <span class="rule"></span>
@@ -85,7 +129,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <span class="sub">筹备中</span>
       <span class="arw">→</span>
     </a>
-    <a class="mod" href="/news">
+    <a class="mod" href="/news/raw">
       <span class="num">06</span>
       <span class="label">简讯</span>
       <span class="sub">{pad(newsData.items.length)} 条</span>
@@ -150,11 +194,15 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
   /* ---------- 姓名：三个字错开斜放 ---------- */
   .identity{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: clamp(26px, 3vh, 36px);
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: clamp(28px, 3.4vw, 56px);
+    row-gap: clamp(26px, 3vh, 36px);
+    align-items: start;
+    width: 100%;
   }
+  .name{ grid-column: 1; grid-row: 1 }
+  .side{ grid-column: 1 / -1; grid-row: 2 }
 
   .name{
     display: flex;
@@ -236,6 +284,87 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .name.replay > .ch > span{ animation: chIn 1.1s cubic-bezier(.16,1,.3,1) both }
   .name.replay > .ch::before{ animation: converge 1.3s cubic-bezier(.16,1,.3,1) both }
   .name.replay > .ch::after { animation: converge 1.3s cubic-bezier(.16,1,.3,1) both }
+
+  /* ---------- 首页简讯摘要 ---------- */
+  .brief{
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+    max-width: 400px;
+    margin-top: clamp(6px, 1.6vh, 18px);
+    display: flex;
+    flex-direction: column;
+    animation: fadeUp 1.4s .95s cubic-bezier(.16,1,.3,1) both;
+  }
+  .b-kick{
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .18em;
+    color: var(--faint);
+    transition: color .2s;
+  }
+  .brief:hover .b-kick{ color: var(--acid) }
+  .b-lead{
+    margin: 12px 0 0;
+    font-size: 12.5px;
+    line-height: 1.85;
+    color: #a9a9b1;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .b-list{
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .b-list li{
+    position: relative;
+    padding-left: 13px;
+  }
+  .b-list li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .72em;
+    width: 5px;
+    height: 1px;
+    background: #4a4a52;
+  }
+  .b-list b{
+    display: block;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: #dcdce2;
+  }
+  .b-list span{
+    display: block;
+    margin-top: 1px;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #7d7d85;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .b-more{
+    margin-top: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--muted);
+    transition: color .2s;
+  }
+  .brief:hover .b-more{ color: var(--acid) }
+  .b-more i{ font-style: normal; transition: transform .2s }
+  .brief:hover .b-more i{ transform: translateX(3px) }
 
   /* ---------- 落款 ---------- */
   .side{
@@ -425,7 +554,14 @@ const pad = (n: number) => String(n).padStart(2, '0');
       background: linear-gradient(180deg, rgba(11,11,12,0) 54%, rgba(11,11,12,.92) 100%);
     }
     .panel{ padding: 34px 22px 48px; align-items: flex-start }
-    .identity{ flex-direction: column; align-items: flex-start; gap: 26px }
+    .identity{
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 26px;
+    }
+    .brief{ max-width: none; margin-top: 0; order: 3; padding-top: 22px; border-top: 1px solid var(--line) }
+    .b-lead{ font-size: 12px; -webkit-line-clamp: 3 }
     .name{ font-size: clamp(58px, 15vw, 88px) }
     .side{ max-width: none; gap: 11px; padding-bottom: 0 }
     .intro{ font-size: 12.5px; line-height: 1.9 }
