@@ -9,7 +9,8 @@ const count = String(videos.length).padStart(2, '0');
 <Page title="视频" en="Video" count={count} desc="科普短片和制作记录。B站和抖音的片子直接跳外链，本地视频挂文件。">
   <div class="grid">
     {videos.map((v) => (
-      <a class="card" href={v.href}>
+      <a class="card" href={v.href}
+        data-video-title={v.platform === '本地' && /^\/videos\/[^/?#\\]+\.mp4(?:[?#].*)?$/i.test(v.href) ? v.title : undefined}>
         <div class="thumb">
           {v.cover ? <img src={v.cover} alt="" /> : <span class="play">▶</span>}
           <span class="dur">{v.dur}</span>
@@ -22,9 +23,104 @@ const count = String(videos.length).padStart(2, '0');
       </a>
     ))}
   </div>
+
+  <dialog id="video-player" aria-labelledby="video-title">
+    <div class="player-bar">
+      <span id="video-title"></span>
+      <form method="dialog">
+        <button class="exit" type="submit" autofocus>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M4 4l12 12M16 4L4 16" />
+          </svg>
+          退出播放
+        </button>
+      </form>
+    </div>
+    <video controls playsinline preload="none" aria-labelledby="video-title"></video>
+    <p role="status" hidden>视频加载失败，请退出后重试。</p>
+  </dialog>
+
+<script>
+  const player = document.querySelector<HTMLDialogElement>('#video-player')!;
+  const movie = player.querySelector('video')!;
+  const title = player.querySelector('#video-title')!;
+  const error = player.querySelector('p')!;
+
+  if (typeof player.showModal === 'function') {
+    document.querySelectorAll<HTMLAnchorElement>('[data-video-title]').forEach((card) => {
+      card.setAttribute('aria-haspopup', 'dialog');
+      card.addEventListener('click', (event) => {
+        if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        card.focus({preventScroll: true});
+        title.textContent = card.dataset.videoTitle || '视频';
+        error.hidden = true;
+        player.showModal();
+        movie.src = card.href;
+        // 自动播放受限时仍可用原生播放键手动开始。
+        movie.play().catch(() => {
+          if (player.open && movie.error) error.hidden = false;
+        });
+      });
+    });
+
+    movie.addEventListener('error', () => {
+      if (player.open && movie.error) error.hidden = false;
+    });
+    // 退出按钮和 Esc 共用清理逻辑，避免关掉画面后仍在放声音。
+    player.addEventListener('close', () => {
+      if (player.open) return;
+      movie.pause();
+      movie.removeAttribute('src');
+      movie.load();
+    });
+  }
+</script>
 </Page>
 
 <style>
+  :global(html:has(#video-player[open])) { overflow: hidden }
+  #video-player {
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    padding: 0 0 env(safe-area-inset-bottom);
+    width: 100%; height: 100vh; height: 100dvh;
+    max-width: none; max-height: none;
+    border: 0;
+    background: #000;
+    color: var(--ink);
+    overscroll-behavior: contain;
+  }
+  #video-player:not([open]) { display: none }
+  #video-player[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+  }
+  #video-player::backdrop { background: #000 }
+  .player-bar {
+    --side: clamp(14px, 2vw, 32px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: calc(8px + env(safe-area-inset-top)) max(var(--side), env(safe-area-inset-right)) 8px max(var(--side), env(safe-area-inset-left));
+    background: var(--bg);
+  }
+  #video-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+  .exit {
+    display: flex; align-items: center; gap: 7px;
+    min-height: 44px; padding: 0 16px;
+    font: 500 14px var(--sans); white-space: nowrap;
+    border: 1px solid #626267; border-radius: 24px;
+    color: var(--ink); background: #1b1b1e;
+    cursor: pointer;
+  }
+  .exit:hover, .exit:focus-visible { color: var(--acid); border-color: currentColor }
+  video { display: block; width: 100%; max-height: 100%; min-height: 0; aspect-ratio: 16/9; object-fit: contain }
+  #video-player p { position: absolute; top: 50%; width: 100%; text-align: center; pointer-events: none }
   .grid{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
