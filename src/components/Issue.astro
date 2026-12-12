@@ -1,0 +1,177 @@
+---
+import { render } from 'astro:content';
+
+const { brief, briefs, rawCount } = Astro.props;
+const { Content } = await render(brief);
+
+const d = brief.data.date;
+const dateLabel = `${d.getMonth() + 1} 月 ${d.getDate()} 日`;
+const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const isLatest = briefs.length > 0 && briefs[0].id === brief.id;
+---
+<header class="issue-head">
+  <div class="kicker">
+    <span class="en">AI BRIEF</span>
+    <span class="dot">·</span>
+    <span>{dateLabel}</span>
+    <span class="dot">·</span>
+    <span>{rawCount} 条原料</span>
+  </div>
+  <h1>AI 简讯</h1>
+</header>
+
+<nav class="issues" aria-label="往期简讯">
+  {briefs.map((b) => {
+    const bd = b.data.date;
+    const bIso = `${bd.getFullYear()}-${String(bd.getMonth() + 1).padStart(2, '0')}-${String(bd.getDate()).padStart(2, '0')}`;
+    return (
+      <a href={`/news/${bIso}/`} class:list={['issue', { on: b.id === brief.id }]}>
+        {bd.getMonth() + 1}.{String(bd.getDate()).padStart(2, '0')}
+      </a>
+    );
+  })}
+</nav>
+
+<article class="prose">
+  <Content />
+</article>
+
+<footer class="tail">
+  <a class="raw" href="/news/raw/">看原始资讯流 <span>→</span></a>
+  {!isLatest && <a class="latest" href="/news/">看最新一期</a>}
+</footer>
+
+<style>
+  .issue-head { padding: 52px 0 0 }
+  .kicker {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: .08em;
+    color: var(--faint);
+  }
+  .kicker .en { color: var(--acid); letter-spacing: .16em }
+  .kicker .dot { color: #3a3a40 }
+  h1 {
+    margin: 14px 0 0;
+    font-size: clamp(36px, 4.6vw, 52px);
+    font-weight: 600;
+    letter-spacing: -.02em;
+    line-height: 1.15;
+    color: #f4f4f6;
+  }
+
+  .issues {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 26px 0 0;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+  }
+  .issue {
+    padding: 4px 9px;
+    border: 1px solid transparent;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    transition: .18s;
+  }
+  .issue:hover { color: var(--ink); border-color: var(--line) }
+  .issue.on { color: var(--acid); border-color: rgba(201, 242, 77, .3) }
+
+  .prose {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 34px 0 0;
+    font-size: 16.5px;
+    line-height: 2;
+    color: #c9c9cf;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    word-break: break-word;
+  }
+  .prose :global(p) { margin: 0 0 20px }
+  .prose :global(> p:first-child) {
+    font-size: 17.5px;
+    line-height: 1.95;
+    color: #dcdce2;
+  }
+  .prose :global(h2) {
+    margin: 44px 0 16px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: .01em;
+    color: #f2f2f4;
+    text-align: left;
+  }
+  .prose :global(h2)::before {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: .76em;
+    background: var(--acid);
+    margin-right: 11px;
+    vertical-align: -.04em;
+  }
+  .prose :global(ul) { margin: 0 0 22px; padding: 0; list-style: none }
+  .prose :global(li) {
+    position: relative;
+    margin: 0 0 13px;
+    padding-left: 18px;
+    line-height: 1.9;
+    text-align: left;
+  }
+  .prose :global(li)::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .82em;
+    width: 5px;
+    height: 1px;
+    background: #4a4a52;
+  }
+  .prose :global(li strong) { color: #ececf0; font-weight: 500 }
+  .prose :global(a) {
+    color: #a9cf5a;
+    border-bottom: 1px solid rgba(169, 207, 90, .25);
+    transition: border-color .2s;
+  }
+  .prose :global(a:hover) { border-color: #a9cf5a }
+  .prose :global(hr) {
+    margin: 40px 0 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .tail {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    max-width: 860px;
+    margin: 34px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+  }
+  .raw {
+    color: var(--acid);
+    display: inline-flex;
+    gap: 7px;
+    align-items: center;
+  }
+  .raw span { transition: transform .2s }
+  .raw:hover span { transform: translateX(3px) }
+  .latest { font-size: 11.5px; color: var(--faint); transition: color .2s }
+  .latest:hover { color: var(--ink) }
+
+  @media (max-width: 720px) {
+    .issue-head { padding-top: 38px }
+    .prose { font-size: 16px; line-height: 1.95 }
+    .prose :global(h2) { font-size: 21px }
+    .prose :global(> p:first-child) { font-size: 16.5px }
+  }
+</style>

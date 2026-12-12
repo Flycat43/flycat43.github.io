@@ -15,4 +15,14 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { posts };
+// AI 简讯：scripts/make_brief.py 每天生成一份
+const newsBriefs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    count: z.coerce.number().default(0),
+  }),
+});
+
+export const collections = { posts, newsBriefs };

@@ -16,6 +16,9 @@ AI_FEEDS = [
     ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
     ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
     ("Hacker News", "https://hnrss.org/newest?q=AI&count=20"),
+    ("OpenAI", "https://openai.com/news/rss.xml"),
+    ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
+    ("Google AI", "https://blog.google/technology/ai/rss/"),
 ]
 # 综合科技源：按关键词过滤
 MIXED_FEEDS = [
@@ -24,6 +27,7 @@ MIXED_FEEDS = [
     ("雷峰网", "https://www.leiphone.com/feed"),
     ("极客公园", "https://www.geekpark.net/rss"),
     ("InfoQ", "https://www.infoq.cn/feed"),
+    ("钛媒体", "https://www.tmtpost.com/rss"),
 ]
 
 KEYWORDS = [
@@ -150,6 +154,8 @@ def main():
             return
         if date is None:
             date = datetime.now(CST)
+        if (datetime.now(CST) - date).days > 10:
+            return
         seen_links.add(link)
         seen_titles.add(key)
         if len(desc) < 20 or desc.strip() in ("点击查看原文>", "阅读原文", "查看原文"):

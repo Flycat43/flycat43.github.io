@@ -1,0 +1,287 @@
+---
+import Base from '../../layouts/Base.astro';
+import news from '../../data/news.json';
+
+const items: any[] = news.items;
+
+const pad2 = (n: number) => String(n).padStart(2, '0');
+const fmtTime = (iso: string) => {
+  const d = new Date(iso);
+  return `${pad2(d.getMonth() + 1)}.${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+};
+const fmtDay = (iso: string) => {
+  const d = new Date(iso);
+  return `${pad2(d.getMonth() + 1)}.${pad2(d.getDate())}`;
+};
+
+// 按天分组，往期条用
+const dayMap = new Map<string, { date: string; label: string; count: number; first: number }>();
+items.forEach((it, i) => {
+  const key = it.date.slice(0, 10);
+  if (!dayMap.has(key)) dayMap.set(key, { date: key, label: fmtDay(it.date), count: 0, first: i });
+  dayMap.get(key)!.count++;
+});
+const days = [...dayMap.values()];
+const updated = news.updated.slice(0, 16).replace('T', ' ');
+---
+<Base title="资讯原始流 — 颜小二" desc="未经编辑的原始资讯流，滚轮切换。">
+  <div class="shell">
+    <header class="top">
+      <a class="back" href="/news/">← AI 简讯</a>
+      <span class="right">
+        <span class="upd">更新 {updated}</span>
+        <a class="srch" href="/news/">简讯</a>
+        <a class="srch" href="/search">搜索</a>
+      </span>
+    </header>
+
+    <nav class="rail" id="rail" aria-label="往期">
+      <span class="rail-tag">往期</span>
+      {days.map((d) => (
+        <button data-first={d.first} data-day={d.date} title={`${d.label} · ${d.count} 条`}>
+          {d.label}<i>{d.count}</i>
+        </button>
+      ))}
+    </nav>
+
+    <div class="player" id="player">
+      {items.map((it, i) => (
+        <article class="slide" id={`s-${i}`}>
+          <div class="body">
+            <div class="meta">
+              <span class="src">{it.source}</span>
+              <span class="dot">·</span>
+              <time>{fmtTime(it.date)}</time>
+            </div>
+            <h1>{it.title}</h1>
+            {it.summary && <p class="sum">{it.summary}</p>}
+            <a class="go" href={it.link} target="_blank" rel="noopener noreferrer">
+              阅读原文 <span>↗</span>
+            </a>
+          </div>
+          <div class="foot">
+            <span class="idx">{pad2(i + 1)} / {items.length}</span>
+            {i === 0 && <span class="hint">滚轮 ↓ 下一篇</span>}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</Base>
+
+<style>
+  :global(body) { overflow: hidden; }
+
+  .shell {
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .top {
+    flex-shrink: 0;
+    height: 62px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+  }
+  .back { color: var(--muted); transition: color .2s }
+  .back:hover { color: var(--acid) }
+  .right { display: flex; align-items: center; gap: 20px }
+  .upd { font-family: var(--mono); font-size: 10px; color: var(--faint) }
+  .srch { font-size: 12px; color: var(--faint); transition: color .2s }
+  .srch:hover { color: var(--acid) }
+
+  .rail {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 32px;
+    height: 52px;
+    border-bottom: 1px solid var(--line);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .rail::-webkit-scrollbar { display: none }
+  .rail {
+    mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 56px), transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 56px), transparent 100%);
+  }
+  .rail-tag {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: .16em;
+    color: #4a4a52;
+    margin-right: 6px;
+    text-transform: uppercase;
+  }
+  .rail button {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 9px;
+    background: none;
+    border: 1px solid transparent;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 11px;
+    cursor: pointer;
+    transition: .18s;
+  }
+  .rail button:hover { color: var(--ink); border-color: var(--line) }
+  .rail button.on { color: var(--acid); border-color: rgba(201, 242, 77, .3) }
+  .rail button i {
+    font-style: normal;
+    font-size: 9px;
+    color: #4a4a52;
+  }
+
+  .player {
+    flex: 1;
+    overflow-y: auto;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+  }
+  .player::-webkit-scrollbar { width: 0 }
+
+  .slide {
+    height: 100%;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 max(32px, 9vw);
+    position: relative;
+  }
+  .body { max-width: 900px; width: 100%; margin: 0 auto }
+
+  .meta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .06em;
+    color: var(--faint);
+    margin-bottom: 22px;
+  }
+  .src { color: var(--acid); letter-spacing: .1em; text-transform: uppercase }
+  .dot { color: #3a3a40 }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(24px, 3.1vw, 40px);
+    font-weight: 600;
+    line-height: 1.38;
+    letter-spacing: -.01em;
+    color: #f4f4f6;
+    max-width: 20em;
+  }
+  .sum {
+    margin: 20px 0 0;
+    font-size: 15.5px;
+    line-height: 1.85;
+    color: #9a9aa2;
+    max-width: 40em;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .go {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 30px;
+    padding-bottom: 3px;
+    font-size: 13px;
+    color: var(--acid);
+    border-bottom: 1px solid rgba(201, 242, 77, .35);
+    transition: .2s;
+  }
+  .go:hover { border-color: var(--acid) }
+  .go span { transition: transform .2s }
+  .go:hover span { transform: translate(2px, -2px) }
+
+  .foot {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 26px;
+    max-width: calc(900px + max(64px, 18vw));
+    margin: 0 auto;
+    padding: 0 max(32px, 9vw);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 10px;
+    color: #3f3f46;
+  }
+  .hint { color: var(--faint) }
+
+  @media (max-width: 720px) {
+    .top { padding: 0 20px; height: 54px }
+    .upd { display: none }
+    .rail { padding: 0 20px; height: 46px }
+    .slide { padding: 0 20px }
+    h1 { font-size: 24px; line-height: 1.42 }
+    .sum { font-size: 14px; -webkit-line-clamp: 5 }
+    .foot { bottom: 18px; padding: 0 20px; max-width: 100% }
+  }
+</style>
+
+<script>
+  const player = document.getElementById('player') as HTMLElement;
+  const slides = [...player.querySelectorAll('.slide')] as HTMLElement[];
+  const railBtns = [...document.querySelectorAll('.rail button')] as HTMLButtonElement[];
+  const dayStarts = railBtns.map((b) => Number(b.dataset.first));
+
+  function currentIndex() {
+    return Math.round(player.scrollTop / player.clientHeight);
+  }
+
+  function markActive() {
+    const i = currentIndex();
+    let d = 0;
+    for (let k = 0; k < dayStarts.length; k++) {
+      if (dayStarts[k] <= i) d = k;
+    }
+    railBtns.forEach((b, k) => b.classList.toggle('on', k === d));
+  }
+
+  railBtns.forEach((b, k) => {
+    b.addEventListener('click', () => {
+      slides[dayStarts[k]].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  let raf = 0;
+  player.addEventListener('scroll', () => {
+    if (raf) return;
+    raf = requestAnimationFrame(() => {
+      raf = 0;
+      markActive();
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+      e.preventDefault();
+      const i = Math.min(currentIndex() + 1, slides.length - 1);
+      slides[i].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+      e.preventDefault();
+      const i = Math.max(currentIndex() - 1, 0);
+      slides[i].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+
+  markActive();
+</script>

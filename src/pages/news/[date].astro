@@ -1,0 +1,24 @@
+---
+import Page from '../../layouts/Page.astro';
+import Issue from '../../components/Issue.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const briefs = await getCollection('newsBriefs');
+  return briefs.map((b) => ({ params: { date: b.id }, props: { brief: b } }));
+}
+
+const { brief } = Astro.props;
+const briefs = (await getCollection('newsBriefs')).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime()
+);
+const d = brief.data.date;
+---
+<Page
+  title={`AI 简讯 · ${d.getMonth() + 1} 月 ${d.getDate()} 日`}
+  en=""
+  hideHead
+  desc="每日 AI 简讯：把当天各家来源的资讯重新编成一份，附原文链接。"
+>
+  <Issue brief={brief} briefs={briefs} rawCount={brief.data.count} />
+</Page>
