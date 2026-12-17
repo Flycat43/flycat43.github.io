@@ -1,75 +1,171 @@
 {
- "updated": "2026-12-16T20:06:19+08:00",
+ "updated": "2026-12-17T14:54:54+08:00",
  "items": [
   {
-   "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
-   "link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+   "title": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
+   "link": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&utm_medium=article",
    "source": "InfoQ",
-   "date": "2026-12-16T22:17:37+08:00",
-   "summary": "面向稀缺的人类注意力，重新设计软件生产体系",
+   "date": "2026-12-17T22:00:00+08:00",
+   "summary": "谷歌对其基于浏览器的 Android 开发环境 Google AI Studio 进行了增强，使其能够生成具备数据持久化、用户身份验证和 AI 功能、可直接投入生产的 Kotlin Android 应用。",
    "lang": "zh"
   },
   {
-   "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
-   "link": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+   "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+   "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
    "source": "InfoQ",
-   "date": "2026-12-16T22:00:00+08:00",
-   "summary": "亚马逊发布 1.1T 参数 MoE 开放权重智能体模型 Ergo，在多项编码基准测试中表现领先，七项指标优于其他美国开放权重模型，四项指标领跑全部开放权重模型。",
+   "date": "2026-12-17T21:00:00+08:00",
+   "summary": "Agent 的每一次决策，真的都需要走完整的文本生成流程吗？",
    "lang": "zh"
   },
   {
-   "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
-   "link": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+   "title": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
+   "link": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article",
    "source": "InfoQ",
-   "date": "2026-12-16T22:00:00+08:00",
-   "summary": "分享 LingDT-Decision 模型在 System-1 范式下的后训练工程路径与能力塑造方法。",
+   "date": "2026-12-17T20:39:44+08:00",
+   "summary": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅两场比赛，让两位中国 Builder 来到 re:Invent 2026。一位带着网球机器人项目中的产品问题，走进大会寻找答案；一位带着五名 Agent，走上 AI League 全球总决赛的赛场。",
    "lang": "zh"
   },
   {
-   "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-   "link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+   "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+   "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
    "source": "InfoQ",
-   "date": "2026-12-16T21:00:00+08:00",
-   "summary": "OpenAI 开发了一个自主性能工程系统，使用 Codex 智能体来排查并协助解决 ChatGPT 的性能回退问题。",
+   "date": "2026-12-17T20:00:00+08:00",
+   "summary": "Google DeepMind 开源 CellGemma，用于预测细胞响应。",
    "lang": "zh"
   },
   {
-   "title": "金刚光伏：全资孙公司与算力客户销售合同总金额由1.59亿元调整为1.39亿元",
-   "link": "https://36kr.com/newsflashes/4114781879633409?f=rss",
-   "source": "36氪",
-   "date": "2026-12-16T20:05:21.902868+08:00",
-   "summary": "36氪获悉，金刚光伏公告，公司全资孙公司北京金刚与算力客户C签署高性能服务器《销售合同》补充协议，因客户需求变更，对原合同部分配件配置作出调整，合同含税总金额由1.59亿元调整为1.39亿元，采购数量及交付安排未发生变化。",
+   "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+   "link": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-17T19:56:28+08:00",
+   "summary": "",
    "lang": "zh"
   },
   {
-   "title": "晶合集成：拟出资1.5亿元参设景芯集成，围绕算力与光电互联方向开展业务",
-   "link": "https://36kr.com/newsflashes/4114782895261440?f=rss",
-   "source": "36氪",
-   "date": "2026-12-16T20:05:21.902862+08:00",
-   "summary": "36氪获悉，晶合集成公告，公司拟与合肥国有资本创业投资有限公司、合肥晶桥企业管理合伙企业（有限合伙）等投资方以1.00元/注册资本的价格共同出资设立合肥景芯集成电路有限公司。景芯集成注册资本为5.5亿元，其中公司拟出资1.5亿元，持股比例为27.27%。景芯集成将围绕算力与光电互联方向开展异构集成平台研发与产业化业务，主要聚焦于2.5D/3D高端异构集成相关工艺及周边元器件需求，核心布局硅电容、硅中介层及混合键合等工艺。",
+   "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+   "link": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-17T18:36:04+08:00",
+   "summary": "“未来 6 到 12 个月里，可能所有软件都得重写，至少其中一部分得重写。”",
    "lang": "zh"
   },
   {
-   "title": "行云科技：向VI客户提供算力服务器，合同金额约4.7亿元",
-   "link": "https://36kr.com/newsflashes/4114814474028805?f=rss",
-   "source": "36氪",
-   "date": "2026-12-16T20:05:21.902764+08:00",
-   "summary": "36氪获悉，行云科技公告，公司与VI客户签署《采购合同》，公司向VI客户提供算力服务器，合同金额约4.7亿元。本次算力设备预计将于近期交付完成。若顺利履行将对公司本年度经营业绩产生积极影响，有利于改善现金流状况。本次交易不涉及关联交易，不构成重大资产重组。",
+   "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+   "link": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-17T18:26:06+08:00",
+   "summary": "OpenAI 明确表示不追求完全递归自我改进。",
    "lang": "zh"
   },
   {
-   "title": "AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
-   "link": "https://36kr.com/p/4113273202165510?f=rss",
+   "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+   "link": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-17T18:10:02+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+   "link": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-17T18:00:00+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+   "link": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-17T18:00:00+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "澳新银行：因AI热潮将韩国2027年GDP增长预测上调至4%",
+   "link": "https://36kr.com/newsflashes/4115856079783429?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902750+08:00",
-   "summary": "5周内，他们如何做出了一个新的Agent产品，并完成了组织改造？ 撰文 | 刘思洁 张薇 编辑 | 张薇 封面来源 | Cola 安全的，不安全的 2026年1月底，北京。吃完午饭，像往常一样，冯雷和徐文健，一个CEO和一个CTO，在公司附近的公园散步。 那时，他们的公司火星电波成立了1年2个月，刚刚拿到新一笔200万美元融资。ListenHub——他们打造的一款AI驱动的音频内容生成工具，已经做到300万美元ARR，并实现了月度盈亏平…",
+   "date": "2026-12-17T14:53:54.271339+08:00",
+   "summary": "澳新银行（ANZ）东南亚及印度首席经济学家桑杰·马图尔（Sanjay Mathur）在周四的一份报告中写道，随着持续的半导体需求支撑投资以及家庭消费走强，韩国经济扩张预计在2027年将进一步扩大。经济增长：将2026年GDP增长预测上调至3.9%，2027年增长预测上调至4%。（新浪财经）",
+   "lang": "zh"
+  },
+  {
+   "title": "企业Agent落地效果初显，火山引擎已与金融、航空、物流等行业客户实现合作",
+   "link": "https://36kr.com/newsflashes/4115884495161095?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271335+08:00",
+   "summary": "36氪获悉，火山引擎在Force原动力大会期间举办Agent主论坛，介绍企业Agent产品与服务，发布全托管平台Managed Agents、知识引擎veKnow，升级Agent开发工具AgentKit。火山引擎总裁谭待提出从AI个人提效走向组织提效的五步路径，涵盖豆包工作与飞书结合、AI同事协作、知识沉淀、统一Agent API与基础设施、FDE及客户成功服务。携程商旅、Dairy Queen、大北农、四川航空、货拉拉、国金证券等分享…",
+   "lang": "zh"
+  },
+  {
+   "title": "曹操出行在湘潭成立新科技公司，注册资本1000万",
+   "link": "https://36kr.com/newsflashes/4115858382604032?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271330+08:00",
+   "summary": "36氪获悉，天眼查App显示，近日，曹操智行科技（湘潭）有限公司成立，法定代表人为匡正，注册资本1000万人民币，经营范围包括人工智能基础软件开发、人工智能应用软件开发、软件开发等，由曹操出行关联公司苏州优行千里网络科技有限公司全资持股。",
+   "lang": "zh"
+  },
+  {
+   "title": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
+   "link": "https://36kr.com/newsflashes/4115890325128969?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271326+08:00",
+   "summary": "36氪获悉，近日，人工智能公司VAST正式发布新一代旗舰AI 3D大模型Tripo H3.5。据了解，相较于上一代模型，H3.5在几何细节、复杂结构还原、材质表现及不可见部位推断等方面实现提升，生成网格更加完整，可直接进入3D打印切片和数字资产生产流程。",
+   "lang": "zh"
+  },
+  {
+   "title": "SK海力士提出下一代HBM设计方案：针对不同AI服务优化存储架构",
+   "link": "https://36kr.com/newsflashes/4115891176785670?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271321+08:00",
+   "summary": "SK海力士宣布，发布一项下一代高带宽存储器（HBM）研究成果，提出系统与技术协同优化（STCO）平台，可评估不同存储技术对AI服务器性能和能效的影响。研究显示，采用氧化物半导体（AOS）3D DRAM的HBM适合对响应速度要求较高的付费AI服务，能效最高提升22%；AOS 3D FeRAM则更适合大规模并发的免费服务，单位焦耳吞吐量达到传统HBM基准方案的2.3倍。（界面）",
+   "lang": "zh"
+  },
+  {
+   "title": "上海：力争到2028年上海“人工智能+消费”规模显著提升",
+   "link": "https://36kr.com/newsflashes/4115908802184705?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271310+08:00",
+   "summary": "上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》，其中总体目标提出，立足上海国际消费中心城市建设，抢抓人工智能产业发展机遇加快人工智能新产品新服务新场景示范应用，促进人工智能进千家万户、进千商万店，培育形成消费新增长点新动能，推动人工智能与消费深度融合。力争到2028年，上海“人工智能+消费”规模显著提升，智能终端、具身智能、智慧服务等新型消费供给持续扩大，形成一批有全国影响力的“人工智能+消费…",
+   "lang": "zh"
+  },
+  {
+   "title": "上海：鼓励金融机构围绕消费者购买人工智能产品的金融需求开发相关金融产品和服务",
+   "link": "https://36kr.com/newsflashes/4115909588535049?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271304+08:00",
+   "summary": "上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，其中提出，加强财政金融支持。用好消费新业态新模式新场景试点专项资金、市商务高质量发展、产业高质量发展等专项资金，支持人工智能产品展示展销和场景体验，推动消费者购买人工智能产品。用好算力券、语料券、模型券（Token券）等产业政策，推动完善智能体创新生态。鼓励金融机构围绕消费者购买人工智能产品的金融需求开发相关金融产品和服务。（证券时报）",
+   "lang": "zh"
+  },
+  {
+   "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
+   "link": "https://36kr.com/newsflashes/4115918998832901?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271291+08:00",
+   "summary": "36氪获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后，阿里视频模型单日收入一周时间暴增250%。",
+   "lang": "zh"
+  },
+  {
+   "title": "三星将削减中低端手机产量",
+   "link": "https://36kr.com/newsflashes/4115921977345798?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271286+08:00",
+   "summary": "据报道，受存储芯片价格上涨影响，入门级智能手机市场正面临巨大压力，预计明年全球智能手机出货量将跌破10亿部。随着手机制造商削减成本负担沉重的低端机型产量，转而聚焦高端产品，智能手机的平均售价预计将达到636美元的历史新高。据悉，三星电子已决定维持明年高端智能手机的产量不变，同时将中低端Galaxy A系列的产量削减2600万部。（新浪财经）",
+   "lang": "zh"
+  },
+  {
+   "title": "测算显示AI芯片行业97%收入来自循环融资",
+   "link": "https://36kr.com/newsflashes/4115962173261314?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271228+08:00",
+   "summary": "最新一份测算显示，AI芯片制造行业97%的收入来自循环融资体系。此外，人工智能实验室约61%、超大规模数据中心运营商55%的收入来自循环融资体系。（财联社）",
    "lang": "zh"
   },
   {
    "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
    "link": "https://36kr.com/p/4113309167879683?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902723+08:00",
+   "date": "2026-12-17T14:53:54.271223+08:00",
    "summary": "文丨二几 12月15日，IEG（腾讯互娱）发文，公布国内发行线组织架构调整和干部任免。 组织架构方面，原V3产品部更名为A3，负责射击、主机等高潜战场的产品战略合作、产品研发和发行运营；V6产品部从原来的国潮方向扩展至国潮、沙盒、MMO、融合等多元化战场，并提出强化厂商合作、完善研发管线和探索AI创新发行。 与此同时，V7产品部被撤销。原下辖修仙产品中心职责不变，迁至国内发行线直属，其余业务与团队整合至V6。K3合作部则进一步明确围绕D…",
    "lang": "zh"
   },
@@ -77,7 +173,7 @@
    "title": "对话开源社区魔搭：不止做中国的Hugging Face",
    "link": "https://36kr.com/p/4113532254570243?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902712+08:00",
+   "date": "2026-12-17T14:53:54.271214+08:00",
    "summary": "12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技公司同在现场。 大会围绕基础模型、多模态视觉、AI产品创新和行业应用展开了近50场技术分享。此外，大会还设置了动手工作坊和50多个项目展台。开发者可现场实践，并在开放麦环节交流开发经验。 魔搭（ModelScope）是一个AI开源社区，由阿里…",
    "lang": "zh"
   },
@@ -85,7 +181,7 @@
    "title": "8点1氪丨巴菲特把员工写进遗嘱，每人至少10万美元；新国标充电宝部分售价达400元；三只羊电商公司拟注销",
    "link": "https://36kr.com/p/4114152385136134?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902687+08:00",
+   "date": "2026-12-17T14:53:54.271192+08:00",
    "summary": "今日热点导览 OpenAI推出新功能：动嘴就能让AI操控电脑 苹果回应“256G的iPhone慎开国行AI” 韦氏词典公布2026年度词汇：agency 无线充电器遭欧洲8国禁售，安克创新回应 澳大利亚央行抛售近一半黄金 TOP3大新闻 巴菲特遗嘱曝光：伯克希尔总部员工每人至少获10万美元 据外媒报道，沃伦·巴菲特（Warren Buffett）的遗嘱显示，其妻子将获得1亿美元，三个子女每人将获得2000万美元。同时，他还专门留出了一笔…",
    "lang": "zh"
   },
@@ -93,7 +189,7 @@
    "title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投",
    "link": "https://36kr.com/p/4113246622615299?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902662+08:00",
+   "date": "2026-12-17T14:53:54.271170+08:00",
    "summary": "硬氪获悉，通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。本轮融资将主要用于技术迭代、团队建设与商业化落地。 与融资同步亮相的，是一支从智源研究院走出的成建制创业团队。子午线创始团队曾主导多项具有国际影响力的具身智能及世界模型研究，核心成员拥有AAAI最佳论文奖、CVPR最佳学生论文荣誉提名等国际顶级学术荣誉。 子午线创始团队…",
    "lang": "zh"
   },
@@ -101,7 +197,7 @@
    "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
    "link": "https://36kr.com/p/4114288714925576?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902645+08:00",
+   "date": "2026-12-17T14:53:54.271156+08:00",
    "summary": "作者 | 邱晓芬、邓咏仪 编辑 | 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士告诉硬氪，施云峰正在筹备创业， 方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施云峰正在与投资人接洽。 施云峰是字节自研芯片业务的核心参与者之一。据知情人士透露，施云峰于2009年从北京大学毕业，2018年加入字节跳动，早期负责芯…",
    "lang": "zh"
   },
@@ -109,7 +205,7 @@
    "title": "创业项目如何获得36氪曝光？36氪项目推荐平台使用指南",
    "link": "https://36kr.com/p/4114281175533321?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902624+08:00",
+   "date": "2026-12-17T14:53:54.271147+08:00",
    "summary": "让好项目，更早被看见。 项目如何获得更多展示机会？如何让更多投资人、产业资源和行业用户了解自己的项目？ 36氪项目推荐面向创业项目开放，提供项目提交、审核及展示渠道。项目方可以自主提交项目信息，通过审核后，有机会获得36氪内容报道、项目展示及相关传播资源，让项目获得更多曝光机会，进一步触达潜在投资人与行业资源。 为了帮助创业者更好地使用平台，我们整理了这份项目方使用指南，围绕项目提交、资料准备、审核进度、信息修改及项目展示等常见问题，介…",
    "lang": "zh"
   },
@@ -117,7 +213,7 @@
    "title": "如何发现并推荐优质创业项目？36氪项目推荐投资人使用指南",
    "link": "https://36kr.com/p/4114341211768323?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902612+08:00",
+   "date": "2026-12-17T14:53:54.271135+08:00",
    "summary": "发现优质项目，让好项目更早被看见。 如何持续发现值得关注的创业项目？发现优质项目后，如何向36氪推荐？已经推荐的项目又该如何查看审核进度？ 对于投资人而言，优质项目的发现不仅来自主动寻找，也来自行业交流、资源积累和持续的信息获取。如何让有潜力的创业项目进入更广泛的行业视野，同样是投资生态中重要的一环。 36氪项目推荐面向VC/PE、天使投资人、产业投资人、FA等投资生态参与者开放。投资人既可以通过平台浏览不同行业的创业项目，关注项目新势…",
    "lang": "zh"
   },
@@ -125,7 +221,7 @@
    "title": "「玮航科技」完成超亿元B轮融资，百米高度持续喷水量超30L/s，要做“空中消防车”｜融资首发",
    "link": "https://36kr.com/p/4114385090119173?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902599+08:00",
+   "date": "2026-12-17T14:53:54.271124+08:00",
    "summary": "文 | 阿至 载人eVTOL的主流叙事之外，一条更快的落地路径正在被验证。 36氪获悉， 涵道风扇及eVTOL方案提供商北京玮航科技有限公司（以下简称“玮航科技”）已完成超亿元B轮融资，由盛世投资领投，清控银杏、雅榕创投等机构跟投。 本轮资金将主要用于既有产品的性能迭代与附加功能升级、实战战术战法的持续优化、飞行器自动灭火智能化系统开发、批量交付产能与售后服务体系建设，以及面向狭窄巷道、石油化工等细分场景的新型号产品研发。 玮航科技成立…",
    "lang": "zh"
   },
@@ -133,9 +229,769 @@
    "title": "我们在AWE有2000平米展区只招募初创企业，「界外丨AWE×36Kr初创展区」",
    "link": "https://36kr.com/p/4114758988285440?f=rss",
    "source": "36氪",
-   "date": "2026-12-16T20:05:21.902539+08:00",
+   "date": "2026-12-17T14:53:54.271083+08:00",
    "summary": "我们在AWE准备了2000平米的展区，这一次只招募初创企业，把你的好产品带过来，展位我们来准备。 我们在AWE准备了2000平方米的展区。但这一次，面向的主角不是那些早已被市场熟知的大公司。我们想找的，是一群真正做出了新东西、却还没被足够多人看见的早期科技创新企业及创业团队。 好产品，从「小」就需要被看见。 AWE×36氪联合发起的「界外丨AWE×36Kr初创展区」正式启动，面向早期科技创新企业及创业团队开启招募，计划邀请100+家创新…",
    "lang": "zh"
+  },
+  {
+   "title": "8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人",
+   "link": "https://36kr.com/p/4115558863701763?f=rss",
+   "source": "36氪",
+   "date": "2026-12-17T14:53:54.271041+08:00",
+   "summary": "今日热点导览 Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据 谷歌：AI覆盖全球超9成就业人口的职业 贾跃亭，12.5万美元增持法拉第未来 宇树回应用35亿闲置募集资金“理财” 保时捷：911永远不会电动化 韩国最大加密货币交易所称破解一个比特币密钥需279万亿年 TOP 3大新闻 红果推“1.9元免广告1天”，每月近60元 近期，不少红果用户在App内发现，看短剧时页面会跳出付费免广告新入口，提示“1.9元免广告1…",
+   "lang": "zh"
+  },
+  {
+   "title": "AI Isn't Ending Jobs. It's Doing Something Weird",
+   "link": "https://www.youtube.com/watch?v=PXoNEuMOKks",
+   "source": "Hacker News",
+   "date": "2026-12-17T14:35:41+08:00",
+   "summary": "Article URL: https://www.youtube.com/watch?v=PXoNEuMOKks Comments URL: https://news.ycombinator.com/item?id=50931729 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "Help AI agents find the right investors",
+   "link": "https://fundspec.org/",
+   "source": "Hacker News",
+   "date": "2026-12-17T14:26:46+08:00",
+   "summary": "Article URL: https://fundspec.org/ Comments URL: https://news.ycombinator.com/item?id=50931635 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "link": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+   "source": "Hacker News",
+   "date": "2026-12-17T14:26:26+08:00",
+   "summary": "Article URL: https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/ Comments URL: https://news.ycombinator.com/item?id=50931630 Points: 2 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "自己人都不买账？微软力推 Win11 WinUI 框架，XBOX 团队 Rust 重写应用转投第三方方案",
+   "link": "https://www.ithome.com/1/043/392.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T14:17:51+08:00",
+   "summary": "IT之家 12 月 17 日消息，科技媒体 Windows Latest 今天（12 月 17 日）发布博文，深入挖掘微软重构的 XBOX PC 应用， 发现并未采用微软大力宣传的 WinUI，改用第三方界面框架 GPUI 重写。 Xbox PC 应用占用内存不足 40MB。 微软 XBOX 首席执行官阿萨 · 夏尔马于 12 月 14 日在 X 平台宣布， 其团队使用 Rust 重构了 XBOX PC 应用程序 ，目前已邀请部分 XB…",
+   "lang": "zh"
+  },
+  {
+   "title": "七彩虹 COLORFIRE 灵创 Mini Pro 迷你主机上架：495 + 192GB，首发价 57999 元",
+   "link": "https://www.ithome.com/1/043/368.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T14:09:52+08:00",
+   "summary": "IT之家 12 月 17 日消息，七彩虹 (Colorful) 旗下品牌 COLORFIRE 现已在电商平台上架“超级 AI 智能体主机”灵创 Mini Pro。 此次上架配置采用 AMD 锐龙 AI Max+ PRO 495 处理器， 搭配 192GB LPDDR5X-8533 内存 ，标称首发到手价 57,999 元，今日 18:00 开售。 灵创 Mini Pro (495) 体积 3.79L，拥有 CNC 铝合金机身， 内置三风…",
+   "lang": "zh"
+  },
+  {
+   "title": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+   "link": "https://www.ithome.com/1/043/366.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T14:07:09+08:00",
+   "summary": "IT之家 12 月 17 日消息，上海市商务委等多部门印发《加快上海市“人工智能 + 消费”发展行动方案（2026-2028 年）》，并于今天（17 日）下午发布。其中提出， 培育具身智能机器人消费。 支持研发具备多模态感知和场景自适应解决能力的具身机器人，建设一批智能机器人的展示、体验、实训和销售中心，提升智能机器人等渗透率。 其中还提到，开放真实应用场景，推动机器人在复杂应用场景测试。面向“一老一小”等重点人群，推动人工智能赋能居家…",
+   "lang": "zh"
+  },
+  {
+   "title": "特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片",
+   "link": "https://www.ithome.com/1/043/365.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T14:07:07+08:00",
+   "summary": "IT之家 12 月 17 日消息，据环球时报报道，当地时间 12 月 14 日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受记者提问。他转述美国国内的一种观点： 如果美国不卖，中国“很快就能造出非常好的芯片”，并表示他支持放松相关管制 。 报道称，特朗普指出，美国政界存在两派观点：一派主张美国在任何情况下都不应向中国或某些国家出售芯片；另一派则认为应当把芯片卖出去，赚取丰厚利润。特朗普强调了后者的观点，称：“ 如果不这…",
+   "lang": "zh"
+  },
+  {
+   "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+   "link": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+   "source": "Hacker News",
+   "date": "2026-12-17T13:59:38+08:00",
+   "summary": "Article URL: https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/ Comments URL: https://news.ycombinator.com/item?id=50931409 Points: 4 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+   "link": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+   "source": "Hacker News",
+   "date": "2026-12-17T13:55:59+08:00",
+   "summary": "Article URL: https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581 Comments URL: https://news.ycombinator.com/item?id=50931377 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "点开网页就能吃鸡：曝《堡垒之夜》游戏正研发网页版",
+   "link": "https://www.ithome.com/1/043/341.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T13:35:21+08:00",
+   "summary": "IT之家 12 月 17 日消息，消息源 @HYPEX 昨日（12 月 16 日）发布博文，报道称 Epic Games 正在开发一款基于 WebGPU 和 WebAssembly 技术的轻量级《堡垒之夜》（Fortnite）游戏，可直接在网页浏览器中运行。 消息称本次开发的网页版《堡垒之夜》在本地设备上原生运行，只需下载少量数据， 玩家可以在笔记本、台式机、手机，甚至电视上，只要能打开浏览器就有机会游玩。 IT之家附上相关截图如下： …",
+   "lang": "zh"
+  },
+  {
+   "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
+   "link": "https://www.ithome.com/1/043/340.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T13:23:28+08:00",
+   "summary": "IT之家 12 月 17 日消息，科技媒体 The Information 今天（12 月 17 日）发布博文，报道称 AI 编程独角兽公司 Replit 已收购开源 AI 编程智能体 Cline 背后公司， 人均对价约 650 万美元（现汇率约合 4,362.7 万元人民币）。 IT之家注：人均对价是指收购方为目标公司付出的总价格，平摊到每名员工头上的金额。而独角兽通常指估值超过 10 亿美元 （现汇率约合 67.12 亿元人民币） …",
+   "lang": "zh"
+  },
+  {
+   "title": "Ask HN: What's the new paradigm for AI-native Cloud Computing Infrastructure?",
+   "link": "https://news.ycombinator.com/item?id=50931036",
+   "source": "Hacker News",
+   "date": "2026-12-17T13:13:58+08:00",
+   "summary": "Now I noticed new cloud companies like CoreWeave, Modal, E2B, etc. Over the past few decades, the cloud has been used by humans, but now agents are using the cloud. How will cloud computing evolve? Is the most important …",
+   "lang": "en"
+  },
+  {
+   "title": "Local-first calls where each character is a distinct AI inference",
+   "link": "https://imperialdaily.com",
+   "source": "Hacker News",
+   "date": "2026-12-17T13:12:49+08:00",
+   "summary": "Article URL: https://imperialdaily.com Comments URL: https://news.ycombinator.com/item?id=50931024 Points: 1 # Comments: 1",
+   "lang": "en"
+  },
+  {
+   "title": "Ultrahuman 推出《沙丘 3》电影联名款智能戒指，定制沙漠金配色",
+   "link": "https://www.ithome.com/1/043/337.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T12:57:11+08:00",
+   "summary": "IT之家 12 月 17 日消息，智能戒指厂商 Ultrahuman 于 12 月 16 日发布公告，宣布携手传奇影业、华纳兄弟影业， 联动科幻电影《沙丘 3》推出联名款智能戒指。 该联名款基于 Ultrahuman Ring Pro 打造，采用定制的“沙漠金”配色，并提供专属的应用内特权。Ultrahuman 应用也将换上以电影中阿拉基斯星球为灵感的配色方案。 硬件方面，联名版与常规版 Ring Pro 一致。官方称，该戒指满电续航最…",
+   "lang": "zh"
+  },
+  {
+   "title": "海康机器人五年IPO折戟，胡扬忠的“合伙人故事”如何圆场？",
+   "link": "https://www.tmtpost.com/8243744.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T12:56:14+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T12:53:24+08:00",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "lang": "en"
+  },
+  {
+   "title": "States Sue AI Developers over 'Increasingly Dangerous' Models",
+   "link": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:29:35+08:00",
+   "summary": "Article URL: https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3 Comments URL: https://news.ycombinator.com/item?id=50930729 Points: 1 # Comments: 2",
+   "lang": "en"
+  },
+  {
+   "title": "Edit Image Text AI: replace text in existing photos, screenshots, and posters",
+   "link": "https://editimagetextai.com/",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:28:49+08:00",
+   "summary": "Article URL: https://editimagetextai.com/ Comments URL: https://news.ycombinator.com/item?id=50930723 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "PayTree – All your payment links, AI invoicing, and budget in one place",
+   "link": "https://paytree.to",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:26:37+08:00",
+   "summary": "Article URL: https://paytree.to Comments URL: https://news.ycombinator.com/item?id=50930710 Points: 2 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应",
+   "link": "https://www.ithome.com/1/043/332.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T12:21:45+08:00",
+   "summary": "IT之家 12 月 17 日消息，三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5 内存及各类定制化设计方案。 当地时间 12 月 16 日，在第七届人工智能半导体未来技术大会（AISFC）上，三星常务董事崔璋石透露， AI 内存的需求正以空前的规模增长。 据崔璋石介绍，每日的 Token 消耗量已从 2026 年 1 月的 230 万亿个激增至 2026 年 12…",
+   "lang": "zh"
+  },
+  {
+   "title": "Ask HN: Is all AI work \"slop\"? Is solving mathematics conjectures \"slop\"?",
+   "link": "https://news.ycombinator.com/item?id=50930676",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:21:06+08:00",
+   "summary": "Comments URL: https://news.ycombinator.com/item?id=50930676 Points: 3 # Comments: 7",
+   "lang": "en"
+  },
+  {
+   "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+   "link": "https://github.com/Kram-Org/relay",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:14:56+08:00",
+   "summary": "Article URL: https://github.com/Kram-Org/relay Comments URL: https://news.ycombinator.com/item?id=50930618 Points: 2 # Comments: 1",
+   "lang": "en"
+  },
+  {
+   "title": "我们教会了AI说话，但AI正在抛弃人类语言",
+   "link": "https://www.tmtpost.com/8244291.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T12:12:36+08:00",
+   "summary": "未来，人类与机器之间，或许又将形成一道新的语言壁垒。",
+   "lang": "zh"
+  },
+  {
+   "title": "So when AI generates 1M Oscar-worthy movies a day, what then?",
+   "link": "https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:04:43+08:00",
+   "summary": "Article URL: https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/ Comments URL: https://news.ycombinator.com/item?id=50930541 Points: 5 # Comments: 6",
+   "lang": "en"
+  },
+  {
+   "title": "New AI orchestrator:Peer-bridge. and I would appreciate your feedback and help",
+   "link": "https://github.com/hwanyong/peer-bridge",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:01:58+08:00",
+   "summary": "Article URL: https://github.com/hwanyong/peer-bridge Comments URL: https://news.ycombinator.com/item?id=50930519 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
+   "link": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+   "source": "Hacker News",
+   "date": "2026-12-17T12:00:23+08:00",
+   "summary": "Article URL: https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/ Comments URL: https://news.ycombinator.com/item?id=50930501 Points: 2 # Comments: 1",
+   "lang": "en"
+  },
+  {
+   "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
+   "link": "https://www.ithome.com/1/043/329.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:56:24+08:00",
+   "summary": "IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文，报道称开发者 Xusheng Li 借助 AI 工具， 在公开的显示器固件中发现了 HDCP 加密密钥，涉及 31 个品牌的 303 款显示器型号。 IT之家查询公开资料，Xusheng Li 是私营网络安全公司 Vector 35 的软件工程师和安全研究员，也是逆向工程工具 Binary Ninja 的核心开发者之一，负责调试器的开发，包…",
+   "lang": "zh"
+  },
+  {
+   "title": "从赛马到攥拳：大厂AI组织一年大换位",
+   "link": "https://www.tmtpost.com/8239706.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T11:52:31+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI做出了苹果想要的Siri",
+   "link": "https://www.tmtpost.com/8244228.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T11:50:23+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付",
+   "link": "https://www.ithome.com/1/043/324.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:39:04+08:00",
+   "summary": "IT之家 12 月 17 日消息，12 月 16 日晚，阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，虎鲸文娱旗下 AI 影视内容制作与管理平台鲸锐 AI 同步联合首发接入。 根据介绍，本次模型升级面向影视与品牌广告等场景，支持 原生 UHD 和 DCI 4K 直出 ，既能适配电视 / 大屏的 16:9，也能适配影院的更宽画幅。用户登录鲸锐 AI 平台，即可将 HappyWan 原生 4K 能力带入 A…",
+   "lang": "zh"
+  },
+  {
+   "title": "阿里速卖通Brand+入选联合国报告",
+   "link": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
+   "source": "雷峰网",
+   "date": "2026-12-17T11:39:00+08:00",
+   "summary": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。 （速卖通Brand+被写进联合国报告） 2025年9月，速卖通启动Brand+超级品牌出海计划，提供全链路、一体化解决方案，打造品牌出海全新主场，帮助中国品牌…",
+   "lang": "zh"
+  },
+  {
+   "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "source": "Hacker News",
+   "date": "2026-12-17T11:37:37+08:00",
+   "summary": "Article URL: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=50930301 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "字节为“国内超一半算力在造爽剧”正名",
+   "link": "https://www.tmtpost.com/8244218.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T11:36:59+08:00",
+   "summary": "一门在大众眼中狂烧算力的生意，在它的源头字节公司里却处处指向“不值钱”？",
+   "lang": "zh"
+  },
+  {
+   "title": "From Prompt to Solution: The Platform Behind 30k AI-Built Apps at Uber",
+   "link": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "source": "Hacker News",
+   "date": "2026-12-17T11:36:12+08:00",
+   "summary": "Article URL: https://www.uber.com/us/en/blog/ai-vibe-coding/ Comments URL: https://news.ycombinator.com/item?id=50930288 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",
+   "link": "https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html",
+   "source": "雷峰网",
+   "date": "2026-12-17T11:36:00+08:00",
+   "summary": "《全民AI深挖计划188集》 承接第20篇《证据分级框架：文明级认知审计元方法论》 全域跨篇联动：第17篇铜-硅共晶体系、第19篇盐水阿秒干涉、第12篇心智涌现勘伪、第14篇生物-电子混合六阶审计、跨尺度生命动力学、AI算力深挖体系、具身智能、道统文稿生产规范、公域传播风控、文明分布式备份、人机冲突边界、集体认知共同体 前言｜反身原点：从对外证据审计走向标尺自身的压力测试 第20篇搭建文明级认知审计元方法论，形成命题诊断、证据分层、权限…",
+   "lang": "zh"
+  },
+  {
+   "title": "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论",
+   "link": "https://www.leiphone.com/category/industrynews/mngD82KVxiRsDUix.html",
+   "source": "雷峰网",
+   "date": "2026-12-17T11:35:00+08:00",
+   "summary": "前言 认知失真，大多不源于原始数据出错，而产生于证据流转的缝隙：观测被模型二次解读为绝对推论，文稿自带的限定边界在传播中被剥离，同源内容反复转发被误当作多源印证，共识热度被混淆为证据强度。 隐喻实体化、证据等级渗漏、跨层越界推论、群体确认偏误，在各个认知环节悄然滋生。 本文不设置简单的黑白对错判据，构建一套可落地、可复核、可迭代、可自我审计的元方法论。这套方法论自身，同样要接受这套标准的审视。 六条公理 一，命题存在，不等于命题成立。 …",
+   "lang": "zh"
+  },
+  {
+   "title": "千问办公“应用”发布：谁在打造真AI原生的Agent生态？",
+   "link": "https://www.tmtpost.com/8244169.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T11:32:22+08:00",
+   "summary": "越来越多的专业能力被封装为标准化、可调用的组件。",
+   "lang": "zh"
+  },
+  {
+   "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
+   "link": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
+   "source": "雷峰网",
+   "date": "2026-12-17T11:30:00+08:00",
+   "summary": "算法公平可以被转化为数学条件，却无法被压缩成一个通用指标。不同公平标准各有取舍，模型评估最终仍要回到具体任务、现实环境和受到影响的人。 作者丨 张岂萍 编辑丨张 驰 十年前，一个今天看来理所当然的问题，在机器学习圈却几乎是个无人关心的话题：算法会不会歧视人。 它当时甚至不在 NeurIPS 的征稿范围内，不少研究者认为，这根本不是 AI 应该研究的问题。 2026 年 12 月 8 日，澳大利亚悉尼，NeurIPS 2026 大会主会场…",
+   "lang": "zh"
+  },
+  {
+   "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+   "link": "https://www.ithome.com/1/043/322.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:26:49+08:00",
+   "summary": "IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准， 于 2027 年 2 月 1 日起实施 。 随着产业快速发展，工业、服务、特种机器人广泛应用于生产生活各类场景。由于产品类型多样、技术形态差异大、应用领域相互交叉，质量追溯与安全监管面临突出挑战。 针对上述行业痛点，该标准明确了机器人产品标识码的编制原则，规定了标识码编码规则、标识方式和标识位置等要求。其中， 机器人产品标识码采用 …",
+   "lang": "zh"
+  },
+  {
+   "title": "让汽车知道乘客“困不困”，奥迪新专利拟用头枕监测脑电波",
+   "link": "https://www.ithome.com/1/043/320.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:25:10+08:00",
+   "summary": "IT之家 12 月 17 日消息，当地时间 16 日，据外媒 Carscoops 报道，奥迪 12 月 3 日公布了一份专利申请，提出利用汽车头枕上的传感器监测乘员的脑电波，根据乘员的精神状态调整车内设置。 这项专利申请名为“评估乘客某项生命体征的方法、系统及机动车”。根据申请文件，头枕上的传感器用于采集脑电信号，生成脑电图（EEG），车内摄像头则负责识别乘员的行为。系统结合两者采集的数据，判断乘员 是否困倦、紧张、放松或注意力集中 ，…",
+   "lang": "zh"
+  },
+  {
+   "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+   "link": "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html",
+   "source": "雷峰网",
+   "date": "2026-12-17T11:25:00+08:00",
+   "summary": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。 作者丨 张岂萍 编辑丨 张 驰 CoRL 2026 最佳论文《SuperMimic》第一作者 、 加州大学伯克利分校博士生廖洽源，在 GitHub 开源了新项目 roto。 这一次，他将目光投向了机器人训练前的动作数据处理环节。 人类做一个下蹲、转身动作，动作捕捉系统就能记录下完整的运动轨迹。但人和机器人的身体结构不一样。骨骼比例、关节数量和活动范围…",
+   "lang": "zh"
+  },
+  {
+   "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+   "link": "https://www.ithome.com/1/043/311.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:20:55+08:00",
+   "summary": "IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一样，通过自然语音对话与 Muse 进行交互。 该智能体将通过唤醒词激活，用户可以为自己的 Muse 自定义任意名称。此外，它还能访问用户在其他设备上的对话历史记录，并知晓当前已有哪些可用的连接器（第三方服务…",
+   "lang": "zh"
+  },
+  {
+   "title": "黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手",
+   "link": "https://www.ithome.com/1/043/310.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:20:50+08:00",
+   "summary": "IT之家 12 月 17 日消息，彭博社今天（12 月 17 日）发布博文，报道称 在副总裁金伯利 · 鲍威尔（Kimberly Powell）与首席执行官黄仁勋的婚外情曝光后 ， 英伟达已将她的部分职责暂时交由其他高管接手。 IT之家援引博文介绍，在婚外情曝光前，鲍威尔负责英伟达的全球医疗保健业务，包括加速计算、AI 和可视化的硬件与软件平台，这些平台支撑医疗影像、生命科学、药物研发和医疗分析等生态。 在婚外情曝光之后， 鲍威尔处于自…",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+   "link": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "source": "雷峰网",
+   "date": "2026-12-17T11:14:00+08:00",
+   "summary": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，…",
+   "lang": "zh"
+  },
+  {
+   "title": "LG 预告 OLED 显示器 45GX950C：5K2K 165Hz，峰值 1700nits",
+   "link": "https://www.ithome.com/1/043/297.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:07:06+08:00",
+   "summary": "IT之家 12 月 17 日消息，LG 电子当地时间今日宣布将在 CES 2027 上发布型号为 45GX950C 的第三代 GX9 系列 5K2K (5120×2160) OLED 游戏显示器。这一产品相较同为 45\" 的初代 GX9 实现了多方位的改进。 45GX950C 采用串联 WOLED 面板，曲率 800R；获得 VESA DisplayHDR True Black 600 认证， 拥有系列最高的 1700nits 峰值 H…",
+   "lang": "zh"
+  },
+  {
+   "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+   "link": "https://www.ithome.com/1/043/296.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:06:40+08:00",
+   "summary": "IT之家 12 月 17 日消息，腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像 3.5），这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5 较上一代 Hy Image3.5 preview 综合能力提升超过 30%。 Hy Image3.5 支持文生图和图生图，单次最多可上传 5 张图…",
+   "lang": "zh"
+  },
+  {
+   "title": "AI free tier will be abused. Here's what we did about it",
+   "link": "https://trytex.ai/blog/free-credit-is-cash",
+   "source": "Hacker News",
+   "date": "2026-12-17T11:06:26+08:00",
+   "summary": "Article URL: https://trytex.ai/blog/free-credit-is-cash Comments URL: https://news.ycombinator.com/item?id=50930040 Points: 4 # Comments: 1",
+   "lang": "en"
+  },
+  {
+   "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+   "link": "https://www.ithome.com/1/043/295.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T11:02:43+08:00",
+   "summary": "IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更， 新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力 。 同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约 109 万人民币。 理格万物（北京）科技有限公司成立于 2026 年 9 月，法定代表人为俞涛，经营范围包括企业管理咨询、企业管理、信息咨询服务等，现由北京格物观行科技有限公司、俞涛及上述新增股东等…",
+   "lang": "zh"
+  },
+  {
+   "title": "AI Deep Research Agent",
+   "link": "https://delvemind.ai",
+   "source": "Hacker News",
+   "date": "2026-12-17T10:59:48+08:00",
+   "summary": "Article URL: https://delvemind.ai Comments URL: https://news.ycombinator.com/item?id=50929979 Points: 1 # Comments: 0",
+   "lang": "en"
+  },
+  {
+   "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "source": "Hacker News",
+   "date": "2026-12-17T10:59:38+08:00",
+   "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50929977 Points: 26 # Comments: 13",
+   "lang": "en"
+  },
+  {
+   "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+   "link": "https://www.ithome.com/1/043/294.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:58:15+08:00",
+   "summary": "IT之家 12 月 17 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 16 日）在 X 平台转发推文，赞同 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）观点， 认为 2027 年的 AI 发展速度将大幅加快。 12 月 15 日接受 Sky News 采访时，克拉克表示 2027 年 AI 发展将会迈入高速路，其速度会是 2026 年的 10 倍，将开始改变科学家和机器人（具身智能）研…",
+   "lang": "zh"
+  },
+  {
+   "title": "铺路最新进展？微软 Lumia 950 XL、诺基亚 Lumia 1520/930 吃上安卓 16、11",
+   "link": "https://www.ithome.com/1/043/293.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:53:51+08:00",
+   "summary": "IT之家 12 月 17 日消息，在开源社区中以维护老旧 Windows Phone 设备 LineageOS 移植项目 而知名的工程师 Lorenzo Giannoccaro 通过 GitHub 网站披露，近期又有 三款微软 / 诺基亚 Lumia 机型、一款黑莓机型 可以刷入安卓系统了。 IT之家汇总主要信息如下： 微软 Lumia 950 XL： 基于安卓 16 的 LineageOS 23.2，也是该机型的首个安卓 16 版本，…",
+   "lang": "zh"
+  },
+  {
+   "title": "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认",
+   "link": "https://www.ithome.com/1/043/290.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:48:35+08:00",
+   "summary": "IT之家 12 月 17 日消息，据路透社当地时间 12 月 16 日报道，两名知情人士透露，埃隆 · 马斯克旗下的 SpaceX 正在与博通（Broadcom）合作开发一款 AI 芯片 ，此举有望降低 SpaceX 对英伟达（Nvidia）的依赖。 对此，马斯克在 X 平台回应称“不属实”。 随着博通与 Alphabet 旗下的谷歌等大型云计算公司合作设计 AI 处理器，其已成为英伟达最大的竞争对手之一。谷歌将其与博通共同设计的定制 …",
+   "lang": "zh"
+  },
+  {
+   "title": "谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者",
+   "link": "https://www.ithome.com/1/043/276.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:44:11+08:00",
+   "summary": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，谷歌宣布为 Gemini Notebook 最受欢迎的功能之一推出了“沉浸式音频概览”（Immersive Audio Overviews）测试版，经典的“深入探讨”和“简报”格式将继续保留。 谷歌称，自推出以来，用户已创建了超过 2.5 亿份音频概览，用于学习和理解与他们最密切相关且内容复杂的主题。借助这一全新的沉浸式格式，用户可以通过添加音乐、音效，以及自定义多位讲述者…",
+   "lang": "zh"
+  },
+  {
+   "title": "技嘉预热 AORUS MASTER 游戏本：超薄机身，搭载第 4 代英特尔酷睿 Ultra 处理器",
+   "link": "https://www.ithome.com/1/043/270.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:41:50+08:00",
+   "summary": "IT之家 12 月 17 日消息，技嘉 (GIGABYTE) AORUS 官方北京时间昨日释出预热，宣布将在 CES 2027 发布 搭载第 4 代英特尔酷睿 Ultra 处理器的 AORUS MASTER 游戏笔记本电脑 。 这一产品拥有超薄 (Ultra-thin) 机身，同时 仍然具备真正的 MASTER 级性能 。 技嘉已在本月 16 日宣布将以 \"AGENTIC IN ACTION\" 为主题参展 CES 2027，并于拉斯维加…",
+   "lang": "zh"
+  },
+  {
+   "title": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下",
+   "link": "https://www.ithome.com/1/043/246.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:32:47+08:00",
+   "summary": "IT之家 12 月 17 日消息，对投资者来说，当今的 AI 热潮不断造就大赢家，同时也让一批又一批企业折戟沉沙。前思科 CEO 约翰 · 钱伯斯在《Sozzi Unleashed》节目中警告，并非所有企业都能借着 AI 热潮水涨船高。未来五年，投身 AI 的企业中， 可能有多达一半会失败 。 作为硅谷经验最丰富的高管之一，钱伯斯认为， 从初创公司到美股“七巨头”，整个行业都难免遭受重创 。这一轮 AI 热潮的发展速度约为当年互联网热潮…",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+   "link": "https://www.ithome.com/1/043/240.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:22:57+08:00",
+   "summary": "IT之家 12 月 17 日消息，根据 Awesome Skydive Robotics 开源项目收录信息，在 OpenAI 于 12 月 14 日推出全新电脑交互功能 Skydive 之后， 将其用于机器人领域的项目涌现，目前已收录了 174 个项目。 IT之家发稿前，该项目已经收录 174 个项目，涵盖机械臂、人形机器人、灵巧手等多种形态，宇树科技、银河通用等国产机器人也出现在测试名单中。 该项目收录的首个项目来自北京大学 DAGr…",
+   "lang": "zh"
+  },
+  {
+   "title": "智识神工楚庆：当AI成为“新劳动者”，人类该当领导了",
+   "link": "https://www.tmtpost.com/8237098.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T10:19:31+08:00",
+   "summary": "AI革命本质是“新劳动者”与“现劳动者”的冲突。",
+   "lang": "zh"
+  },
+  {
+   "title": "三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE",
+   "link": "https://www.tmtpost.com/8235977.html",
+   "source": "钛媒体",
+   "date": "2026-12-17T10:16:39+08:00",
+   "summary": "当世界走向物理AI，评判标准也开始转向场景实证。",
+   "lang": "zh"
+  },
+  {
+   "title": "铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册",
+   "link": "https://www.ithome.com/1/043/237.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:11:53+08:00",
+   "summary": "IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了预热，分别是旗舰款式 MS-iCraft Z990 Vertex 和面向主流的 终结者新品 。 而根据铭瑄向欧亚经济联盟备案注册的内容， 该品牌至少规划了 7 款 Z990 主板 。 具体型号如下： MS-iCraft Z990 Vertex； MS-iCraft Z990 Arctic； MS-iCraft Z990…",
+   "lang": "zh"
+  },
+  {
+   "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
+   "link": "https://www.ithome.com/1/043/236.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:09:23+08:00",
+   "summary": "IT之家 12 月 17 日消息，当地时间 15 日，曾在伯克希尔 · 哈撒韦任职投资经理 15 年、后转投摩根大通并执掌该行战略投资部门的托德 · 康布斯在播客节目《Invest Like the Best》中回忆，在巴菲特生前，有时一年要评估数百笔交易，用的方法却很简单，主要看三点， 业务好不好、管理层水平如何、估值高低 。 “95% 以上都是定性分析，所以很少看数字。要我用一句话来概括，那就是‘ 五年后，这家企业会是什么样子？ ’…",
+   "lang": "zh"
+  },
+  {
+   "title": "疑似遭遇执法行动，全球最大的开放数字图书馆搜索引擎安娜档案馆或永久关闭",
+   "link": "https://www.ithome.com/1/043/234.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T10:05:09+08:00",
+   "summary": "IT之家 12 月 17 日消息，目前全球最大的、非营利性的开放数字图书馆搜索引擎安娜档案馆（Anna's Archive）当地时间 12 月 16 日宣布，该网站很可能将永久关闭。这家知名“影子图书馆”的运营者表示，他们似乎遭遇了一次执法行动，导致目前已被锁定在服务器之外，且无法动用大部分捐款资金。截至目前，尚无任何版权所有者团体或执法机构宣布对此事负责。 安娜档案馆通常被视为影子图书馆的元搜索引擎，帮助用户寻找盗版书籍及其他相关资源…",
+   "lang": "zh"
+  },
+  {
+   "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
+   "link": "https://www.ithome.com/1/043/230.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:54:40+08:00",
+   "summary": "IT之家 12 月 17 日消息，科技媒体 TechCrunch 昨日（12 月 16 日）发布博文，指出 OpenAI 发布全新电脑交互功能 Skydive 之后， 已冲击键盘、鼠标等传统外设产品，导致罗技公司股价于 12 月 15 日创下 9 个月（自 3 月 20 日）以来的收盘新低。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 …",
+   "lang": "zh"
+  },
+  {
+   "title": "极摩客推出 EVO-X3 Plus 迷你主机：升级 495 处理器，要价近 7000 美元",
+   "link": "https://www.ithome.com/1/043/229.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:54:36+08:00",
+   "summary": "IT之家 12 月 17 日消息，极摩客 (GMKtec) 现已在海外电商平台上架 EVO-X3 Plus 迷你主机。这一产品延续了前代 EVO-X3 的立式设计， 处理器升级至 AMD 锐龙 AI Max+ 495 ，计算引擎的频率有所提升。 值得注意的是，商品页面显示 EVO-X3 Plus 依旧配备了 128GB LPDDR5X 内存（传输速率有 8000MT/s 和 8533MT/s 两种说法）， 但其定价高达 6,999.99…",
+   "lang": "zh"
+  },
+  {
+   "title": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
+   "link": "https://www.ithome.com/1/043/228.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:53:01+08:00",
+   "summary": "IT之家 12 月 17 日消息，根据 The Information 报道，Meta 发出的一份内部备忘录显示，为控制内部开支，公司计划从明年 1 月起， 对全职员工的 AI Token 用量按月设限 。 Meta CTO 安德鲁 · 博斯沃思和工程副总裁佩德罗 · 卡纳瓦蒂在备忘录中介绍了新方案。员工每月能用多少 Token， 取决于岗位类别，与所在业务部门无关 。 据悉，Meta 将岗位分为工程、产品与设计、硬件、数据与研究、综合…",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+   "link": "https://www.ithome.com/1/043/225.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:28:39+08:00",
+   "summary": "Skydive：计算机操控被我解决了！ 一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿， OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现场了： 有老哥直接用 Skydive 自己逆向了 Skydive， 花了 30 分钟就搓出一个完全开源的平替 —— Freefall ！ 你说话还没说完，它…",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+   "link": "https://www.ithome.com/1/043/221.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:17:39+08:00",
+   "summary": "IT之家 12 月 17 日消息，根据微博多名网友反馈，在体验使用 OpenAI 的电脑交互功能 Skydive 过程中，发现和微信存在兼容性问题， 会导致微信强制退出账号。 Skydive 是 OpenAI 于 2026 年 12 月 14 日发布的 Mac 版 ChatGPT 新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，响应速度最高达旧版的 26 倍。 根据微博网友反馈，Skydive 无法…",
+   "lang": "zh"
+  },
+  {
+   "title": "印度公布军用人形机器人",
+   "link": "https://www.ithome.com/1/043/220.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:15:46+08:00",
+   "summary": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋长 Dhiraj Seth（迪拉杰 · 塞思）将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、无人机及其他各类防务装备。 从视频可以看到，持枪的人形机器人在展览现场来回走动，还有一款背着枪的四足机器人，展品背后的大…",
+   "lang": "zh"
+  },
+  {
+   "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
+   "link": "https://www.ithome.com/1/043/219.htm",
+   "source": "IT之家",
+   "date": "2026-12-17T09:13:57+08:00",
+   "summary": "IT之家 12 月 17 日消息，特斯拉已向加州申请无人驾驶车辆公共道路测试许可，这是该州推出商业化自动驾驶出租车（Robotaxi）服务漫长监管流程中的第二步。 该申请已提交给加州机动车管理局（DMV），该机构负责监管该州自动驾驶车辆的测试与部署。 DMV 向 TechCrunch 证实特斯拉已提交申请，并表示这是目前唯一正在审核的无人驾驶测试许可。 DMV 发言人乔纳森 · 格罗夫曼（Jonathan Groveman）在电子邮件中…",
+   "lang": "zh"
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T09:09:22+08:00",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "lang": "en"
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T08:21:58+08:00",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own…",
+   "lang": "en"
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T06:01:11+08:00",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "lang": "en"
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T04:48:54+08:00",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "lang": "en"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T04:40:00+08:00",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "lang": "en"
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T04:38:07+08:00",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "lang": "en"
+  },
+  {
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T03:13:34+08:00",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "lang": "en"
+  },
+  {
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge",
+   "date": "2026-12-17T02:30:00+08:00",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a…",
+   "lang": "en"
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge",
+   "date": "2026-12-17T02:20:59+08:00",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris …",
+   "lang": "en"
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T02:00:00+08:00",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "lang": "en"
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T01:39:53+08:00",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge",
+   "date": "2026-12-17T00:33:19+08:00",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most …",
+   "lang": "en"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Google AI",
+   "date": "2026-12-17T00:00:00+08:00",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "lang": "en"
+  },
+  {
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T23:54:58+08:00",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "lang": "en"
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge",
+   "date": "2026-12-16T23:45:27+08:00",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in…",
+   "lang": "en"
+  },
+  {
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T23:34:04+08:00",
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "lang": "en"
+  },
+  {
+   "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+   "link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-16T22:17:37+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T22:00:00+08:00",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "lang": "en"
+  },
+  {
+   "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+   "link": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-16T22:00:00+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+   "link": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-16T22:00:00+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge",
+   "date": "2026-12-16T21:13:06+08:00",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat …",
+   "lang": "en"
+  },
+  {
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source": "The Verge",
+   "date": "2026-12-16T21:00:00+08:00",
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how goo…",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+   "link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+   "source": "InfoQ",
+   "date": "2026-12-16T21:00:00+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "Ray7 702EMB宁德版上市售13.47万元，13万级华系超级纯电轿车再进阶",
+   "link": "https://www.leiphone.com/category/industrynews/FsI7MgeziPP39xPv.html",
+   "source": "雷峰网",
+   "date": "2026-12-16T20:52:00+08:00",
+   "summary": "新能源车上堆料不难，难的是让用户真正受益。12月16日，埃安超级纯电轿车Ray7推出702后驱EMB宁德版，上市限时价13.47万元，以芯片级驱制融合架构、EMB全电线控制动、DriveONE多合一电驱与iTrack智能扭矩控制系统四项核心技术，把驾控乐趣与安全余量一次给足，进一步拓宽13万级纯电轿车的体验边界。 以技术赋能，带来十分尽兴 交付以来，Ray7的续航表现经受住了真实场景检验：日常轻松跑出“9字头”电耗，全民挑战赛中最低跑出…",
+   "lang": "zh"
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "date": "2026-12-16T20:20:44+08:00",
+   "summary": "A Blog post by Hugging Face on Hugging Face",
+   "lang": "en"
   },
   {
    "title": "AI shopping is glitchy, messy, and maybe great for business",
@@ -146,91 +1002,35 @@
    "lang": "en"
   },
   {
-   "title": "Ynotbit 0.9.0: A Feed, Files in Letters, and an API for AI Assistants",
-   "link": "https://lynxline.com/posts/ynotbit-0-9-0/",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:58:38+08:00",
-   "summary": "Article URL: https://lynxline.com/posts/ynotbit-0-9-0/ Comments URL: https://news.ycombinator.com/item?id=50918316 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "Anthropic CEO Spending More Time on AI Lab's Biology Work",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:51:40+08:00",
-   "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work Comments URL: https://news.ycombinator.com/item?id=50918230 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 16CU Xe3 核显，频率相比 Arrow Lake 提升 55%",
-   "link": "https://www.ithome.com/1/043/086.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T19:37:08+08:00",
-   "summary": "IT之家 12 月 16 日消息，英特尔下一代桌面处理器 Nova Lake-S 的集成显卡性能首次出现在 Geekbench 6 的 AI 基准测试数据库中。 最新曝光的跑分结果显示，旗舰型号酷睿 Ultra 9 4970K BFC 拥有 16 个计算单元（CU），最高频率达 3100 MHz，OpenCL 测试成绩仅为 13845 分。 架构方面，该核显采用英特尔 X e 3 图形架构。与此前的 X e -LPG 架构相比，X e …",
+   "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+   "link": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+   "source": "雷峰网",
+   "date": "2026-12-16T19:39:00+08:00",
+   "summary": "原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。 作者丨高允毅 编辑丨岑 峰 这两天，GPT-6.3 Astra 的各类实测在全网刷屏，其中流量最高的“ AI 还原碎纸机碎片”的实验，有 2420 万播放量。 做实验的博主叫 Thijs Simonian，斯坦福计算机系毕业，曾在 OpenAI 机器人部门任职，主导过不少出圈的 AI 物理交互实验，是一个技术流。 他准备了四份完全不同的文件，一张金毛犬照片、一张美国社会安…",
    "lang": "zh"
-  },
-  {
-   "title": "Show HN: AI-Swarms – Connect local LLMs across locations into one network",
-   "link": "https://github.com/rainer-sharp/Ai-Swarms.net",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:33:43+08:00",
-   "summary": "Article URL: https://github.com/rainer-sharp/Ai-Swarms.net Comments URL: https://news.ycombinator.com/item?id=50918053 Points: 1 # Comments: 1",
-   "lang": "en"
   },
   {
    "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
    "link": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
    "source": "InfoQ",
    "date": "2026-12-16T19:30:00+08:00",
-   "summary": "结合 CowAgent 的架构演进与社区实践，介绍开放式 Personal Agent 在长期记忆、自进化、多 Agent 协作、多端协同、开放集成和权限安全上的架构设计与取舍。",
+   "summary": "",
    "lang": "zh"
   },
   {
-   "title": "Study links AI to rising unemployment in Switzerland",
-   "link": "https://www.kadoa.com/companies/insights/generative-ai-unemployment",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:19:29+08:00",
-   "summary": "Article URL: https://www.kadoa.com/companies/insights/generative-ai-unemployment Comments URL: https://news.ycombinator.com/item?id=50917920 Points: 1 # Comments: 1",
-   "lang": "en"
-  },
-  {
-   "title": "一加公布全新充电器“小魔盒”：多口设计，12 月 17 日见",
-   "link": "https://www.ithome.com/1/043/082.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T19:12:04+08:00",
-   "summary": "IT之家 12 月 16 日消息，一加今日公布了一款全新充电器“小魔盒”， 该产品将在 12 月 17 日发布 ，预计将与一加 Turbo7 系列手机同台登场。 从官方公布的图片来看，这款充电器采用深空灰外观，底部带有红色点缀，至少拥有 1 个 USB-C 和 1 个 USB-A 接口。 据IT之家此前报道 ，一加 Turbo7 Pro 拥有曜影灰、决胜紫、追光白配色，提供“防水、金属中框、超声波指纹”特性。手机正面搭载一块 185Hz…",
+   "title": "AI正在重塑软件行业，深圳这场论坛讨论了什么？",
+   "link": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html",
+   "source": "雷峰网",
+   "date": "2026-12-16T18:58:00+08:00",
+   "summary": "12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。 近年来，Agent逐渐成为AI产业的重要发展方向，也为软件行业带来了新的变化和机遇。AI与软件的融合，正从单点工具应用延伸至企业基础设施、软件研发流程和业务协作方式的系统性变革 企业如何建设和管理AI算力资源？软件公司该如何调整组织与生产方式？传统企业软件又该如何与Agent融合？ 围绕这些问题，来自算力基础设施、软件研发和企业服务等领域的嘉宾，在论坛上分享了各…",
    "lang": "zh"
   },
   {
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:02:32+08:00",
-   "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 140 # Comments: 81",
-   "lang": "en"
-  },
-  {
-   "title": "大模型ARR破500亿，字节AI摊牌了",
-   "link": "https://www.tmtpost.com/8243543.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T19:02:01+08:00",
-   "summary": "字节跳动大模型业务的总体ARR突破500亿元人民币，豆包工作日活用户突破1200万，与飞书合计的企业客户ARR超过65亿元。",
-   "lang": "zh"
-  },
-  {
-   "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
-   "link": "https://www.ithome.com/1/043/079.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T19:00:05+08:00",
-   "summary": "IT之家 12 月 16 日消息，迷你主机制造商 GEEKOM（积核）预览了首款已知的 搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。 A10 Ultra 三维 147×118×46.3 (mm)，拥有金属机身， 内置均热板 + 双风扇 80W 散热系统 。 其相当新颖地 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，兼具带宽和可更换性；配备 2 个 …",
-   "lang": "zh"
-  },
-  {
-   "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
-   "link": "https://www.ithome.com/1/043/078.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:58:14+08:00",
-   "summary": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。 据介绍，山猫 P50 全地形负载可达 70kg ，一次可搭载多件装备，减少分批往返、提高作业效率。 续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。 山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，可翻越 1m 高台，适应多种复杂…",
+   "title": "李连杰，已经在用Seedance 2.6了！",
+   "link": "https://www.qbitai.com/2026/12/517567.html",
+   "source": "量子位",
+   "date": "2026-12-16T18:43:47+08:00",
+   "summary": "",
    "lang": "zh"
   },
   {
@@ -238,127 +1038,15 @@
    "link": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article",
    "source": "InfoQ",
    "date": "2026-12-16T18:42:53+08:00",
-   "summary": "Personal Agent 以专家为中心设计，非通用替代；Memory 自进化机制持续沉淀隐性经验；Skill 与 Knowledge 层支持小时级自动感知与更新。",
-   "lang": "zh"
-  },
-  {
-   "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
-   "link": "https://www.ithome.com/1/043/070.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:38:57+08:00",
-   "summary": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。 根据新的协议， 意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器 ；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.7966 美元。 IT之家注意到，意法与…",
-   "lang": "zh"
-  },
-  {
-   "title": "寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进",
-   "link": "https://www.ithome.com/1/043/068.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:38:12+08:00",
-   "summary": "IT之家 12 月 16 日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能被减少”等等。希望公司能及时给予回应。 寒武纪今日回应称， 目前公司经营、研发工作有序推进 。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。 据IT之家此前报道， 寒武纪 2026 年第三季度（2026 年 7 …",
-   "lang": "zh"
-  },
-  {
-   "title": "Taxonomy of Open Source, AI and Agentic AI",
-   "link": "https://openintelligence.foundation/open-source-ai-taxonomy/",
-   "source": "Hacker News",
-   "date": "2026-12-16T18:29:34+08:00",
-   "summary": "Article URL: https://openintelligence.foundation/open-source-ai-taxonomy/ Comments URL: https://news.ycombinator.com/item?id=50917508 Points: 2 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
-   "link": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T18:27:21+08:00",
-   "summary": "首批接入美图工作室、南方基金、销帮帮等 20 余款 SaaS，同日上线的生态开放平台在架能力已超 4 万项——技能 4 万余个、连接器 400 余个。企业 AI 缺的从来不是模型，而是 Agent 站进业务现场的那一步。",
-   "lang": "zh"
-  },
-  {
-   "title": "黄仁勋反对奢华派对，但英伟达今年将为远程办公者组织圣诞聚会",
-   "link": "https://www.ithome.com/1/043/063.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:27:06+08:00",
-   "summary": "IT之家 12 月 16 日消息，据商业内幕（Business Insider）今日报道，英伟达长期以来都不喜欢举办铺张奢华的全公司圣诞派对，而是更倾向于将资源投入社区公益活动。 今年，该公司开始采取更系统化的方式，为部分远程办公的员工组织当地聚会，由人力资源部门按照员工所在城市进行分组，并招募志愿者负责活动安排。 英伟达前企业营销副总裁格雷格 · 埃斯特斯（Greg Estes）透露，黄仁勋一直反对这种大规模且铺张奢华的节日派对，更希…",
-   "lang": "zh"
-  },
-  {
-   "title": "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？",
-   "link": "https://www.infoq.cn/article/pG6UL6wEqzoM5h2E3yy5?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T18:18:53+08:00",
-   "summary": "曾让一名工程师借 AI 并行开发三端，交付周期没缩短，对端缺陷反增 33%；改成「白天主端开发、夜间 AI 复刻自测」的昼夜接力后，对端交付周期平均缩短 41%。快手主站技术部复盘「日不落」如何从试错走到日常交付。",
-   "lang": "zh"
-  },
-  {
-   "title": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
-   "link": "https://www.ithome.com/1/043/035.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:17:49+08:00",
-   "summary": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长 26.2%，其中 AI 岗位同比增长 173.1%，占新经济行业新发岗位总量的比例从 2025 年同期的 19.2% 升至 41.6%，相当于每 5 个新发岗位中约有 2 个与 AI 相关。 薪酬方面，AI 岗位整体高于新经济行业平均水平。报告显示，2026 年前 10 个月，新发 …",
-   "lang": "zh"
-  },
-  {
-   "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
-   "link": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T18:16:31+08:00",
    "summary": "",
    "lang": "zh"
   },
   {
-   "title": "Airbus's all-hands bug alarms go off 65 times due to AI flaw finding",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-   "source": "Hacker News",
-   "date": "2026-12-16T18:15:46+08:00",
-   "summary": "Article URL: https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379 Comments URL: https://news.ycombinator.com/item?id=50917376 Poin…",
-   "lang": "en"
-  },
-  {
-   "title": "谷歌将要求第三方智能体使用官方 MCP 服务器访问 Gmail 、云端硬盘",
-   "link": "https://www.ithome.com/1/043/032.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:15:20+08:00",
-   "summary": "IT之家 12 月 16 日消息，据科技媒体 Android Authority 今天报道，谷歌正在调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则。 未来这些智能体将只能通过谷歌自有 MCP 服务器访问上述服务 ， 无法直接使用常规 API 。 据报道，上述规定已写入新版《Workspace AI 工具附加条款》，将在 2027 年 2 月 1 日生效。作为参考，MCP（IT之家注：模型上下文协议）是一种允许 AI 工具接入…",
-   "lang": "zh"
-  },
-  {
-   "title": "Deevid AI – AI Video and Image Generator",
-   "link": "https://www.deevidai.com",
-   "source": "Hacker News",
-   "date": "2026-12-16T18:14:13+08:00",
-   "summary": "Article URL: https://www.deevidai.com Comments URL: https://news.ycombinator.com/item?id=50917357 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "Lyngvi AI Sandbox 2.0.0-pre.3",
-   "link": "https://lyngvi.skaperiet.no/#changelog",
-   "source": "Hacker News",
-   "date": "2026-12-16T18:13:19+08:00",
-   "summary": "Article URL: https://lyngvi.skaperiet.no/#changelog Comments URL: https://news.ycombinator.com/item?id=50917351 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "索尼《蜘蛛侠：崭新之日》加长版 12 月 29 日登陆 Netflix，全球票房超 25 亿美元",
-   "link": "https://www.ithome.com/1/043/016.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:10:52+08:00",
-   "summary": "IT之家 12 月 16 日消息，索尼影业旗下《蜘蛛侠：崭新之日》加长版将于 12 月 29 日登陆 Netflix 平台（首发仅限美国地区），新增内容包括罗莎里奥 · 道森回归饰演的克莱尔 · 坦普尔等场景。 《蜘蛛侠：崭新之日》加长版增加了多段额外场景，其中包括罗莎里奥 · 道森（Rosario Dawson）回归饰演克莱尔 · 坦普尔（Claire Temple）。 此外，加长版还加入了与《复仇者联盟：毁灭日》（Avengers:…",
-   "lang": "zh"
-  },
-  {
-   "title": "The Everyday Challenges of Verifying AI Content in Newsrooms",
-   "link": "https://cacm.acm.org/blogcacm/the-everyday-challenges-of-verifying-ai-content-in-newsrooms/",
-   "source": "Hacker News",
-   "date": "2026-12-16T18:09:57+08:00",
-   "summary": "Article URL: https://cacm.acm.org/blogcacm/the-everyday-challenges-of-verifying-ai-content-in-newsrooms/ Comments URL: https://news.ycombinator.com/item?id=50917326 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见、预留合理过渡期",
-   "link": "https://www.ithome.com/1/043/000.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T18:08:25+08:00",
-   "summary": "IT之家 12 月 16 日消息，12 月 11 日，中国民航局发布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，向社会公开征求意见。 新规提到，充电宝专用的强制性国家标准《移动电源安全技术规范》（GB47372-2026，以下简称“新国标”）已于 2026 年 3 月 31 日由国家市场监督管理总局（国家标准化管理委员会）正式发布。 自 2027 年 x 月 x 日起，所有旅客携带境内购买的充电宝均须符合新国标 。 对此，…",
+   "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+   "link": "https://www.qbitai.com/2026/12/517585.html",
+   "source": "量子位",
+   "date": "2026-12-16T18:42:32+08:00",
+   "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
    "lang": "zh"
   },
   {
@@ -367,30 +1055,6 @@
    "source": "雷峰网",
    "date": "2026-12-16T17:56:00+08:00",
    "summary": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 当通用大模型进入机器人身体，会发生什么？…",
-   "lang": "zh"
-  },
-  {
-   "title": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
-   "link": "https://www.tmtpost.com/8241887.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:55:16+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "火山引擎谭待：微短剧监管对 Seedance 模型收入没有太大影响",
-   "link": "https://www.ithome.com/1/042/978.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:55:00+08:00",
-   "summary": "IT之家 12 月 16 日消息，2026 火山引擎原动力大会今日举行。据第一财经报道，谈及此前广电总局推进会释放的微短剧专项治理政策信号，火山引擎总裁谭待表示，自己不了解微短剧行业政策， Seedance 视频模型收入没有受到太大影响 。 目前 Seedance 一半以上的收入来自海外市场，且短剧在国内 AI 视频市场的占比也比较低，Seedance 在广告营销、具身智能数据合成、实体工业等场景增幅明显。 据IT之家此前援引国家广播电…",
-   "lang": "zh"
-  },
-  {
-   "title": "阿里AI“新贵”陈宇森，担负什么重任？",
-   "link": "https://www.tmtpost.com/8243085.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:54:39+08:00",
-   "summary": "",
    "lang": "zh"
   },
   {
@@ -426,14 +1090,6 @@
    "lang": "zh"
   },
   {
-   "title": "小米在 5G-A 及 6G 取得重要突破！手机射频团队论文入选全球半导体与电子器件领域顶会 IEDM 2026",
-   "link": "https://www.ithome.com/1/042/975.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:50:22+08:00",
-   "summary": "IT之家 12 月 16 日消息，小米技术官方微博今日宣布， 小米手机射频团队论文成功入选全球半导体与电子器件领域顶会 IEDM 2026 。 小米技术官方表示， 此次入选标志着团队在面向 5G-A 及未来 6G 移动通信前瞻性技术探索中取得重要突破 ，这也是继 2025 年首次亮相 IEDM 后，团队创新成果再次获得国际顶尖学术平台认可。 IT之家从小米技术官方了解到，近日，第 72 届国际电子器件大会 IEDM 2026（Inter…",
-   "lang": "zh"
-  },
-  {
    "title": "「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？",
    "link": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
    "source": "雷峰网",
@@ -450,22 +1106,6 @@
    "lang": "zh"
   },
   {
-   "title": "红果短剧客服回应“1.9 元免广告”：功能正在优化，暂未对所有用户开放",
-   "link": "https://www.ithome.com/1/042/974.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:47:25+08:00",
-   "summary": "IT之家 12 月 16 日消息，有不少网友近日在社交平台反馈称， 红果短剧 App 试推“付费免广告”服务 ， “1 天内所有剧免广告”的优惠价为 1.9 元 ，引发网络热议。 据新浪科技今日报道，红果短剧客服表示，如果在观看短剧刷到广告页面时，页面上出现“免广告”图标，点击即可进入开通，如果广告页面没有显示该图标， 是由于功能正在优化中，暂未对所有用户开放，建议后续留意 。 客服表示，1 天内所有剧免广告即开通后 24 小时内，平台…",
-   "lang": "zh"
-  },
-  {
-   "title": "当思考从必需品变成消费品，人类社会将如何演化？",
-   "link": "https://www.tmtpost.com/8242333.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:47:25+08:00",
-   "summary": "当AI进一步解放人类的脑力劳动，人性的差异将如何推动商业演进，商业力量又如何反过来塑造人性、加剧认知分化？普通人该如何在这个过程中保持自身的成长与自主性？",
-   "lang": "zh"
-  },
-  {
    "title": "量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？",
    "link": "https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html",
    "source": "雷峰网",
@@ -474,268 +1114,28 @@
    "lang": "zh"
   },
   {
-   "title": "抖音宣布加强治理“伪造专业资质、仿冒专业形象”行为，清理黄 V 认证造假账号",
-   "link": "https://www.ithome.com/1/042/973.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:44:38+08:00",
-   "summary": "IT之家 12 月 16 日消息，据“抖音黑板报”公众号今日发文，抖音持续加强法律、医疗、财经、时政等专业领域行业治理。近期，抖音发现专业领域存在认证账号资质造假、无认证账号仿冒专业身份等典型违规行为，对用户的专业内容消费和决策产生严重混淆误导。 抖音针对此进一步加强法律、医疗、财经、媒体等专业行业资质核验， 清理一批资质材料造假的黄 V 认证账号 ， 并严厉打击仿冒专业人士形象发布不实信息 、提供专业服务、违规站外导流等行为。 IT之…",
+   "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+   "link": "https://www.qbitai.com/2026/12/517538.html",
+   "source": "量子位",
+   "date": "2026-12-16T17:43:28+08:00",
+   "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
    "lang": "zh"
   },
   {
-   "title": "2.25亿元转让新兴资产，上海电气为何让机器人业务出表？",
-   "link": "https://www.tmtpost.com/8243015.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:43:40+08:00",
-   "summary": "机器人投资热潮之下，上海电气重新审视创新成本与资本回报。",
+   "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+   "link": "https://www.qbitai.com/2026/12/517531.html",
+   "source": "量子位",
+   "date": "2026-12-16T15:33:27+08:00",
+   "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
    "lang": "zh"
   },
   {
-   "title": "豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？",
-   "link": "https://www.tmtpost.com/8242037.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:38:58+08:00",
-   "summary": "今天看似退一步，实则是在找一条能走远的路。",
-   "lang": "zh"
-  },
-  {
-   "title": "实测美团Tabbit：AI浏览器是不是伪命题？",
-   "link": "https://www.tmtpost.com/8243047.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:38:52+08:00",
+   "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+   "link": "https://www.qbitai.com/2026/12/517527.html",
+   "source": "量子位",
+   "date": "2026-12-16T15:17:20+08:00",
    "summary": "",
    "lang": "zh"
-  },
-  {
-   "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
-   "link": "https://scalix.world/desktop",
-   "source": "Hacker News",
-   "date": "2026-12-16T17:38:27+08:00",
-   "summary": "Article URL: https://scalix.world/desktop Comments URL: https://news.ycombinator.com/item?id=50917039 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "东风奕派与火山引擎战略合作：首款 AI 轿车将于 2027 年上半年发布，搭载华为星驰辅助驾驶、宁德时代电池",
-   "link": "https://www.ithome.com/1/042/972.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:38:24+08:00",
-   "summary": "IT之家 12 月 16 日消息，在今日举行的 2026 火山引擎 FORCE 原动力大会上， 东风奕派与火山引擎正式签署战略合作协议 ，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。 官方表示，东风奕派将有趣的 豆包座舱 、好用的 星驰辅助驾驶 、安全的 宁德时代电池 聚合于 全球首款 AI 轿车 之中，新车将于 2027 年上半年发布 。 据IT之家此前报道，在 2026 华为乾崑生…",
-   "lang": "zh"
-  },
-  {
-   "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
-   "link": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-   "source": "Hacker News",
-   "date": "2026-12-16T17:37:40+08:00",
-   "summary": "Article URL: https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/ Comments URL: https://news.ycombinator.com/item?id=50917034 Points: 4 # Comments: 1",
-   "lang": "en"
-  },
-  {
-   "title": "“奶龙”把“奶蛙”告了！官方维权声明称仅针对个别主体的商业化运营行为，非网友出于娱乐的二创",
-   "link": "https://www.ithome.com/1/042/971.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:35:23+08:00",
-   "summary": "IT之家 12 月 16 日消息，据己任律师事务所今日分享，其受第七印象文化传媒（深圳）有限公司之委托，指派董雪律师，就近期个别主体围绕“奶龙”全民二创形象“奶蛙”开展的商业化运营相关事宜，发布本声明。 声明提到，近期在网络上广受关注的“奶蛙”形象， 系网友借助 AI 工具，以“奶龙”美术作品为基础生成并经二次创作而形成 。“奶蛙”形象虽在形体等方面存在一定变化，但仍保留了“奶龙”美术作品的核心独创性表达。 个别主体专门围绕“奶蛙”相关…",
-   "lang": "zh"
-  },
-  {
-   "title": "6万家门店之后，蜜雪冰城5亿元押注AI",
-   "link": "https://www.tmtpost.com/8243256.html",
-   "source": "钛媒体",
-   "date": "2026-12-16T17:32:37+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "美的尚喆：与华为、小米、TCL、海信等已打通智能家居互联互通链路，期待最快明年首批产品与消费者见面",
-   "link": "https://www.ithome.com/1/042/968.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:31:32+08:00",
-   "summary": "IT之家 12 月 16 日消息，据新浪科技今日报道，美的集团全屋智能总经理尚喆在接受采访时透露， 《智能家居互联互通》强制性国家标准（简称：《国强标》）已正式进入产业化落地阶段 。今年 11 月，全国首次联调联试落地美的，来自家电、家居、汽车、手机等领域的首批 17 家企业携产品原型齐聚美的全球创新中心。 尚喆坦言，“首批 17 家企业为期两天的互联互通联合调试，标志着标准正式从文本协议走向产品落地， 这个进度远超我们的预期 ，家电互…",
-   "lang": "zh"
-  },
-  {
-   "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
-   "link": "https://www.ithome.com/1/042/966.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:23:37+08:00",
-   "summary": "IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。 克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。 是的， 明年给人的感觉将是今年的十倍 。所以趁圣诞节多睡会儿觉吧，我自己也打算这么做。 在科研领域，他以 2026…",
-   "lang": "zh"
-  },
-  {
-   "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
-   "link": "https://github.com/bzdvdn/reactifact",
-   "source": "Hacker News",
-   "date": "2026-12-16T17:21:31+08:00",
-   "summary": "Article URL: https://github.com/bzdvdn/reactifact Comments URL: https://news.ycombinator.com/item?id=50916921 Points: 2 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "亿咖通 Flyme Auto 座舱累计装车量将破 400 万辆里程碑，11 月新增超 17 万辆",
-   "link": "https://www.ithome.com/1/042/965.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:15:38+08:00",
-   "summary": "IT之家 12 月 16 日消息，亿咖通科技今日宣布，11 月，Flyme Auto 座舱新增装机 174,010 辆，1-11 月装机量超 1,676,000 辆， 全球累计搭载超 3,943,000 辆 ，即将破 400 万辆里程碑。 据IT之家此前报道， 魅族 Flyme Auto 车载软件系统发布于 2023 年 3 月 ，支持无缝接力、手机辅助 OTA、手机-汽车硬件互通共享硬件能力，支持手机寻车，支持平行视窗、小窗展示、跨端…",
-   "lang": "zh"
-  },
-  {
-   "title": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
-   "link": "https://www.ithome.com/1/042/964.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:13:44+08:00",
-   "summary": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称， 到 2027 年底 ，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。 随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。 也许还不止于洗车，特斯拉车辆工程副总裁拉尔斯 · 莫拉维（Lars Moravy）和 Cybercab 项目负责人埃里克 · …",
-   "lang": "zh"
-  },
-  {
-   "title": "不到 24 小时马斯克接连为中国绿电发声，称新增电力绝大部分来自太阳能",
-   "link": "https://www.ithome.com/1/042/957.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T17:04:24+08:00",
-   "summary": "IT之家 12 月 16 日消息，据央视财经今日报道，当地时间 12 月 15 日，美国企业家马斯克在社交媒体上表示：“中国太阳能发电量的增长速度意味着它将在 3 到 4 年内超过煤炭发电。” 这是马斯克在 24 小时内，第二次为中国绿色电力发展成就发声 。 此前一天，马斯克在社交平台 X 上转发了能源领域创业者杰西 · 佩尔坦的一则帖文。有外国网民声称，中国用电动汽车替代燃油车，但电动汽车所用的电来自燃煤发电。佩尔坦回应称：“中国新增…",
-   "lang": "zh"
-  },
-  {
-   "title": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
-   "link": "https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T17:00:00+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产交付",
-   "link": "https://www.ithome.com/1/042/956.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:59:45+08:00",
-   "summary": "IT之家 12 月 16 日消息，瑞声科技昨日宣布，瑞声科技旗下远地科技 ATAHORAN 系列 3.2MW / 4.5MW 超高功率集中式液冷 CDU（IT之家注：冷却液分配装置，Coolant Distribution Unit）正式实现 全球规模化交付 ，成为 业内首个 完成该档位超大功率 CDU 量产供应的企业。 据介绍，大模型训练、生成式 AI 驱动算力需求持续爆发， AI 服务器单机柜功耗不断抬升 。传统 1–2.5MW 档…",
-   "lang": "zh"
-  },
-  {
-   "title": "17999 元联想 AI 主机 P7 (技术预览版) 开售：此芯 P1 SoC + 后摩 M50 dNPU",
-   "link": "https://www.ithome.com/1/042/945.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:49:58+08:00",
-   "summary": "IT之家 12 月 16 日消息，联想 AI 主机 P7 今日在联想官网首发上市，配备 80GB 内存、1TB PCle 4.0 SSD，售价 17999 元。 联想 AI 主机 P7 采用异构设计，搭载此芯 P1 12 核 Arm SoC（32GB 内存）+ 后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电。 IT之家注意到，此芯 P1 可提供 12 核 CPU、Mali GPU、45TOPS NPU；后摩漫界 M5…",
-   "lang": "zh"
-  },
-  {
-   "title": "TRAE 匿名模型 Kuka-T 身份揭晓：字节火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo",
-   "link": "https://www.ithome.com/1/042/944.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:49:26+08:00",
-   "summary": "IT之家 12 月 16 日消息，字节跳动旗下 AI 编程工具 TRAE 于 12 月 3 日上线匿名大语言模型 Kuka-T，全部用户限免两周。 IT之家注意到，TRAE 今日公布了 TRAE 匿名模型 Kuka-T 身份，是火山方舟 基于 Seed 模型打造的 Coze-2.2-Turbo 。 据介绍，Coze-2.2-Turbo 专为企业生产场景打造， 围绕 Coding 与 Agent 两大方向进行专项优化 ，全面提升数据分析、…",
-   "lang": "zh"
-  },
-  {
-   "title": "Cyberattacks are ravaging the world. And AI is just getting started",
-   "link": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
-   "source": "Hacker News",
-   "date": "2026-12-16T16:37:38+08:00",
-   "summary": "Article URL: https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk Comments URL: https://news.ycombinator.com/item?id=50916623 Points: 3 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "GDDR6 显存成本大涨，曝 AMD Radeon RX 9000 系列显卡计划 2027 年 Q1 涨价",
-   "link": "https://www.ithome.com/1/042/915.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:37:38+08:00",
-   "summary": "IT之家 12 月 16 日消息，据博板堂今日爆料，AMD 已通知合作伙伴，配备 GDDR6 显存的 Radeon RX 9000 系列显卡将在 2027 年第一季度迎来新一轮涨价，执行时间指向 1 月。涨价的核心原因是上游显存颗粒采购成本持续攀升。 博板堂信息显示，GDDR6 显存颗粒的官方报价预计将从约 50 美元上涨至 60 美元 （IT之家注：现汇率约合 402.4 元人民币） 左右，涨幅约 20%。 显存与 GPU 通常以“套…",
-   "lang": "zh"
-  },
-  {
-   "title": "买车送“顶级音乐厅”，宾利推出飞驰 Virtuoso 典藏系列车型",
-   "link": "https://www.ithome.com/1/042/905.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:34:47+08:00",
-   "summary": "IT之家 12 月 16 日消息，继欧陆 GT、欧陆 GTC 和添越之后，宾利旗下旗舰轿车飞驰也迎来了音乐主题版本。当地时间 12 月 15 日，宾利在英国克鲁发布飞驰 Virtuoso 系列，新车搭载 Naim for Mulliner 音响系统 ，提供三种不同风格的内饰主题。 三种内饰主题分别为 Soprano（女高音）、Tenor（男高音）和 Bass（男低音），各自通过不同的用料营造独特的座舱氛围。香槟金色装饰贯穿车内外，延续了…",
-   "lang": "zh"
-  },
-  {
-   "title": "不限品牌、机型：荣耀 CEO 李健宣布体验店推出六大免费服务，含贴膜、保养、测血压、赠饮等",
-   "link": "https://www.ithome.com/1/042/898.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:32:54+08:00",
-   "summary": "IT之家 12 月 16 日现场消息，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO 李健宣布荣耀体验店推出六大不限品牌、不限机型的免费服务： 免费贴膜 免费保养 免费测血压 免费打印照片 免费充电 免费赠饮 据IT之家今日早些时候报道，在活动现场， 荣耀 CEO 李健公布了荣耀旗舰产品线的最新市场成绩单 ：在中国市场， 荣耀 Magic9 系列持续位居 2026 年安卓旗舰新机销量第一；在首个海外上市…",
-   "lang": "zh"
-  },
-  {
-   "title": "荣耀Magic9 Pro Max红色版新机8499元限定开售",
-   "link": "https://www.ithome.com/1/042/875.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:25:31+08:00",
-   "summary": "12 月 16 日，2026 荣耀全球创作者盛典暨腰果派对在深圳正式举办，活动上， 荣耀 Magic9 Pro Max 新年限定“幸运红”配色终于正式发布，16GB+1TB 版本售价 8499 元；“幸运红”摄影大师套装售价 10999 元，两款产品均将于 12 月 24 日 10:00 限定开售，喜欢的朋友可以关注一下。 硬件配置上，幸运红版本与荣耀 Magic9 Pro Max 现有版本保持一致。荣耀 Magic9 Pro Max …",
-   "lang": "zh"
-  },
-  {
-   "title": "李健：荣耀Magic9系列今年安卓旗舰新机销量位居中国区TOP1",
-   "link": "https://www.ithome.com/1/042/871.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:24:12+08:00",
-   "summary": "IT之家 12 月 16 日消息，12 月 16 日，值荣耀品牌成立六周年之际，首届荣耀全球创作者盛典暨腰果派对在深圳大鹏金沙湾举行。活动现场，荣耀 CEO 李健公布了荣耀旗舰产品线的最新市场成绩单。 据介绍，自上市以来， 荣耀 Magic9 系列在国内外市场均取得了良好的市场表现。在中国市场，荣耀 Magic9 系列持续位居 2026 年安卓旗舰新机销量第一；在首个海外上市市场马来西亚，也拿下当地26年Q4旗舰新机销量第一。 李健在现…",
-   "lang": "zh"
-  },
-  {
-   "title": "支持直接将 3D 空间音频录制到 iPhone，Blackmagic Camera 苹果 iOS App 获 3.6 版更新",
-   "link": "https://www.ithome.com/1/042/869.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:23:50+08:00",
-   "summary": "IT之家 12 月 16 日消息，Blackmagic Design 今天发布 Blackmagic Camera iOS 3.6 版本。 该版本 为新品 Blackmagic Ambisonic Microphone 添加了支持 ， 用户可以直接将 3D 空间音频录制到 iPhone 。用户也可以使用 iPhone 麦克风录制空间音频。新版本还支持直接推流到 Facebook、Instagram、哔哩哔哩等平台。 IT之家注：用户可以…",
-   "lang": "zh"
-  },
-  {
-   "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for",
-   "link": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
-   "source": "Hacker News",
-   "date": "2026-12-16T16:22:45+08:00",
-   "summary": "Article URL: https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati Comments URL: https://news.ycombinator.com/item?id=50916495 Points: 2 # Comments…",
-   "lang": "en"
-  },
-  {
-   "title": "荣耀 CEO 李健：成本飙升，全行业都在硬扛",
-   "link": "https://www.ithome.com/1/042/858.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:18:46+08:00",
-   "summary": "IT之家 12 月 16 日消息，12 月 16 日，在荣耀品牌六周年之际，首届荣耀全球创作者盛典暨腰果派对于深圳大鹏金沙湾举行。 荣耀 CEO 李健在活动中谈及行业成本压力时表示，今年内存价格大幅上涨，带动成本攀升，整个行业都在承受压力。 内存及闪存等存储器件是智能手机的重要组成部分，其采购成本变化会直接影响手机厂商的产品定价和利润空间。 李健此前已多次谈及存储成本上涨带来的影响。今年 9 月，在 荣耀 Magic9 系列发布后接受媒…",
-   "lang": "zh"
-  },
-  {
-   "title": "荣耀与阿莱宣布联合影像实验室",
-   "link": "https://www.ithome.com/1/042/850.htm",
-   "source": "IT之家",
-   "date": "2026-12-16T16:06:02+08:00",
-   "summary": "IT之家 12 月 16 日消息，在今日于深圳大鹏金沙湾举行的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀与全球知名电影摄影机制造商阿莱（ARRI）宣布开启全方位合作升级，将创建“联合影像实验室”“联合影像学院”与“联合影像大赛”。 IT之家现场了解到，双方合作的联合影像实验室也将更加聚焦光影、色彩和人像。三大项目同步创建与推进，意味着双方的合作不仅聚焦于底层光学与影像算法的联合攻关，还将进一步向专业影像人才培养及全球创作者生态建设…",
-   "lang": "zh"
-  },
-  {
-   "title": "When Google's AI Told a Teen to Cut Off Her Parents",
-   "link": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
-   "source": "Hacker News",
-   "date": "2026-12-16T16:05:07+08:00",
-   "summary": "Article URL: https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d Comments URL: https://news.ycombinator.com/item?id=50916373 Points: 5 # Comments: 1",
-   "lang": "en"
-  },
-  {
-   "title": "Unfinished functionality in AI-generated websites",
-   "link": "https://github.com/ramz1ss/GhostButton",
-   "source": "Hacker News",
-   "date": "2026-12-16T15:49:52+08:00",
-   "summary": "Article URL: https://github.com/ramz1ss/GhostButton Comments URL: https://news.ycombinator.com/item?id=50916251 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "Vigilo: Cert-EU's open-source AI penetration testing too",
-   "link": "https://github.com/certeu/vigilo",
-   "source": "Hacker News",
-   "date": "2026-12-16T15:32:09+08:00",
-   "summary": "Article URL: https://github.com/certeu/vigilo Comments URL: https://news.ycombinator.com/item?id=50916115 Points: 1 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery",
-   "link": "https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/",
-   "source": "Hacker News",
-   "date": "2026-12-16T15:04:15+08:00",
-   "summary": "Article URL: https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/ Comments URL: https://news.ycombinator.com/item?id=50915930 Points: 8 # Comments: 0",
-   "lang": "en"
   },
   {
    "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
@@ -754,51 +1154,35 @@
    "lang": "zh"
   },
   {
-   "title": "The Top 100 AI Papers in 2026 - alphaXiv",
-   "link": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
-   "source": "Hacker News",
-   "date": "2026-12-16T14:50:50+08:00",
-   "summary": "Article URL: https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026 Comments URL: https://news.ycombinator.com/item?id=50915853 Points: 2 # Comments: 0",
-   "lang": "en"
-  },
-  {
-   "title": "碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建",
-   "link": "https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html",
-   "source": "雷峰网",
-   "date": "2026-12-16T14:03:00+08:00",
-   "summary": "《全民AI深挖计划188集》 承接本系列第18篇《有生于无：有限智能的显化-背景元认知与文明-碳硅共生》 我们看待事物，往往只盯住直观显现的现象，却容易忽略支撑现象发生的大量隐性背景条件。第18篇提出的“有生于无”，正是对这一认知局限的反思：我们所见的显化结果，依托于未必能被仪器完整捕捉的背景网络。哲学思辨不能替代实证检验，本文以苏黎世联邦理工Hans Jakob Wörner课题组（第一作者Angana Mondal）发表于《Natu…",
-   "lang": "zh"
-  },
-  {
-   "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
-   "link": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
-   "source": "雷峰网",
-   "date": "2026-12-16T13:57:00+08:00",
-   "summary": "要闻提示 1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户 3.充电宝登机新规征求意见：明年仅有3C认证或不能登机 4.红果短剧试推“付费免广告”：优惠价1.9元1天 5.DeepSeek近15天内5次故障，网友：能不能支棱起来 6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理 7.存储涨价波及手持云台！影石Luna系列正式涨…",
-   "lang": "zh"
-  },
-  {
-   "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
-   "link": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
-   "source": "雷峰网",
-   "date": "2026-12-16T11:58:00+08:00",
-   "summary": "大厂抢订的数百万张合规卡，暂停出货 据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。 另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。 不过，业内人士了解到，早在一个月前，这两款卡就已传出非正式停货的消息。 国产AI芯片先进产能缺口或达160万颗，两头部公司…",
-   "lang": "zh"
-  },
-  {
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
    "source": "TechCrunch",
    "date": "2026-12-16T11:42:00+08:00",
-   "summary": "Muse app will be available only on iOS in India at launch",
+   "summary": "The Muse app will be available only on iOS in India at launch.",
    "lang": "en"
   },
   {
-   "title": "瞄准韩国市场，晶泰科技与韩国头部制药企业JW达成五年战略合作",
-   "link": "https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html",
-   "source": "雷峰网",
-   "date": "2026-12-16T11:36:00+08:00",
-   "summary": "雷峰网12月16日消息，晶泰科技宣布与韩国知名制药集团控股平台JW Holdings达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。 根据合作协议，JW Holdings将作为晶泰科技在韩国的本地化商业合作伙伴，依托其在韩国市场的产业资源与客户网络，推动晶泰科技自主合成实验室系统及相关AI制药服务的市场拓展与商业化应用。 JW Holdings是韩…",
+   "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+   "link": "https://www.qbitai.com/2026/12/517519.html",
+   "source": "量子位",
+   "date": "2026-12-16T09:45:06+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+   "link": "https://www.qbitai.com/2026/12/517511.html",
+   "source": "量子位",
+   "date": "2026-12-16T09:18:27+08:00",
+   "summary": "",
+   "lang": "zh"
+  },
+  {
+   "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+   "link": "https://www.qbitai.com/2026/12/517503.html",
+   "source": "量子位",
+   "date": "2026-12-16T08:30:35+08:00",
+   "summary": "",
    "lang": "zh"
   },
   {
@@ -807,6 +1191,22 @@
    "source": "OpenAI",
    "date": "2026-12-16T08:00:00+08:00",
    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "lang": "en"
+  },
+  {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI",
+   "date": "2026-12-16T08:00:00+08:00",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "lang": "en"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "date": "2026-12-16T08:00:00+08:00",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "lang": "en"
   },
   {
@@ -824,14 +1224,6 @@
    "date": "2026-12-16T07:35:00+08:00",
    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
    "lang": "en"
-  },
-  {
-   "title": "把 AI 塞进原有的研发流程，就能提效吗？",
-   "link": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T07:15:52+08:00",
-   "summary": "",
-   "lang": "zh"
   },
   {
    "title": "Gemini’s computer use is now free on Mac",
@@ -866,36 +1258,12 @@
    "lang": "en"
   },
   {
-   "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
-   "link": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T04:30:22+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
    "title": "Will a cuter robot get physical AI into homes faster?",
    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
    "source": "TechCrunch",
    "date": "2026-12-16T04:28:45+08:00",
    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
    "lang": "en"
-  },
-  {
-   "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
-   "link": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T04:24:50+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
-   "link": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T03:54:54+08:00",
-   "summary": "",
-   "lang": "zh"
   },
   {
    "title": "AI agents are running into a busywork problem",
@@ -906,35 +1274,11 @@
    "lang": "en"
   },
   {
-   "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
-   "link": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
-   "source": "InfoQ",
-   "date": "2026-12-16T03:30:00+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
    "title": "AI is getting smarter — and better at hiding what it’s up to",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
    "source": "The Verge",
    "date": "2026-12-16T03:00:00+08:00",
    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024…",
-   "lang": "en"
-  },
-  {
-   "title": "Muse AI now has a Windows app",
-   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "source": "The Verge",
-   "date": "2026-12-16T02:46:25+08:00",
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official…",
-   "lang": "en"
-  },
-  {
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "source": "The Verge",
-   "date": "2026-12-16T02:12:17+08:00",
-   "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentati…",
    "lang": "en"
   },
   {
@@ -978,30 +1322,6 @@
    "lang": "en"
   },
   {
-   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-   "source": "The Verge",
-   "date": "2026-12-16T00:46:04+08:00",
-   "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware pu…",
-   "lang": "en"
-  },
-  {
-   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-   "source": "The Verge",
-   "date": "2026-12-16T00:30:00+08:00",
-   "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Al…",
-   "lang": "en"
-  },
-  {
-   "title": "Public’s new trading platform is built around AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-   "source": "The Verge",
-   "date": "2026-12-16T00:03:16+08:00",
-   "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface t…",
-   "lang": "en"
-  },
-  {
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "source": "Hugging Face",
@@ -1018,27 +1338,11 @@
    "lang": "en"
   },
   {
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T23:11:14+08:00",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "lang": "en"
-  },
-  {
    "title": "How scientists really use AI, according to new data",
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "source": "Google AI",
    "date": "2026-12-15T23:00:00+08:00",
    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "lang": "en"
-  },
-  {
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T22:00:00+08:00",
-   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
    "lang": "en"
   },
   {
@@ -1058,115 +1362,11 @@
    "lang": "zh"
   },
   {
-   "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
-   "link": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
-   "source": "雷峰网",
-   "date": "2026-12-15T20:56:00+08:00",
-   "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用 …",
-   "lang": "zh"
-  },
-  {
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T20:41:58+08:00",
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-   "lang": "en"
-  },
-  {
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T20:24:20+08:00",
-   "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-   "lang": "en"
-  },
-  {
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T20:00:00+08:00",
-   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "lang": "en"
-  },
-  {
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "source": "The Verge",
-   "date": "2026-12-15T20:00:00+08:00",
-   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies…",
-   "lang": "en"
-  },
-  {
    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
    "link": "https://www.qbitai.com/2026/12/517395.html",
    "source": "量子位",
    "date": "2026-12-15T19:05:05+08:00",
    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-   "lang": "zh"
-  },
-  {
-   "title": "国产超节点，“旗舰”来了！",
-   "link": "https://www.qbitai.com/2026/12/517388.html",
-   "source": "量子位",
-   "date": "2026-12-15T18:59:50+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
-   "link": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
-   "source": "雷峰网",
-   "date": "2026-12-15T18:53:00+08:00",
-   "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。 在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。 相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，…",
-   "lang": "zh"
-  },
-  {
-   "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
-   "link": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
-   "source": "雷峰网",
-   "date": "2026-12-15T18:45:00+08:00",
-   "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。 乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。 几年前，…",
-   "lang": "zh"
-  },
-  {
-   "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
-   "link": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
-   "source": "雷峰网",
-   "date": "2026-12-15T18:40:00+08:00",
-   "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。 今年2月，Waymo发布Waymo World Model，支持场景控制…",
-   "lang": "zh"
-  },
-  {
-   "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
-   "link": "https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html",
-   "source": "雷峰网",
-   "date": "2026-12-15T18:03:00+08:00",
-   "summary": "在当下的舆论场，讨论AI、脑机混合实验、超原子这类前沿话题，很容易滑入两个极端。 一派是技术狂热叙事：把模型输出结果直接当作已经实现的终极现实。诸如“AI已经独立完成重大数学猜想证明”“体外神经元实验宣告碳硅混合生命诞生”“新型团簇材料即将颠覆全部工业体系”这类说法不断流传，仿佛硅基文明的新纪元已经到来。 另一派是全盘消解的否定叙事：将大模型简单定性为“只是统计文字拼接”，无视现实发生的能力跃迁，把所有实验室前沿探索一概归为噱头，直接封…",
-   "lang": "zh"
-  },
-  {
-   "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-   "link": "https://www.qbitai.com/2026/12/517377.html",
-   "source": "量子位",
-   "date": "2026-12-15T17:41:45+08:00",
-   "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-   "lang": "zh"
-  },
-  {
-   "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-   "link": "https://www.qbitai.com/2026/12/517350.html",
-   "source": "量子位",
-   "date": "2026-12-15T16:49:21+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-   "link": "https://www.qbitai.com/2026/12/517336.html",
-   "source": "量子位",
-   "date": "2026-12-15T16:30:13+08:00",
-   "summary": "",
    "lang": "zh"
   },
   {
@@ -1178,51 +1378,11 @@
    "lang": "en"
   },
   {
-   "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-   "link": "https://www.qbitai.com/2026/12/517316.html",
-   "source": "量子位",
-   "date": "2026-12-15T15:36:40+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
    "title": "AI use is accelerating. So is the gap between companies.",
    "link": "https://openai.com/index/enterprise-ai-in-2027",
    "source": "OpenAI",
    "date": "2026-12-15T14:00:00+08:00",
    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "lang": "en"
-  },
-  {
-   "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-   "link": "https://www.qbitai.com/2026/12/517305.html",
-   "source": "量子位",
-   "date": "2026-12-15T13:58:57+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-   "link": "https://www.qbitai.com/2026/12/517293.html",
-   "source": "量子位",
-   "date": "2026-12-15T12:17:01+08:00",
-   "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
-   "lang": "zh"
-  },
-  {
-   "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-   "link": "https://www.qbitai.com/2026/12/517263.html",
-   "source": "量子位",
-   "date": "2026-12-15T09:58:15+08:00",
-   "summary": "",
-   "lang": "zh"
-  },
-  {
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T08:46:47+08:00",
-   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
    "lang": "en"
   },
   {
@@ -1242,35 +1402,11 @@
    "lang": "en"
   },
   {
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T04:41:52+08:00",
-   "summary": "Perplexity's pivot to enterprise AI is working.",
-   "lang": "en"
-  },
-  {
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
    "link": "https://openai.com/index/norad-tracks-santa-2026",
    "source": "OpenAI",
    "date": "2026-12-15T04:00:00+08:00",
    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "lang": "en"
-  },
-  {
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T03:38:11+08:00",
-   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-   "lang": "en"
-  },
-  {
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T03:32:28+08:00",
-   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
    "lang": "en"
   },
   {
@@ -1290,27 +1426,19 @@
    "lang": "en"
   },
   {
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T01:00:00+08:00",
-   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "lang": "en"
-  },
-  {
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T01:00:00+08:00",
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-   "lang": "en"
-  },
-  {
    "title": "Preserving human understanding in the age of superintelligence",
    "link": "https://openai.com/index/preserving-human-understanding",
    "source": "OpenAI",
    "date": "2026-12-14T20:00:00+08:00",
    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "lang": "en"
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "OpenAI",
+   "date": "2026-12-14T08:00:00+08:00",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "lang": "en"
   },
   {
@@ -1327,30 +1455,6 @@
    "source": "OpenAI",
    "date": "2026-12-14T08:00:00+08:00",
    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "lang": "en"
-  },
-  {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "source": "OpenAI",
-   "date": "2026-12-14T08:00:00+08:00",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "lang": "en"
-  },
-  {
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "source": "TechCrunch",
-   "date": "2026-12-14T05:51:05+08:00",
-   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-   "lang": "en"
-  },
-  {
-   "title": "Claude users’ biggest request is AI safety",
-   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "source": "TechCrunch",
-   "date": "2026-12-14T03:33:17+08:00",
-   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
    "lang": "en"
   },
   {
@@ -1554,19 +1658,19 @@
    "lang": "en"
   },
   {
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "source": "Google AI",
-   "date": "2026-12-09T01:00:00+08:00",
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "lang": "en"
-  },
-  {
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "source": "Google AI",
    "date": "2026-12-09T01:00:00+08:00",
    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "lang": "en"
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "Google AI",
+   "date": "2026-12-09T01:00:00+08:00",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
    "lang": "en"
   },
   {
@@ -1599,14 +1703,6 @@
    "source": "Google AI",
    "date": "2026-12-08T02:00:00+08:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-   "lang": "en"
-  },
-  {
-   "title": "Harness Adapters for All, Now!",
-   "link": "https://huggingface.co/blog/harness-adapters-for-all",
-   "source": "Hugging Face",
-   "date": "2026-12-07T08:00:00+08:00",
-   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "lang": "en"
   }
  ]
